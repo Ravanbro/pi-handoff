@@ -1,0 +1,13 @@
+GitHub Monitor Summary - 20261224T103736Z
+====================================
+Notifications:   50
+Open issues:     0
+Open PRs (yours): 18
+PRs for review:  1
+Total items:     69
+
+Files:
+  /root/.pi-monitor/reports/notifications-raw.txt
+  /root/.pi-monitor/reports/open-issues-raw.txt
+  /root/.pi-monitor/reports/open-prs-raw.txt
+  /root/.pi-monitor/reports/pr-review-raw.txt

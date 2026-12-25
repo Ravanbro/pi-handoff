@@ -1,0 +1,16 @@
+GitHub Monitor Summary - 20261224T104615Z
+====================================
+Scope owners: aayush2622 komikku-app MorpheApp Doze-off recloudstream fahadalijaved
+Scope repos: aayush2622/Dartotsu komikku-app/komikku
+Repos scanned: 148
+Notifications:   44
+Open issues:     100
+Open PRs:        100
+PRs for review:  1
+Total items:     245
+
+Files:
+  /root/.pi-monitor/reports/notifications-raw.txt
+  /root/.pi-monitor/reports/open-issues-raw.txt
+  /root/.pi-monitor/reports/open-prs-raw.txt
+  /root/.pi-monitor/reports/pr-review-raw.txt

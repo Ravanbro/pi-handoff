@@ -1,0 +1,20 @@
+GitHub Monitor Summary - 20261224T114732Z
+====================================
+Scope owners: 
+Scope repos: aayush2622/Dartotsu komikku-app/komikku MorpheApp/morphe-patches MorpheApp/morphe-desktop Doze-off/Doze-off recloudstream/cloudstream
+Repos scanned: 6
+Notifications:           35
+Open issues:             100
+Open PRs:                100
+PRs requesting review:   1
+All open PRs for review: 100
+Direct requests from others: 0
+Total items:             336
+
+Files:
+  /root/.pi-monitor/reports/notifications-raw.txt
+  /root/.pi-monitor/reports/open-issues-raw.txt
+  /root/.pi-monitor/reports/open-prs-raw.txt
+  /root/.pi-monitor/reports/pr-review-raw.txt
+  /root/.pi-monitor/reports/all-open-prs-raw.txt
+  /root/.pi-monitor/reports/direct-requests-raw.txt

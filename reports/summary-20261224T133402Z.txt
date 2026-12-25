@@ -1,0 +1,20 @@
+GitHub Monitor Summary - 20261224T133402Z
+====================================
+Scope owners: 
+Scope repos: aayush2622/Dartotsu komikku-app/komikku MorpheApp/morphe-patches MorpheApp/morphe-desktop MorpheApp/MicroG-RE MorpheApp/morphe-manager MorpheApp/morphe-patcher MorpheApp/morphe-patches-library MorpheApp/morphe-documentation recloudstream/cloudstream anilbeesetti/nextplayer
+Repos scanned: 11
+Notifications:           42
+Open issues:             1000
+Open PRs:                281
+PRs requesting review:   0
+All open PRs for review: 281
+Direct requests from others: 0
+Total items:             1604
+
+Files:
+  /root/.pi-monitor/reports/notifications-raw.txt
+  /root/.pi-monitor/reports/open-issues-raw.txt
+  /root/.pi-monitor/reports/open-prs-raw.txt
+  /root/.pi-monitor/reports/pr-review-raw.txt
+  /root/.pi-monitor/reports/all-open-prs-raw.txt
+  /root/.pi-monitor/reports/direct-requests-raw.txt
