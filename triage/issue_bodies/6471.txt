@@ -1,0 +1,44 @@
+=====ISSUE 6471: bug(YouTube Music): Lyrics not always synchronized with the song
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.6.0
+
+### Bug description
+
+The lyrics it is not always synchronized with the song I also have active lyrics settings from various sources
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: This issue may be a duplicate of existing issues:
+
+- #6353
+- #3248
+
+If it is, please close this issue and add a 👍 to the existing issue instead.
+---
+[Abu103]: this looks like #6353, but I need a bit more to be sure. the bracketed section-label fix from that report is in 2.7.0-dev.1 and newer,  2.6.0 doesn't have it, so please retest on 2.7.0-dev.1 or newer first, same songs, after clearing the lyrics cache.
+
+if it's still out of sync on that build, could you post:
+1. a fresh debug log from that build (export debug logs in Morphe settings the patches version at the top of the log is the part I need)
+2. which provider the lyrics screen shows when it happens , you have a few sources active, and they don't all time lines the same way
+3. one example song title where it's wrong, and whether it's the section-label lines (Verse/Chorus) that break or every line is offset by the same amount
+
+clean log + still offset = different cause, and I'd look at it from there

@@ -1,0 +1,30 @@
+=====ISSUE 6496: bug(YouTube Music): Songs endlessly loop loading and won't play
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.6.0
+
+### Bug description
+
+Hi, I've never had this happen before. When I open the app, everything's fine; it searches for music and opens it, but when I press play, it doesn't work. It sits in the cache for a couple of seconds, and then endlessly loops loading song. This happens with every song. I tried stream changing to everything, but it didn't help((
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+

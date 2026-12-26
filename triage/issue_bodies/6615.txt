@@ -1,0 +1,51 @@
+=====ISSUE 6615: bug(Reddit): Scroll position snaps back down when scrolling up in comment sections
+BODY:
+### App
+
+Reddit
+
+### App version
+
+2026.40.0
+
+### Patches version
+
+2.6.0
+
+https://github.com/user-attachments/assets/60a720a3-39ec-40b2-aea7-79f2b7549811
+
+### Bug description
+
+**What happens:**
+
+When scrolling down into a post's comment section and attempting to scroll back up toward the top of the page, the viewport immediately snaps back down to the previous scroll position. While this happens in general comment threads, it occurs most frequently and severely in active or live-updating posts (such as match centre threads on e.g. r/CricketAus). The only way to return to the top of the thread is to scroll upward at an extremely slow, incremental pace.
+
+​What I expected to happen:
+Scrolling upward should smoothly move the viewport toward the top of the post without locking, fighting user input, or snapping back to a previous scroll anchor.
+
+​Steps to reproduce the bug
+​Step 1. Open a Reddit post with an active comment section (most consistently reproducible in live/high-activity threads such as a match thread on r/CricketAus).
+Step 2. Scroll partway down through the comments.
+Step 3. Perform a standard upward scroll to navigate back up toward the post body or top comments.
+Step 4. Observe the viewport immediately snapping/jumping back down to the prior scroll position unless scrolled upward very slowly.
+
+(Won't let me upload a video?)
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: <!-- morphe-triage:version-close -->
+
+The patches version 2.11.0 does not exist. Please include the patches version as shown in Reddit > Settings > Morphe > About
+
+Once this is fixed, edit this issue with the new versions and it will be reopened automatically. Please do not open a new issue for this bug.
+---
+[starbeetle]: Anybody got an idea?

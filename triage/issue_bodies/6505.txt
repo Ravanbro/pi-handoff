@@ -1,0 +1,39 @@
+=====ISSUE 6505: bug(YouTube Music): Crossfade counts as skipping in algorithm
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.6.0
+
+### Bug description
+
+I believe crossfading songs count as "skipping" a song in YouTube Music's system. This could unintentionally affect the user's algorithm in YouTube Music. If no fix is found, a warning should at least be included in the settings for crossfade.
+
+This can be observed through:
+1. YouTube Music notifies the user that "We've updated your upcoming music" after a song is crossfaded out. This is the same behavior as skipping a song in YouTube Music. Note message usually only shows up for a newly selected song (starting a new queue).
+2. Bug #2430 actually already points this out but was closed (probably due to misunderstanding of the report). The bug report was pointing out that after choosing an initial song to play, the songs added to the queue (prior to crossfade) were being swapped out due to the crossfade (acting as a skip).
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: This issue may be a duplicate of existing issues:
+
+- #2430
+- #1754
+
+If it is, please close this issue and add a 👍 to the existing issue instead.

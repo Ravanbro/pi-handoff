@@ -1,0 +1,39 @@
+=====ISSUE 6805: bug(YouTube): Green lines appear when quality is set to 720p
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.6.0
+
+### Bug description
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1220" height="2712" alt="Screenshot_2026-12-21-09-19-54-345_app morphe android youtube" src="https://github.com/user-attachments/assets/90c04f1d-f22f-4a56-973a-2613ba88a964" />
+
+</details>
+
+### Error logs
+
+```shell
+Hello developer, I’m currently experiencing one issue: when I set the YouTube quality to 720p, green lines appear on the screen. Is this happening only to me, or are other users experiencing it as well? Please fix this or suggest a solution. My phone model is: Redmi Note 13 Pro+ 5G!
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[LisoUseInAIKyrios]: Try turning off HDR in Morphe video settings.
+
+Try using a different spoof stream client (see #327)
+---
+[0xrxL]: @Jake123773 Please answer to the above post.

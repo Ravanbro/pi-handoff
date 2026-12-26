@@ -1,0 +1,40 @@
+=====ISSUE 6289: bug(YouTube): Playback position not saved in "Watch Later" playlist after downloading
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.6.0-dev.10
+
+### Bug description
+
+The playback works in the Downloads tab, but not in Playlists. The playback position is not saved in the Watch Later playlist after downloading the entire playlist.
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: This issue may be a duplicate of an existing issue:
+
+- #4568
+
+If it is, please close this issue and add a 👍 to the existing issue instead.
+---
+[github-actions]: <!-- morphe-triage:version-close -->
+
+The app version 9.49.53 is a version of YouTube Music, not YouTube. Please select the app you patched and include its version as shown in Settings > Morphe > About
+
+Once this is fixed, edit this issue with the new versions and it will be reopened automatically. Please do not open a new issue for this bug.

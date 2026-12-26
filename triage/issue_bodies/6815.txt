@@ -1,0 +1,124 @@
+=====ISSUE 6815: bug(YouTube Music): Selected button indicator does not appear when "Hide selected button indicator" is toggled off
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.7.0 dev11
+
+### Bug description
+
+Looks like "Hide selected button indicator" is not working, when the setting is toggled off there should have a bubble indictor around active selected tab, but the bubble is missing.
+<details>
+<img width="1440" height="538" alt="Screenshot_20261221_165136" src="https://github.com/user-attachments/assets/dd6f67fe-50be-4479-9817-855cca1d903f" /></details>
+
+I'm not sure if this is because miniplayer and navigation bar is merged. If this is not an issue but intended behavior, you can close this issue.
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[Ravanbro]: The glass navigation bar re-reads this setting when the app resumes. Does the indicator appear after fully closing and reopening YouTube Music? Please also share a Morphe settings export and say whether it changes with the glass navigation bar off and with the merged miniplayer on or off.
+---
+[DomerImpson]: > The glass navigation bar re-reads this setting when the app resumes. Does the indicator appear after fully closing and reopening YouTube Music? Please also share a Morphe settings export and say whether it changes with the glass navigation bar off and with the merged miniplayer on or off.
+
+No it doesn't appear after fully closing and reopening the app, but it does appear if miniplayer and navigation bar is unmerged. Do you still need my settings as well?
+<details>
+<img width="1440" height="550" alt="Screenshot_20261221_234113" src="https://github.com/user-attachments/assets/b50d971a-a12f-4214-8099-8c47f3cd7c0d" /></details>
+---
+[Ravanbro]: Diagnosis: in merged mode the selected-tab indicator is drawn by the merged dock glass, whose host computes the tab's horizontal position against `container` (the pages' parent). The navigation bar (`pivotBar`) is not a child of that container, so `GlassNavigationBarLayout.getLeftIn(tab, container)` walks up from the tab and never reaches `container`, returns `NaN`, and `drawIndicator` returns early — hence no bubble. In unmerged mode the host uses the bar itself as the coordinate root, so the walk succeeds and the indicator shows.
+
+Fix: use `pivotBar` as the coordinate root in merged mode (so the tab walk succeeds) and add the bar's offset inside `container` to convert the result into the capsule's container-space coordinates. Same change for button ripples (`getButtonIndicator`).
+
+```diff
+diff --git a/extensions/music/.../MusicGlassNavigationBar.java b/...
+@@ MergedDockHost @@
+         @Override
+         public View getTabCoordinateRoot() {
+-            return container;
++            return pivotBar;
++        }
++
++        @Override
++        public int getTabCoordinateOffsetX() {
++            int[] pivot = new int[2];
++            int[] cont = new int[2];
++            pivotBar.getLocationInWindow(pivot);
++            container.getLocationInWindow(cont);
++            return pivot[0] - cont[0];
++        }
++
++        @Override
++        public int getTabCoordinateOffsetY() {
++            int[] pivot = new int[2];
++            int[] cont = new int[2];
++            pivotBar.getLocationInWindow(pivot);
++            container.getLocationInWindow(cont);
++            return pivot[1] - cont[1];
+         }
+
+diff --git a/extensions/shared-youtube/.../GlassCapsuleDrawable.java b/...
+@@ Host interface @@
++        default int getTabCoordinateOffsetX() { return 0; }
++        default int getTabCoordinateOffsetY() { return 0; }
+@@ drawIndicator @@
+-        final float tabLeft = GlassNavigationBarLayout.getLeftIn(tab, coordinates);
++        final float tabLeft = GlassNavigationBarLayout.getLeftIn(tab, coordinates) + host.getTabCoordinateOffsetX();
+ ...
+-            labelBounds.offset(tabLeft, GlassNavigationBarLayout.getTopIn(tab, coordinates));
++            labelBounds.offset(tabLeft, GlassNavigationBarLayout.getTopIn(tab, coordinates) + host.getTabCoordinateOffsetY());
+@@ getButtonIndicator @@
+-        final float buttonLeft = GlassNavigationBarLayout.getLeftIn(button, coordinates);
++        final float buttonLeft = GlassNavigationBarLayout.getLeftIn(button, coordinates) + host.getTabCoordinateOffsetX();
+ ...
+-        out.offset(-buttonLeft, -GlassNavigationBarLayout.getTopIn(button, coordinates));
++        out.offset(-buttonLeft, -(GlassNavigationBarLayout.getTopIn(button, coordinates) + host.getTabCoordinateOffsetY()));
+```
+
+Static review only (no Android build here). Could a maintainer verify on device with merged miniplayer + nav bar and `Hide selected button indicator` off?
+---
+[Ravanbro]: No settings export needed anymore — the cause is diagnosed from the merged-vs-unmerged difference you confirmed: in merged mode the coordinate root was `container` (the pages' parent) instead of `pivotBar` (the navigation bar), so the tab-position walk returned `NaN` and `drawIndicator` exited early.
+
+Could you (or a maintainer) verify the fix on device with:
+- merged miniplayer + nav bar enabled
+- `Hide selected button indicator` **off**
+- glass navigation bar on
+
+The indicator should now appear and follow the selected tab. Ripple on the buttons (if enabled) should also work. If it still fails, please share a fresh logcat around the tab switch.
+---
+[DomerImpson]: > No settings export needed anymore — the cause is diagnosed from the merged-vs-unmerged difference you confirmed: in merged mode the coordinate root was `container` (the pages' parent) instead of `pivotBar` (the navigation bar), so the tab-position walk returned `NaN` and `drawIndicator` exited early.
+> 
+> Could you (or a maintainer) verify the fix on device with:
+> 
+> * merged miniplayer + nav bar enabled
+> * `Hide selected button indicator` **off**
+> * glass navigation bar on
+> 
+> The indicator should now appear and follow the selected tab. Ripple on the buttons (if enabled) should also work. If it still fails, please share a fresh logcat around the tab switch.
+
+Nope, I'm using Glass Bar and merged miniplayer and navigation bar, and the setting is off. And the indicator doesn't appear.
+
+I don't have a computer, how do I get the logcat?
+---
+[Ravanbro]: The fix I posted above is a proposed patch (diff), not yet in the build you are running. The published build still has the original code that returns `NaN` for the indicator position in merged mode, so the indicator won't appear until a maintainer merges the fix.
+
+To get logcat on Android without a computer, install a logcat reader app (e.g. "Logcat Reader" or "MatLog") from F-Droid/Play Store, filter by `GlassCapsuleDrawable` or `MusicGlassNavigationBar`, and share the lines around a tab switch. But for now the key point: the fix needs to be applied to a build first.
+
+If you can build from source, the two files to change are:
+- `extensions/music/.../MusicGlassNavigationBar.java` (MergedDockHost)
+- `extensions/shared-youtube/.../GlassCapsuleDrawable.java` (Host interface + drawIndicator/getButtonIndicator)
+
+The diff is in my earlier comment.

@@ -1,0 +1,34 @@
+=====ISSUE 6174: bug(Reddit): "Snap feed scrolling" does not work inside a community
+BODY:
+### App
+
+Reddit
+
+### App version
+
+2026.49.0
+
+### Patches version
+
+2.6.0-dev.7
+
+### Bug description
+
+When you have "snap feed scrolling" activated and go to a community like for example r/MorpheApp the feed does not snap to the closest post.
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: This issue may be a duplicate of an existing issue:
+
+- #6106
+
+If it is, please close this issue and add a 👍 to the existing issue instead.

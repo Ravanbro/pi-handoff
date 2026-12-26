@@ -1,0 +1,200 @@
+7056	bug(YouTube): Popup suggesting to check "dontkillmyapps" appears repeatedly	@smbd-az	2026-12-25T03:46:41Z
+7055	bug(YouTube): Videos in playlist are not showing	@ramverma59884-blip	2026-12-25T03:41:37Z
+7054	feat(YouTube): Remove outline from blur and liquid glass	@Blinboy69	2026-12-25T03:24:49Z
+7053	bug(YouTube): "Hide community posts" hides posts in all tabs	@ekdzn	2026-12-25T00:24:14Z
+7049	bug(YouTube): Toast error: `HoldGestureController: onWindowTouchEvent failure (length=6; index=6)`	@TheVetterI	2026-12-24T22:57:03Z
+7046	feat(YouTube): Show duration on Shorts thumbnails in feed	@Giang2506	2026-12-24T22:28:25Z
+7045	feat(YouTube Music): Live spectrogram page	@ZevroGD	2026-12-24T22:12:00Z
+7043	feat(YouTube Music): Crossfade support for NEW Morphe microG stream spoofing	@Rizki-46	2026-12-24T20:35:17Z
+7041	feat(YouTube): Option to use legacy style for "Hide preview comment" to preserve swipeable carousel cards (Ask AI / Live Chat)	@Prakhar4826	2026-12-24T20:21:03Z
+7039	feat(YouTube / YT Music): Custom package name option in "GmsCore support" patch	@kitadai31	2026-12-24T19:36:45Z
+7037	bug(YouTube): Bottom navigation bar fails to reappear on scroll up	@Prakhar4826	2026-12-24T19:08:19Z
+7035	feat(YouTube Music): Smart Downloads dashboard and AI integration	@mihisaramahabellana-prog	2026-12-24T18:26:30Z
+7033	feat(YouTube Music): Handle bLyrics HTTP 401 cache misses separately from missing lyrics	@TheGaspyGames	2026-12-24T18:10:14Z
+7032	feat(YouTube): Hide miniplayer buttons	@pseudoparenchymatous	2026-12-24T18:09:29Z
+7031	feat(YouTube Music): Manual Sonos speaker IP configuration for cross-VLAN discovery	@NaabKing	2026-12-24T18:06:48Z
+7030	bug(YouTube): MicroG token not working properly	@crabmaster89-crypto	2026-12-24T18:02:56Z
+7026	bug(YouTube): "Glass Player Controls Background" setting not working	@DomerImpson	2026-12-24T16:19:46Z
+7012	feat(YouTube Music): Skip button for SponsorBlock	@darkvortex144	2026-12-24T12:45:19Z
+7011	feat(YouTube Music): Play non-music videos	@idkupick1	2026-12-24T12:32:56Z
+7008	feat(YouTube Music): Show upload date on player	@VVispy	2026-12-24T12:11:27Z
+7003	bug(YouTube): Shorts view and like badges lose glass effect when paused	@SSaymon99	2026-12-24T10:22:37Z
+7002	feat(YouTube): Add all bookmarks button to toolbar	@ANewDawn	2026-12-24T09:49:59Z
+6997	feat(YouTube): Extend "Show full video titles in feeds" to Watch later and custom playlists	@mohdzafeer786	2026-12-24T06:59:16Z
+6994	bug(YouTube): Glass Thumbnail timestamp not updating and showing empty blur	@taha681976	2026-12-24T05:20:34Z
+6993	feat(YouTube Music): "Liquid glass" navigation bar	@malshan999	2026-12-24T05:13:57Z
+6992	feat(YouTube): Shuffle series playlists	@zxsq-cc	2026-12-24T05:09:52Z
+6990	bug(YouTube): Play Protect certification error on rooted install	@subby2006	2026-12-24T05:03:14Z
+6989	feat(YouTube): Change view count from symbol back to text	@zxsq-cc	2026-12-24T04:53:11Z
+6987	feat(Reddit): On-device captions for videos	@bin0culars	2026-12-24T04:43:59Z
+6985	feat(Reddit): Add Latest feed to "Change start page" patch	@username227	2026-12-24T04:12:47Z
+6983	feat(YouTube): Whitelist channels for DeArrow and "Restore original titles"	@Nexus20060	2026-12-24T02:15:53Z
+6975	feat(YouTube): Customizable transparent live chat overlay in landscape fullscreen	@mojitosunny10	2026-12-23T22:18:43Z
+6974	feat(YouTube / YT Music): Show prerequisite hint for unavailable settings	@98xe	2026-12-23T21:29:23Z
+6972	feat(YouTube): hide Shorts labels like "New" and "Trending"	@tomato-stuff	2026-12-23T21:16:12Z
+6971	feat(Reddit): Add filter options to post and comment flyout menus	@Sickhead01	2026-12-23T20:44:05Z
+6969	feat(YouTube): Show actual videos in History shelf on You tab	@TED-NVDusk	2026-12-23T19:14:52Z
+6961	feat(YouTube): Horizontal swipe to switch tabs in navigation bar	@kibar-offical	2026-12-23T16:27:53Z
+6960	feat(YouTube): Customize live chat appearance	@CantPickGoodUsernames	2026-12-23T16:27:07Z
+6956	feat(YouTube Music): lyrics offset per output device	@bennett-sh	2026-12-23T15:10:14Z
+6944	feat(YouTube): Quick shortcut links on channel avatar in feed	@ANewDawn	2026-12-23T10:57:30Z
+6932	feat(YouTube): Bring back Adjust miniplayer width feature (in pixels)	@mayanksh3khar	2026-12-23T07:29:29Z
+6929	bug(YouTube Music): Next song retains position of previous ending timestamp with crossfade	@PlerionPlorion	2026-12-23T04:15:40Z
+6928	bug(YouTube Music): Crossfade skips next song after "Skip non-music sections"	@PlerionPlorion	2026-12-23T04:09:24Z
+6927	feat(YouTube): Toggle for improved ambient lighting in player	@Rabert976	2026-12-23T04:00:31Z
+6926	feat(Reddit): Support for custom feeds in "Keep media viewer in subreddit"	@sunnybreaux	2026-12-23T03:42:12Z
+6922	feat(YouTube): Frosted glass blur in the header	@filiperamoncauz-hash	2026-12-23T01:54:41Z
+6921	feat(YouTube Music): Hide "Refine" button in playlists	@Macro-The-Proto	2026-12-23T01:42:06Z
+6920	feat(YouTube Music): Miniplayer progress bar when miniplayer is at the top	@15sky	2026-12-23T01:39:53Z
+6919	feat(YouTube): Allow hiding sections on the Library page	@jed84	2026-12-23T01:34:21Z
+6917	feat(YouTube / YT Music): Modular plugin system with repository support	@Jozinho-netizen	2026-12-23T01:02:32Z
+6908	bug(YouTube Music): "Force autoplay" setting disappeared	@Lach-anonym	2026-12-22T21:04:11Z
+6905	feat(YouTube): Option to reverse DeArrow default state	@gilangkpg	2026-12-22T18:54:23Z
+6904	feat(YouTube Music): Handle absent optional lyrics renderers without exceptions	@TheGaspyGames	2026-12-22T18:38:07Z
+6896	feat(YouTube): Hide Gemini, message direct Shorts top icons	@VICTOR-KENES	2026-12-22T17:47:09Z
+6894	feat(YouTube): Make "watch page ambience" more consistent	@smbd-az	2026-12-22T17:21:14Z
+6893	feat(YouTube): Add "Your videos" to "Hide You menu items"	@monkeynotmonkeylittlemonkey	2026-12-22T17:19:41Z
+6887	feat(YouTube): Offer to add upcoming live streams to the calendar	@yassine-safraoui	2026-12-22T16:02:16Z
+6886	bug(YouTube): Feed card style not rendering in light theme when "Interface accent colors" is enabled	@SSaymon99	2026-12-22T15:55:33Z
+6883	feat(YouTube): Filter created vs. saved playlists in the "You / Library" tab	@Ak73b	2026-12-22T15:11:50Z
+6881	feat(YouTube): Search bar to filter playlists in "You / Library" tab	@Ak73b	2026-12-22T15:02:38Z
+6878	bug(YouTube): Large empty space in the Shorts section of the Subscriptions tab	@Giang2506	2026-12-22T14:35:09Z
+6875	bug(YouTube / YT Music): Apps stuck loading and cannot connect to internet	@muaviarafiq	2026-12-22T14:06:38Z
+6874	feat(YouTube Music): Keep repeating song playing after internet disconnects	@reshana0	2026-12-22T14:00:59Z
+6861	feat(Reddit): Notification aggregation	@TripleEYE	2026-12-22T11:38:26Z
+6837	feat(YouTube): Show timestamped comments during playback and on the seekbar	@RMoura98	2026-12-22T00:05:11Z
+6830	feat(Reddit): Detect AI images via metadata or SynthID watermark	@aeroncastle	2026-12-21T19:27:30Z
+6825	feat(YouTube): General option to hide communities in "comments carrousel filter"	@pannenkoekissus	2026-12-21T18:00:01Z
+6823	bug(YouTube Music): "Edge-to-edge Apple-style artwork" stretches cover images and removes player button background	@SSaymon99	2026-12-21T17:34:56Z
+6817	feat: Question- thumbnail card view style option changed?	@smbd-az	2026-12-21T15:42:46Z
+6816	feat(YouTube Music): Per-provider sync offsets and quick in-player sync controls	@HyperBoss1729	2026-12-21T15:15:31Z
+6815	bug(YouTube Music): Selected button indicator does not appear when "Hide selected button indicator" is toggled off	@DomerImpson	2026-12-21T14:56:55Z
+6812	feat(YouTube Music): Add "YouTube Music Video" as animated artwork source	@subhosamanta68-stack	2026-12-21T12:43:08Z
+6809	feat(YouTube): Advanced comment sorting	@Parthpanchal124	2026-12-21T11:09:19Z
+6805	bug(YouTube): Green lines appear when quality is set to 720p	@Jake123773	2026-12-21T04:28:08Z
+6796	feat(YouTube Music): Customizable navigation bar width and position	@BlackWare-AI	2026-12-20T19:13:38Z
+6794	feat(YouTube Music): Watch music video with song audio	@kcesar09	2026-12-20T18:13:46Z
+6786	feat(YouTube): Hide movies from home feed	@RatRequiem	2026-12-20T14:34:16Z
+6783	feat(YouTube): Improve "Glass navigation bar" to reflect colors from background	@osmanzubair2001-stack	2026-12-20T13:13:03Z
+6776	bug(YouTube Music): Music videos download in 720p when 1080p is selected	@govindsinghmeena28-cyber	2026-12-20T11:14:55Z
+6769	feat(YouTube): Match "Glass Navigation Bar" bottom margin with YouTube Music	@DomerImpson	2026-12-20T09:39:54Z
+6762	feat(YouTube Music): Playback controls for Third-party Lyrics fullscreen landscape mode	@govindsinghmeena28-cyber	2026-12-20T08:09:02Z
+6758	feat(YouTube): Bring back VisionOS experimental client 1.06	@tanvir8282	2026-12-20T05:55:22Z
+6752	bug(YouTube): "Glass thumbnail badges" don't count down during inline playback	@ayushTNM	2026-12-20T01:02:20Z
+6722	feat(YouTube): Hide videos by upload date in home and subscription feeds	@DaRealXx2023xX	2026-12-19T15:51:54Z
+6720	feat(YouTube Music): Prevent auto fullscreen canvas from hiding lyrics	@dophire	2026-12-19T15:20:43Z
+6718	feat(YouTube): Hide personalized items in home feed filter bar	@lcpmd	2026-12-19T15:12:34Z
+6714	feat(YouTube): no progress for previously watched videos in youtube series	@PirateProSailor	2026-12-19T14:52:34Z
+6708	bug(YouTube): Playlist thumbnail missing in "Watch later" and "Liked videos"	@dhyeydangar59-netizen	2026-12-19T13:30:35Z
+6707	feat(YouTube / YT Music): Hide music playlists in YouTube and video playlists in YouTube Music	@rodrigoswz	2026-12-19T13:27:10Z
+6688	feat(YouTube): Hide Loop, Shuffle, Like, and Dislike buttons in the playlist panel	@mohdzafeer786	2026-12-19T07:02:32Z
+6683	feat(Reddit): Auto-hide title and navigation bars while scrolling custom feeds	@XenSide	2026-12-19T02:48:00Z
+6676	feat(YouTube Music): Disable layout updates	@TheEnby	2026-12-18T21:09:00Z
+6672	feat(YouTube): Match glass navigation bar outline with glass player buttons	@sidpardo22	2026-12-18T17:37:31Z
+6631	feat(YouTube): Size options for player overlay buttons	@ANewDawn	2026-12-18T11:11:03Z
+6623	feat(YouTube): Hide videos in series tracker	@puru-sh	2026-12-18T10:38:38Z
+6615	bug(Reddit): Scroll position snaps back down when scrolling up in comment sections	@starbeetle	2026-12-18T06:51:30Z
+6612	feat(YouTube): Hide end screen cards by default with a "Show" button	@UMA1R-01	2026-12-18T05:47:58Z
+6600	feat(YouTube): Add thumbnail option in "Export to documents"	@KarmaDian	2026-12-17T19:20:18Z
+6592	feat(YouTube): Change color of Niconico comment translations	@V1V19	2026-12-17T15:29:22Z
+6588	feat(YouTube): Custom display duration for overlay buttons	@SOLA725	2026-12-17T14:18:20Z
+6584	bug(YouTube Music): Apostrophes in lyrics show as &apos;	@antoniosillon	2026-12-17T13:39:30Z
+6566	feat(Reddit): More discreet account switcher	@TripleEYE	2026-12-17T02:55:06Z
+6557	feat(Reddit): Return to browser on back when opening external links	@majormarshee	2026-12-16T19:08:05Z
+6553	feat(YouTube): Video transcript for offline downloads	@saljoy	2026-12-16T17:58:02Z
+6541	feat(YouTube Music): Enhanced Sound Lab with equalizer and audio effects	@mihisaramahabellana-prog	2026-12-16T15:15:04Z
+6535	feat(YouTube): Lock fullscreen player mode until manually exited	@adityamall3182-beep	2026-12-16T12:51:59Z
+6534	feat(YouTube): Large thumbnail in feed	@kamik-hub	2026-12-16T12:38:07Z
+6531	feat(Reddit): Use user avatar in chat bubbles	@kunalpalekar222	2026-12-16T10:40:05Z
+6530	bug(YouTube Music): Blank white space when opening three-dot menu in playlists with "Ask Music Studio" enabled	@SSaymon99	2026-12-16T09:56:57Z
+6521	feat(Reddit): Choose between .gif and .mp4 download formats for video galleries	@BraveSoldat	2026-12-16T04:45:50Z
+6518	feat(YouTube): Add options to save or remove Mix playlists in the 3-dot menu	@mohdzafeer786	2026-12-16T03:51:22Z
+6509	feat(YouTube): self-hosted sync for "Continue watching on startup"	@barnabe-jouanard	2026-12-15T20:35:51Z
+6507	feat(YouTube): Hide normal casting devices and only show "No ADD" cast button	@VictorPozoSallent	2026-12-15T19:42:50Z
+6505	bug(YouTube Music): Crossfade counts as skipping in algorithm	@toochewie	2026-12-15T18:54:23Z
+6502	feat(YouTube): Hide accessibility controls in player	@Hmdmu98	2026-12-15T18:00:48Z
+6500	feat(YouTube): Show a description preview under the video title	@moyshiginzburg	2026-12-15T17:36:21Z
+6496	bug(YouTube Music): Songs endlessly loop loading and won't play	@d34dr4bb1t	2026-12-15T16:56:18Z
+6488	feat(Reddit): Remove top search icon in communities and profiles when nav bar search is active	@Psyquix	2026-12-15T15:05:48Z
+6487	feat(Reddit): Notification dot or count for chat shortcut in navigation bar	@Psyquix	2026-12-15T15:01:36Z
+6477	feat(YouTube):setting to disable annoying "More replies"	@cesperch-boop	2026-12-15T12:05:21Z
+6476	bug(YouTube): Audio level drops after seeking and during Shorts playback	@ng01942381544-ux	2026-12-15T11:45:26Z
+6474	feat(YouTube): Lyrics feature for music videos	@Nahsor1234	2026-12-15T11:20:23Z
+6473	bug(YouTube Music): "Apple Music player" interface disappears after minimizing	@Ahmetto7	2026-12-15T11:03:52Z
+6471	bug(YouTube Music): Lyrics not always synchronized with the song	@Helick99	2026-12-15T10:52:23Z
+6462	feat(YouTube): External translation provider for "Translate live chat"	@tuna-dots	2026-12-15T08:14:47Z
+6456	feat(YouTube Music): Match local tracks to online artist and album pages	@IlIllIl	2026-12-15T02:49:30Z
+6448	feat(YouTube Music): Block artists from playing and recommendations	@twoskullsthompson-cmd	2026-12-14T19:26:01Z
+6432	feat(YouTube Music): Apple Music artist-style title tags	@Ahmetto7	2026-12-14T13:11:22Z
+6423	feat(YouTube Music): Queue all saved albums for download	@StrandedTurtle	2026-12-14T12:10:59Z
+6422	feat(YouTube): Hide members-only Shorts in channel Shorts tab	@l205306	2026-12-14T12:08:59Z
+6416	bug(YouTube): "Glass menus" blur doesn't fill the entire menu	@qt-qwerty	2026-12-14T11:17:03Z
+6400	feat(YouTube): Auto-change interval options for "Player icon style" and "Shorts icon style"	@mohdzafeer786	2026-12-14T07:44:29Z
+6399	feat(YouTube): "Use normal speed for ASMR" option	@gimigbung-boop	2026-12-14T07:25:23Z
+6392	feat(YouTube): Hide Ask button in search	@Bumpf	2026-12-14T00:26:45Z
+6386	bug(YouTube Music): Album cover for private or user-uploaded songs not showing on Discord	@pikapictured	2026-12-13T19:40:48Z
+6384	feat(Reddit): Black 3 button navigation background with custom bar style	@CiupaSs	2026-12-13T19:30:45Z
+6382	feat(YouTube Music): Hide "No connection" bar when offline	@HyperBoss1729	2026-12-13T18:23:21Z
+6378	feat(YouTube Music): Adjustable glass style for full-screen player controls	@PixelPulseDev	2026-12-13T17:41:59Z
+6370	bug(YouTube / YT Music): Apps appear with empty spaces and cannot be opened via enter in Pixel search	@AdriandeLima	2026-12-13T13:55:52Z
+6349	bug(YouTube): "(No ads)" casting option missing for Samsung TV	@spectrum705	2026-12-13T09:00:18Z
+6336	feat(YouTube): Show only time and battery in status bar during fullscreen	@smittyzzzz	2026-12-12T20:07:21Z
+6330	feat(YouTube Music): Apple Music artist logos	@viiktr	2026-12-12T18:48:22Z
+6328	feat(Reddit): Make Popular feed match old Reddit/third-party apps	@kvb7	2026-12-12T18:10:47Z
+6327	feat(YouTube): Hide "Channel membership" comment card	@emyaqin	2026-12-12T18:07:02Z
+6324	feat(YouTube): Show titles on a channel's Shorts tab	@Al-AmeenAdewunmi	2026-12-12T16:24:19Z
+6310	bug(YouTube Music): In-app Downloads patch applies -14.0LK video loudness target instead of native -7.0LK music target	@HyperBoss1729	2026-12-12T07:27:59Z
+6293	feat(YouTube): Long-press menu to choose download method	@iSaiAss13	2026-12-11T23:17:27Z
+6289	bug(YouTube): Playback position not saved in "Watch Later" playlist after downloading	@awesomeuzdo	2026-12-11T17:58:51Z
+6286	feat(YouTube Music): Add "Disable hybrid lyrics panel" setting	@Er1arzx	2026-12-11T17:24:25Z
+6284	feat(YouTube): Add view comments option to feed flyout menu	@ANewDawn	2026-12-11T16:18:33Z
+6280	feat(YouTube Music): Add "Ask Music Assistant"	@mihisaramahabellana-prog	2026-12-11T14:31:07Z
+6260	feat(Reddit): Remove "For you" from search	@DeHaos	2026-12-11T10:34:17Z
+6246	feat(YouTube / YT Music): Import and export playlists via .txt files	@Sam4000der2	2026-12-10T21:42:30Z
+6237	feat(YouTube Music): Option to hide artist name when "Show live lyrics below track title" is enabled	@NaveenRBS	2026-12-10T18:19:03Z
+6234	feat(YouTube): Show thumbnails and titles of private videos in playlists	@UMA1R-01	2026-12-10T16:59:47Z
+6233	feat(Reddit): Load NSFW profile pictures in comments	@Sioscottecs23	2026-12-10T16:58:44Z
+6230	feat(YouTube): Improve the fullscreen video transition and the brief Grey area	@tanvir8282	2026-12-10T15:40:41Z
+6228	Thank you to our contributors	@MarcaDian	2026-12-10T15:20:33Z
+6225	feat(Reddit): Option to use gallery instead of photo picker	@67LigmaBalls67	2026-12-10T14:33:01Z
+6215	feat(YouTube): Add "You" page to start page options	@0xCuter	2026-12-10T12:50:34Z
+6177	bug(YouTube): AiSList reporting fails on all videos	@AdityaMH	2026-12-10T01:20:39Z
+6174	bug(Reddit): "Snap feed scrolling" does not work inside a community	@Nexus20060	2026-12-10T01:00:57Z
+6170	bug(YouTube): Picture-in-Picture doesn't appear when swiping out of Morphe	@S-PScripts	2026-12-09T22:27:02Z
+6167	feat(YouTube): Player buttons to lower video volume below lowest system step	@8m0	2026-12-09T20:59:34Z
+6161	feat(YouTube Music): Fully open player queue	@Sleydee	2026-12-09T18:46:28Z
+6152	feat(YouTube Music): Automatic miniplayer shape based on media type	@haiere	2026-12-09T11:48:26Z
+6151	feat(YouTube Music): Full-screen album art on Now Playing	@Elijafh736	2026-12-09T11:43:07Z
+6150	feat(YouTube): Option to export/import bookmarks	@ANewDawn	2026-12-09T11:06:55Z
+6144	feat(YouTube): Jump to date in channel feed	@Sappurit	2026-12-09T09:34:42Z
+6134	feat(YouTube): Background playback for Shorts	@crabmaster89-crypto	2026-12-09T00:52:23Z
+6114	feat(YouTube): Option to select buttons visible with "Clear screen" on Shorts	@ANewDawn	2026-12-08T16:04:06Z
+6112	bug(YouTube Music): RMM Revival lyrics prioritized instead of Spicy Lyrics	@Er1arzx	2026-12-08T15:50:33Z
+6094	feat(YouTube Music): Ambient mode	@Amine11988	2026-12-08T08:53:46Z
+6092	feat(YouTube Music): Audio effects and sound customization	@malshan999	2026-12-08T08:15:53Z
+6091	feat(YouTube): Update yt-dlp-ejs to 0.9.0 and rework player JavaScript handling	@Figim	2026-12-08T07:20:45Z
+6089	feat(YouTube): Hide "station" streaming from feed	@tanvir8282	2026-12-08T06:08:32Z
+6081	feat(YouTube): Lock miniplayer width to Glass Navigation bar	@CantPickGoodUsernames	2026-12-08T01:46:47Z
+6072	feat(YouTube Music): Automatic fallback for animated backgrounds	@Woeorr21	2026-12-07T20:16:09Z
+6068	bug(YouTube): Video watch page stuck on loading placeholders	@mraliien	2026-12-07T19:01:57Z
+6063	feat(YouTube Music): Hide arrow indicators from player UI	@rodrigoswz	2026-12-07T18:08:15Z
+6062	feat(YouTube Music): More options for Animated Artwork	@furquim87	2026-12-07T18:01:04Z
+6047	feat(YouTube): Option to save community posts	@Movizet	2026-12-07T15:16:31Z
+6046	bug(YouTube Music): Animated artwork is not cropped	@subhosamanta68-stack	2026-12-07T14:45:11Z
+6042	feat(Reddit): GmsCore support for push notifications	@asbz5978	2026-12-07T14:04:28Z
+6037	feat(YouTube): Hide sign in button on live chat	@ANewDawn	2026-12-07T11:50:46Z
+6035	bug(YouTube Music): Artwork loses rounded corners when "Spotify Canvas animated artwork" is on	@SobinZz	2026-12-07T11:41:01Z
+6034	feat(YouTube Music): Hide likes, comments and share counts on player page	@HotarunIchijou	2026-12-07T11:22:39Z
+6022	feat(YouTube): Add DLNA / UPnP support to "(No ads)" casting patch	@soramame0803	2026-12-07T06:08:36Z
+6020	bug(YouTube Music): Pause button delays when "Fade out on pause" is enabled	@sr-shishir	2026-12-07T05:00:53Z
+6019	feat(YouTube): Exclude music from "Unwatched videos" filter	@iSaiAss13	2026-12-07T04:28:05Z
+6016	feat(Reddit): Customize each color of comment indent lines	@Nexus20060	2026-12-07T02:17:23Z
+6011	feat(Reddit): Option to deactivate post reply notifications when posting	@kvb7	2026-12-06T23:54:31Z
+6004	feat(YouTube): Option to hide "Accounts" button in "You" top bar	@SomeGuyOnGithub1	2026-12-06T21:11:41Z
+6000	feat(YouTube Music): Option to hide album covers everywhere	@BadytBlender	2026-12-06T20:17:56Z
+5998	feat(YouTube Music): Spotify background playback for listens	@viiktr	2026-12-06T20:04:34Z
+5951	feat(YouTube): Option to hide Return YouTube Dislike counter from video action bar	@98xe	2026-12-05T23:22:18Z
+5941	feat(YouTube): Remember miniplayer size	@BOY0038v2	2026-12-05T20:05:36Z
+5910	feat(YouTube): Word-by-word subtitles	@peteramir	2026-12-05T12:39:11Z
+5901	feat(YouTube Music): Customize color gradient on home screen top section	@Amine11988	2026-12-05T11:15:31Z
+5894	bug(YouTube Music): Discord RPC activity freezes with a static song when you lose and regain connection	@Hiirbaf	2026-12-05T07:56:05Z

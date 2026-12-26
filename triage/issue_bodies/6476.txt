@@ -1,0 +1,85 @@
+=====ISSUE 6476: bug(YouTube): Audio level drops after seeking and during Shorts playback
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.6.0
+
+### Bug description
+
+Investigation: Playback Audio Gain Inconsistency in Morphe
+
+Environment
+
+- Device: Vivo Y03t
+- OS: Android 14 (Funtouch OS)
+- Application: Morphe Patched YouTube
+
+Background
+
+I have identified an application-specific audio behavior that occurs exclusively in Morphe Patched YouTube.
+
+The official YouTube application works normally on the same device, without the audio inconsistencies described below.
+
+This suggests that the issue may be related to the modified application's playback implementation, patch interactions, or audio handling.
+
+Observed Behavior
+
+1. Audio level changes following seek operations
+
+Using the 10-second double-tap seek gesture causes the audio output to become noticeably quieter.
+
+This behavior occurs with both forward and backward seeking.
+
+2. Inconsistent loudness during Shorts playback
+
+When moving between consecutive Shorts, the perceived audio level changes unexpectedly. Some videos play considerably quieter than others.
+
+Comparative Testing
+
+Test| Result
+Official YouTube| Works normally
+Morphe Patched YouTube| Audio instability
+Stable Volume ON| Issue persists
+Stable Volume OFF| Issue persists
+DRC Audio disabled| Issue persists
+
+Areas Worth Investigating
+
+Since the official application does not exhibit this behavior on the same device, could the investigation focus on:
+
+- Differences in audio handling between the original and patched clients.
+- Audio gain management following player seek events.
+- Audio session or playback state transitions.
+- Interactions between Morphe patches and YouTube's internal audio processing.
+- Any modifications affecting Shorts playback transitions.
+
+Expected Behavior
+
+Morphe should maintain consistent audio output during seeking and when switching between Shorts, just as the official YouTube application does on the same device.
+
+Request
+
+Could the developers investigate whether any Morphe patch or modification changes the original YouTube client's audio behavior?
+
+I would appreciate a technical explanation or a reproducible workaround that addresses the underlying cause rather than relying on volume adjustments.
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[0xrxL]: @ng01942381544-ux The first thing to do in your case is to check if patching the app only with GMS Core patch solve your issue, then increase the amount of patches until you'll not find the culprit.

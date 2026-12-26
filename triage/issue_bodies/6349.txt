@@ -1,0 +1,45 @@
+=====ISSUE 6349: bug(YouTube): "(No ads)" casting option missing for Samsung TV
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.5.0
+
+### Bug description
+
+hey guys, 
+i have update my app and stuff. and on same wifi as Tv but i dont find that second add free cast option with my tv name.  i only see the original one. 
+
+its not an android tv, its an old samsung one but it does have a youtube app and we cast trough that. 
+please help me make it work. 
+
+i also wanted to know if there is any other way i can use add-free youtube on this tv 
+
+
+
+thankyou 
+
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: This issue may be a duplicate of an existing issue:
+
+- #6022
+
+If it is, please close this issue and add a 👍 to the existing issue instead.

@@ -1,0 +1,86 @@
+=====ISSUE 7030: bug(YouTube): MicroG token not working properly
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.8.0 dev 5
+
+### Bug description
+
+Please fix it 
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="1080" height="2408" alt="Screenshot_20261224_233035_YouTube" src="https://github.com/user-attachments/assets/1079e003-a82f-422f-9211-b0524c3711fb" />
+<img width="1080" height="2408" alt="Screenshot_20261224_233026_YouTube" src="https://github.com/user-attachments/assets/89ba3921-5d59-4cb1-aa01-602e1e4ad06e" />
+<img width="1080" height="2408" alt="Screenshot_20261224_232924_YouTube" src="https://github.com/user-attachments/assets/08c40601-a7db-4fa3-bf83-2d9ef623399d" />
+<img width="1080" height="2408" alt="Screenshot_20261224_232931_YouTube" src="https://github.com/user-attachments/assets/92f7e4ce-6f8a-4522-82af-3c885c6fef69" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[LisoUseInAIKyrios]: Did you change any settings?
+
+Post a screenshot of your "Spoof video streams" settings screen 
+---
+[LisoUseInAIKyrios]: And, did you disable battery optimizations for MicroG as you were prompted to?
+
+If you turned off the battery optimizations prompt in miscellaneous settings, turn it off.
+
+**You must turn off all battery optimizations for microG**
+Some phones require special extra steps to completely turn off battery optimizations.
+---
+[crabmaster89-crypto]: > And, did you disable battery optimizations for MicroG as you were prompted to?
+> 
+> If you turned off the battery optimizations prompt in miscellaneous settings, turn it off.
+> 
+> **You must turn off all battery optimizations for microG** Some phones require special extra steps to completely turn off battery optimizations 
+
+This problem is come when I select recommended spoof streams local spoofing when I switch to 2nd till my problem is solved 
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2408" alt="Screenshot_20261224_235822_YouTube" src="https://github.com/user-attachments/assets/05372c3f-5fdb-47f5-b52e-3d867af50788" />
+
+</details>
+---
+[LandonMoran]: Is there any reason why I can't select stable volume in YouTube when on local spoofing?
+---
+[LisoUseInAIKyrios]: @LandonMoran verify stable volume is available for a video in unpatched yt, then check same video in YT Morphe.
+
+Stable volume is not available for all videos.
+---
+[LandonMoran]: The video does support stable volume and ones that support it. The button is off clickable but doesn't do anything and ones that don't support it. It's just off and not clickable at all and noticed two different behaviors with the Stable Volume button. In one case, the button is completely disabled and cannot be clicked at all; in the other, it is clickable but won't toggle between off and on (it usually starts off, and I can't turn it on).
+---
+[MarcaDian]: Share link to the video.
+---
+[LandonMoran]: This is one with no stable volume at all
+
+https://www.youtube.com/watch?v=GIU3dYL7uIs 
+---
+[LandonMoran]: This is one with table volume but it doesn't let me enable it. The button is not grayed out but when click doesn't do anything
+
+https://www.youtube.com/watch?v=XliX6tgCMak
+---
+[LisoUseInAIKyrios]: @LandonMoran Please repatch with only GmsCore support (soon to be named MicroG support), and check if it works.
+
+if it does, then repatch with more patches until stable volume is no longer available again and report back what patch is interfering.

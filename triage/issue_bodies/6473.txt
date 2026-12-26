@@ -1,0 +1,51 @@
+=====ISSUE 6473: bug(YouTube Music): "Apple Music player" interface disappears after minimizing
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.7.0-dev.1
+
+### Bug description
+
+When we minimize a song while the Apple Music player view is open, the Apple Music player interface disappears. 
+Reproduction steps1. Enable the Apple Music player feature. 
+2. Start a song
+3. Minimize and then reopen the player.
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[Ahmetto7]: The same problem occurs when updating the lyrics.
+Reproduction steps 
+1Turn on the feature. 
+2Play the song and click on the lyrics.
+3 Turn off the lyrics of thesong.
+---
+[1982FenceHopper]: Reproduced on YT Music v9.50.51 (Morphe Patches v2.7.0-dev.4) via minimizing the player
+
+Alternate steps to reproduce:
+
+1. Start song and let player maximize
+2. Minimize player and re-maximize
+3. Artwork is back to the normal YT Music one
+
+If you somewhat swipe to the left but bring it back, the Apple Music artwork does come back. Seems like a session state issue of sorts.
+
+Screen Recording: https://github.com/user-attachments/assets/c75c55f4-b7f1-4a51-a4c0-92428645fc89
+
+

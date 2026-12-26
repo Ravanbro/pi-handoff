@@ -1,0 +1,502 @@
+2239	[Feature Request] Multiple language selection option	@noob76379-source	2026-12-25T04:11:57Z
+2231	[Feature Request] Show total size when multiple videos are selected	@kamal-saad	2026-12-23T17:54:16Z
+2225	[BUG] Showing wrong hdr tag	@ri-o1	2026-12-22T15:15:27Z
+2218	new features request	@mdrakibkazi180-glitch	2026-12-21T04:22:58Z
+2213	allow specifying a path for samba / SMB share - feature suggestion	@jsghjsgh	2026-12-20T12:16:00Z
+2211	Feature Request: Add an option to show hidden files	@dawudarif	2026-12-20T06:53:33Z
+2209	[Feature Request] Add an in-app check for updates	@inzyhere	2026-12-19T01:04:07Z
+2204	[Feature Request] Option to hide timestamp and delta seconds while scrubbing	@thinkertinkering-boop	2026-12-18T02:22:39Z
+2201	Feature Request: Audio delay	@vishwatej-1455	2026-12-17T18:12:51Z
+2200	[FR] Supports horizontal and vertical flip filters	@FlootingDream	2026-12-17T18:00:28Z
+2199	[FR] The buttons at the bottom of the player support free display, hiding, and sorting	@FlootingDream	2026-12-17T17:46:36Z
+2192	[BUG] Playback speed resets to 1x when resuming a video	@sanketmudaraddi	2026-12-15T17:24:53Z
+2188	[Feature Request] Folder cover from video thumbnails (2x2 collage)	@110500xyz	2026-12-14T21:16:55Z
+2187	[Feature Request] Option for auto/manual media scan on startup	@110500xyz	2026-12-14T21:16:29Z
+2184	No button for automatic play for next video	@vnik6041-spec	2026-12-12T11:21:29Z
+2183	Feature request: restore the default decoder setting (HW/SW) in Settings	@somersbyscam	2026-12-12T10:07:48Z
+2181	[feature request] more skins please	@nodejsg	2026-12-09T07:11:37Z
+2180	[BUG] Control Interface Does Not Auto-Hide When Switching/Focusing App	@smashedr	2026-12-09T06:17:45Z
+2179	[feature request]	@gogoBBC	2026-12-08T17:30:35Z
+2178	[BUG] 	@mdaziz-07	2026-12-08T15:42:17Z
+2177	[Feature Request] Add an option to Hide subtitles by default	@ri-o1	2026-12-08T14:55:26Z
+2165	Feature Request: Add an option to switch between app icon color styles	@MDABKP	2026-12-03T14:24:55Z
+2164	Hardware decoding is not proactive	@BelialAtrocious	2026-12-02T18:56:55Z
+2163	当画面投上大屏，快乐便不再局限于一寸屏幕	@tocong2015	2026-12-02T06:17:26Z
+2160	Zoom option	@shon032181-afk	2026-11-30T19:06:55Z
+2159	[BUG] High battery consumption compared to MX Player (and other players) on same media/device	@callmebroda	2026-11-29T13:43:13Z
+2158	[BUG] can't force override subtitles anymore	@sudoshindo	2026-11-29T05:51:49Z
+2153	[Feature Request] Add more subtitle customization options (text color, outline, shadow), accessible during playback	@Arasshu	2026-11-28T10:40:12Z
+2149	Display the problem[BUG]	@xiashuidao000	2026-11-28T01:48:12Z
+2143	[BUG] ASS subtitles render with a thin fallback font and missing spaces between words	@xavimaa	2026-11-25T15:21:37Z
+2141	(Feature Request) Directly going to "latest playing video place in any playlist view" whenever we go to any playlist	@smbd-az	2026-11-21T15:16:56Z
+2140	Sleep timer	@01microsoftno-netizen	2026-11-21T04:12:53Z
+2139	[Feature Request] Auto-load subtitle files over HTTP, SMB, and FTP network connections.	@LOVE2CMOL	2026-11-21T02:40:07Z
+2133	Aspect ratio pls add manual zoom option. And add more aspect ratio. Pls in android tv version.	@shon032181-afk	2026-11-20T02:33:08Z
+2131	Dolby Vision	@rfdzfd8pj8-dotcom	2026-11-18T20:24:27Z
+2130	(Feat) Request to add "already watched duration" and "remained to watch duration" in playlists	@smbd-az	2026-11-18T10:19:00Z
+2129	[BUG] Next Player not using c2.dolby.eac3.decoder.eac3 or c2.dolby.eac3.decoder.eac3-joc decoders	@DrHurt	2026-11-17T18:37:53Z
+2125	[BUG] Multi-channel audio (EAC3/DTS) fails or hangs playback when Tunneled playback is enabled	@Bec-de-Xorbin	2026-11-15T12:48:54Z
+2115	feat : support rclone	@jtt007	2026-11-12T07:48:54Z
+2114	feat : support m4a extension	@jtt007	2026-11-12T07:46:22Z
+2113	[Feature Request] Choose subtitles without rename	@Stavros21395	2026-11-11T19:51:31Z
+2111	[Feature Request] Add an option to customize buttons under the seek bar	@x0123456789	2026-11-11T14:10:47Z
+2110	Feature Suggestions and Feedback to Improve Next Player	@junayedazha015	2026-11-11T14:10:23Z
+2105	​[Bug] Video playback falls back to software decoding; heavy stuttering when hardware decoding is forced	@Hafiz-Omer-code	2026-11-10T14:00:33Z
+2100	Suggestions for Important New Features	@abhishek86mishra	2026-11-09T17:58:22Z
+2097	[RFC] Recoverable encrypted Vault with folder hierarchy (survives app reinstall)	@DevMayen	2026-11-09T02:45:12Z
+2075	Export playlist settings	@deepmahapans	2026-11-03T19:27:31Z
+2072	[Feature] name the decoder used under HW/SW+/SW	@DrHurt	2026-11-02T13:55:04Z
+2071	[BUG] The text size option in the system's caption preferences has no effect in Next Player when system caption style is enabled	@VVaraiotoko	2026-11-02T13:34:17Z
+2066	[Feature Request] Rate / add to favourite / add to playlist button in playing video UI	@Kyogre	2026-10-31T10:36:48Z
+2057	[Feature Request] Add subtitles elevation settings	@ashishb122	2026-10-30T14:37:57Z
+2054	(Feature request) Please add feature to pin some 'playlist folders' on top.	@smbd-az	2026-10-29T17:18:05Z
+2050	(Feature) Playlist update from Watch History	@pikpak99138-jpg	2026-10-28T02:37:20Z
+2048	[BUG] Background playback does not work correctly (bug not present in v0.18).	@NextNext333	2026-10-27T15:22:16Z
+2046	Feature Request: Improve Video Management Options	@happy-redstone	2026-10-27T10:30:28Z
+2045	[BUG]	@BenziGonzalo	2026-10-26T03:56:14Z
+2044	觀看歷史	@jj9388	2026-10-25T21:51:38Z
+2042	[BUG] UI content cut off behind front punch-hole camera on Redmi K50 Pro	@roseberg1988	2026-10-25T02:34:46Z
+2041	Decoder problem	@Lucky390163	2026-10-25T02:31:52Z
+2040	[BUG] Resume / "Continue watching" position is not restored when opening a video from within the app	@aak6102	2026-10-25T02:24:05Z
+2039	[BUG] Massive new issue with FFMpeg video player	@Arshia-123	2026-10-24T21:58:46Z
+2038	[BUG] Dynamic color theme not working on Xiaomi 15 Ultra (HyperOS)	@roseberg1988	2026-10-24T17:12:31Z
+2034	Feature Request: Secure Video Vault, Enhanced Player Controls & Material 3 Expressive UI	@librespark-crypto	2026-10-24T07:38:11Z
+2033	[Feature] Option for old bottom navigation bar	@CompulsiveRacoon	2026-10-23T14:19:28Z
+2025	[BUG] AV1 playback is very laggy in Next Player, but same file plays smoothly with VLC software decoding	@yuehua525	2026-10-20T14:13:51Z
+2022	[Feature Request] Delete subtitles files along the video file	@Kyogre	2026-10-18T19:55:43Z
+2021	[Feature Request] Auto load subtitles for video files in the same directory	@qwerttvv	2026-10-18T01:25:43Z
+2020	[Bug] OutOfMemoryError and severe ION file descriptor leak during video playback	@rimONx264	2026-10-16T23:23:05Z
+2019	add buffer support	@Hafiz-Omer-code	2026-10-16T07:41:06Z
+2012	Music files and folders	@qbundp	2026-10-13T09:43:58Z
+2009	[Feature Request]Cast video to TV.	@jameswwl	2026-10-12T08:00:09Z
+2008	[BUG] Video screen keeps getting 'screen off' while on paused.	@smbd-az	2026-10-11T11:57:27Z
+2007	[BUG] "Skip silence" option keeps getting turned off everytime I exit the video and resume it.	@smbd-az	2026-10-11T09:00:32Z
+2006	[Feature Request] Remember last selected decoder mode or restore default decoder preference	@voncamel	2026-10-11T02:59:23Z
+2002	[BUG] Next player 0.19.0 does not read the USB drive via OTG	@Itsuki73	2026-10-10T15:08:36Z
+1995	Folder playback	@laszlo-kocsis	2026-10-09T20:48:10Z
+1992	Feature Request: Add an option to hide the bottom navigation bar in Settings	@lsyz6677	2026-10-09T15:51:30Z
+1990	The "Resume" button recently stopped recognizing the last video played via WebDAV.	@rianjskis	2026-10-09T11:14:52Z
+1988	[Bug] "Source Error" when playing m3u playlist stream on initial launch (Requires WiFi toggle)	@rimONx264	2026-10-08T19:31:35Z
+1978	点击继续播放按钮播放的视频没有办法切换到下一个视频	@mchhhhhhh	2026-10-05T04:00:34Z
+1971	[Feature Req] Add Video Filters (Brightness, Contrast, Saturation) for Media3/Exoplayer Playback	@Ero-gamer	2026-09-27T19:50:57Z
+1960	Option to hide status bar when controls are visible	@r3licvx	2026-09-22T10:26:54Z
+1959	Feature Request: Swipe Up to Next Video	@liaqatgulzar	2026-09-22T06:32:02Z
+1955	[Feature Request] Show progress bar / time indicator in video player lock mode	@usamaiqb	2026-09-19T07:56:16Z
+1950	Allow access to folders with .nomedia file	@Azenny1986	2026-09-17T23:44:02Z
+1949	观看历史问题	@jj9388	2026-09-17T21:05:57Z
+1943	Aspect ratio	@shon032181-afk	2026-09-15T05:21:16Z
+1942	[feature request] auto play next media can work on SMB media.	@nodejsg	2026-09-15T00:53:42Z
+1906	[Feature Add] Please Add a Disable Timestamp Display while Seeking video	@ibnu-dot	2026-09-06T09:58:03Z
+1900	[BUG] Brief frame stutters/hitches during H.265 playback at speeds ≥1.25x (hardware decoder)	@Psrpis	2026-09-02T08:31:13Z
+1899	Feature Request: Add "Watched" sort option	@Psrpis	2026-09-02T08:22:11Z
+1898	[Feature Suggestion] add auto-brightness in the swipe gesture	@CyberBonk	2026-09-01T16:21:13Z
+1896	[BUG] failed delete	@ZicoVanCo	2026-08-30T00:42:08Z
+1895	[BUG] Bug when not detecting the OTG adapter	@Itsuki73	2026-08-28T14:46:38Z
+1890	请求弹幕功能	@xiongmao1314	2026-08-25T00:13:26Z
+1884	Feature request: Setting saving option; online subtitle download option; more subtitle customisation options like xpl@yer	@smbd-az	2026-08-24T02:53:23Z
+1883	[BUG] Clearing all recent apps kills pip mode playing window, despite already all battery permission given.	@smbd-az	2026-08-24T02:25:50Z
+1880	Remember Video Zoom Mode (Icon / Gesture)
+记忆视频缩放模式（图标 / 手势）	@XYNEXT	2026-08-22T20:43:10Z
+1872	增加功能	@jj9388	2026-08-14T13:13:11Z
+1871	Feature Request	@Silveregal	2026-08-13T08:13:07Z
+1870	[BUG] Unable to stream progressive/direct download video links (e.g. GDflix) – requires full download; MX Player & VLC play in real-time	@raxelbyte	2026-08-10T07:43:27Z
+1869	[feature request] add sleep timer	@nodejsg	2026-08-09T11:55:42Z
+1866	Feature request ambient mode	@LoveChocoCat	2026-08-08T17:05:59Z
+1864	Can't pause video in Pip mode	@Jon952	2026-08-07T06:14:53Z
+1860	poor performance on android tv	@itskazemk	2026-08-04T16:16:17Z
+1859	Feature request: Zoom slider or sliding gesture for large-screen tab with mouse control	@ServantofGod99	2026-08-02T05:29:35Z
+1851	[Feature Request] Add Floating Pop-up / Overlay Window Player (Fallback for Android Go)	@yahyakhan0	2026-07-28T05:11:32Z
+1849	[Feature Request] A few suggestions to further improve Next Player’s UX and flexibility	@raxelbyte	2026-07-26T12:44:55Z
+1838	[Feature Request] Allow customizing single tap action	@amir1376	2026-07-22T12:33:29Z
+1836	[BUG] Google Play interfering with existing Git/F-Droid installations of Next Player	@Neuromek	2026-07-21T05:29:46Z
+1819	[BUG] Video thumbnail has a green line on top	@nightsper	2026-07-18T04:42:48Z
+1816	[BUG] Picture-in-Picture not working	@arijit4	2026-07-17T19:55:24Z
+1813	[ENHANCEMENT] Move 'Delete' button to a more accessible place.	@x0123456789	2026-07-17T06:42:24Z
+1812	[BUG] 连接pikpak的webdav报错403	@aizigun	2026-07-17T05:22:32Z
+1802	Redmi A5 Android 15 OTG Adapter Not Loading Videos	@Itsuki73	2026-07-16T01:13:36Z
+1797	[BUG]System-wide hardware decoder (MediaCodec) freeze during playback on Motorola Edge 40	@typhonOG	2026-07-14T09:15:20Z
+1796	[BUG] Volume bug	@dhruvdave-jpg	2026-07-14T06:42:04Z
+1794	[Needs Help] Redesign app screenshots with a neat and modern style	@anilbeesetti	2026-07-14T03:19:04Z
+1781	[BUG] Background battery drain	@YelovSK	2026-07-10T09:45:13Z
+1769	[FETURE_REQUEST] Video progressbar for folders	@majidmadadi	2026-07-03T13:29:26Z
+1752	[feature request] Can the play/pause Previous/Next button be set to hidden or moved to the bottom of the screen? Because when playing videos in portrait mode, the button block the view. (In many cases, the player control need to always be displayed) And don't dim video while controls are visible.🙏	@nodejsg	2026-06-27T04:01:55Z
+1743	[BUG] Unable to play live streaming encoded in HEVC	@SJH090	2026-06-21T08:26:52Z
+1724	Bug: External Intent data (subtitles/audio tracks) lost when app goes to background or restarts from launcher (WebDAV playback via Nova Player)	@741759768	2026-06-14T00:56:44Z
+1723	[BUG] Wrong Default Subtitle Font	@notvlexz	2026-06-13T23:44:49Z
+1722	[BUG]  app keeps rotating when video is played	@Importantamigo	2026-06-12T07:02:35Z
+1721	[feature request] can import/export app settings	@nodejsg	2026-06-11T03:54:15Z
+1719	[Feature Request] option for showing hidden or (.) folders	@MI-Musanna	2026-06-09T13:00:00Z
+1717	[Feature Request] WebVTT Subtitle Support and Custom font .ttf	@AlphaDeFcOn4	2026-06-07T18:50:42Z
+1716	[Feature Request] Audio Delay	@noobCODER912	2026-06-06T10:31:46Z
+1715	Skip silence	@brnwlshubh	2026-06-04T12:30:31Z
+1714	F droid version outdated	@suprabhaat	2026-06-02T03:38:37Z
+1712	Suggest displaying the progress of playback time during playback	@yogisr-lrg	2026-05-28T03:56:30Z
+1711	The app crashes as soon as I open it	@Hashem-Ahmed	2026-05-24T16:34:12Z
+1708	Option to select a Folder	@noobCODER912	2026-05-22T04:09:38Z
+1707	Recommend adding a function to play video on repeat from a to b.	@master-h2	2026-05-21T09:53:43Z
+1704	[BUG] Subtitle positioning issue when in portrait mode	@erelst	2026-05-18T02:59:49Z
+1701	[Feature Request] Playback subtitle controls and recent playback history	@sam-reza	2026-05-07T16:12:56Z
+1700	Feature request: implement option to hide button in now playing screen.	@max5354	2026-05-05T16:55:32Z
+1699	Suggestion/Request: Add the ability to play local Audio	@scarletsteacy	2026-05-05T15:21:02Z
+1698	[BUG] overlapping subtitles	@sp629	2026-05-04T02:36:50Z
+1697	Add an option for Dolby Vision (DV) Profile 7 Fallback	@KennyPhan123	2026-05-01T05:37:11Z
+1696	Share to Nextplayer	@h4vok-git	2026-04-30T16:43:19Z
+1695	[BUG]	@pawfix	2026-04-29T17:31:30Z
+1694	[REQUEST] Hidden folders	@Airiito	2026-04-26T11:10:07Z
+1693	F-Droid reproducible build failed	@linsui	2026-04-25T16:54:48Z
+1692	Thumbnail Feature Request	@MilesMurray	2026-04-24T02:09:18Z
+1691	Feature Request	@SuvamPro007	2026-04-20T13:28:36Z
+1687	BUG: Video player fails to detect other videos in folders containing .nomedia	@Monvey0	2026-04-17T04:51:40Z
+1686	Feature Request: implement the following 3 subtitle features	@Monvey0	2026-04-17T04:12:38Z
+1683	Feature Request: Add backward caching for network streams	@Rocker14427c	2026-04-13T17:20:14Z
+1680	[BUG] Rotation button not working on Android 16 tablets	@odkrys	2026-04-11T11:01:24Z
+1678	no Key board input in next player	@VenomX00e	2026-04-10T14:58:45Z
+1673	Request to add full translation control buttons	@mychannelya-ux	2026-04-08T02:24:23Z
+1670	[BUG] Crash	@nightznero	2026-04-05T22:36:55Z
+1669	sort per folder	@MontyZHuman	2026-04-04T14:04:17Z
+1668	run two subtitles at the same 	@MontyZHuman	2026-04-04T13:58:55Z
+1667	Subtitle matching problem	@MASKER0921	2026-04-03T02:12:34Z
+1665	Full Video Names	@matt873	2026-04-02T16:26:47Z
+1655	Add support for XML danmaku file functionality.	@nicole-cy190	2026-03-28T08:52:44Z
+1654	[Feature] add chapters support	@Crandel	2026-03-28T07:06:19Z
+1640	[FR] ASS subtitles color	@ghost	2026-03-17T07:51:26Z
+1639	[Feature Request] Add Option to Adjust Player UI Opacity.	@matt2k7	2026-03-16T19:39:26Z
+1635	Feature to download and add subtitles online	@Muhammedahmed18	2026-03-12T22:12:31Z
+1634	Customization of Player Layout Icons	@Muhammedahmed18	2026-03-12T22:09:48Z
+1628	New feature	@shaneehash	2026-03-10T02:59:50Z
+1627	[BUG] video plays with black screen and audio only	@gmankab	2026-03-10T02:07:05Z
+1626	[BUG] vtt subtitles couldn't be detected	@cruzdanielle288-coder	2026-03-09T10:21:26Z
+1624	It does not read the OTG adapter path.	@Itsuki73	2026-03-07T20:34:37Z
+1621	Please add Sleep timer ⏲️	@shajahansultan03-bit	2026-03-04T18:27:52Z
+1619	Feature suggestion	@anon-wnabe	2026-03-03T02:23:06Z
+1618	[BUG] nextplayer not adapting 120hz refresh rate	@max5354	2026-02-28T10:03:36Z
+1616	可以增加一个投屏的功能吗？	@sirT2626	2026-02-27T01:09:23Z
+1612	[BUG] occasional crash after video playback	@RafiMuhluvch33s3	2026-02-25T14:32:55Z
+1608	Need pan and zoom	@Vallooru	2026-02-22T03:29:13Z
+1605	Feature Request :- Add two finger swipe up or down to adjust playback speed.	@Ravi-Kishor	2026-02-19T16:11:31Z
+1597	Add noise reduction when playing videos	@AhmedAwad7	2026-02-16T17:56:32Z
+1596	[BUG] Audio-Video Desync and Playback Issues with Certain Video Files (720p, ~2 Hours Long)	@wrn491	2026-02-16T16:21:39Z
+1593	[Missing] Certificate Hash	@paleharp3	2026-02-15T05:44:16Z
+1592	Newly added videos not showing up	@Dx21	2026-02-15T01:59:06Z
+1590	Feature request	@Zoro-15	2026-02-12T11:06:31Z
+1586	Player Layout Icons customization	@Muhammedahmed18	2026-02-11T05:53:35Z
+1584	Feature Request (app lock)	@blretribution	2026-02-10T19:42:32Z
+1580	[BUG] crash all time when open any video	@dewo44-debug	2026-02-08T20:56:13Z
+1576	[Feature Request] Subtitle Settings (Font or Size, Position) & etc Adjustments on Video Playback like mpvKt/mpvex or MX Player	@SamadBlu	2026-02-08T12:22:56Z
+1575	[BUG] The bilingual subtitles overlap together in 0.15.1	@Qing-Novel	2026-02-08T07:52:16Z
+1574	[BUG] The background of the front camera is black when the landscape screen is displayed in version 0.15.1	@Qing-Novel	2026-02-08T07:49:17Z
+1573	[Feature request] full filename	@Faha335	2026-02-08T07:19:59Z
+1569	[FEATURE REQUEST] change the font type	@karimslimany	2026-02-07T23:21:08Z
+1568	need volume remember auto scroll down to the last played media	@jamestong420	2026-02-07T17:30:04Z
+1564	[FEATURE REQUEST]Allow toggling of Auto Play during playback	@ActionBasto	2026-02-06T22:46:41Z
+1557	[BUG] picture-in-picture mode doesn't work	@wwhho9	2026-02-05T00:45:15Z
+1555	audio function	@huanghaobaobao	2026-02-04T04:18:01Z
+1552	[BUG] double tap to seek gesture doesn't work	@pixelatedsky	2026-02-03T17:11:58Z
+1549	Feature Request - "Globally" Disable Audio	@Cr8zyIvan	2026-02-02T20:02:26Z
+1547	[FEATURE REQUEST] Let users choose folders to scan for media ( like vlc android does )	@Mr-M1M3	2026-02-01T15:12:11Z
+1546	Feature Request: "Recently Added" smart folder/view	@alegzzbo	2026-02-01T15:08:04Z
+1538	[FEATURE REQUEST] Add Remaining Time Display Adjusted for Playback Speed	@kubalav	2026-01-31T08:41:55Z
+1531	[BUG] When watching a video in landscape mode, there is a chance that the screen will switch to portrait mode when an alarm goes off. This bug does not occur 100% of the time	@ShenKang4181	2026-01-29T08:59:00Z
+1525	Battery drain	@sarancsk01-hub	2026-01-27T16:13:45Z
+1521	[Feature Request]Toggle auto play while watching	@ActionBasto	2026-01-23T21:52:46Z
+1517	Feature Requests: Support Shared Media URL Streaming + Customizable Long-Press Playback Speed	@Jaffe2718	2026-01-19T16:44:02Z
+1510	Request - Support HDR video	@bibsp	2026-01-15T09:57:16Z
+1471	Feature Request: New fields for videos.	@Aryan-Chauhan	2026-01-02T12:54:41Z
+1470	[BUG] Media library doesn't show all the video files	@VVaraiotoko	2026-01-01T12:10:14Z
+1469	[Feature request] MPEG-PS/MPEG-2 support	@Altarentys	2025-12-25T09:29:37Z
+1465	Display refresh rate issues on LTPO displays.	@rohitghali	2025-12-19T02:21:16Z
+1462	[BUG] crash in background, foreground service while app already closed	@secretmango	2025-12-13T12:45:40Z
+1461	［Function request］Users can customize the folder selection.	@LumePure	2025-12-12T01:50:12Z
+1460	Cannot run .ttml subtitles	@serrq	2025-12-09T11:39:48Z
+1458	Change video playback speed increments from 0.1× to 0.01× for finer control	@MrBKA95	2025-12-05T11:23:42Z
+1456	Feature Request: Shuffle Playback Option for Video Folders	@Yuba-alc	2025-12-02T15:51:19Z
+1453	[Feature Request] Immersive "Card Style" Video Feed & Smart Thumbnail Generation	@aransari1	2025-11-22T12:21:48Z
+1449	[Feature Request] Libass support	@peerless2012	2025-11-21T07:44:20Z
+1448	[Feature Request] URL Scheme support	@leopku	2025-11-17T07:40:48Z
+1447	A need	@noa7777	2025-11-09T01:10:42Z
+1446	[FEATURE REQUEST] Dynamic playback	@nightznero	2025-11-07T00:13:37Z
+1441	[BUG] Crash: cannot use a recycled source in createBitmap	@ThatAnnoyingVegan	2025-11-02T07:02:31Z
+1439	[BUG] subtitles doesn't appear automatically	@ryujizakiro	2025-10-28T07:23:10Z
+1437	Feature Request: Cast to kodi	@ghost	2025-10-17T03:56:04Z
+1435	[BUG] External FFmpeg Decoder Regression: Incorrect Handling of rotationDegrees: 180 in v0.14.0	@DarkLoneranger	2025-10-14T12:39:54Z
+1434	Issues section is a mess...	@VasilisKos	2025-10-13T19:36:50Z
+1432	[BUG] playback Remember	@satya1623	2025-10-12T07:44:09Z
+1431	Want to add a list option to the video playback interface	@mchhhhhhh	2025-10-12T04:30:37Z
+1430	[BUG] unmount sd-card	@dacekdec-ship-it	2025-10-10T17:37:20Z
+1429	Audio Sync	@code3AGL3	2025-10-10T12:37:54Z
+1428	Feature request	@N2022062	2025-10-09T07:07:25Z
+1423	Feature request	@king6480	2025-10-02T05:22:17Z
+1422	Update the locking function of the video playback window，	@LumePure	2025-09-27T08:16:14Z
+1421	specially Themed subtitles Not working	@Cyrus1167	2025-09-24T12:44:17Z
+1420	[Feature Request] Webdav	@kirito201711	2025-09-22T00:27:43Z
+1419	[BUG] 	@Aadesh001	2025-09-21T10:14:46Z
+1417	Feature Request : Seek Buttons 	@altCK129	2025-09-17T11:12:59Z
+1416	[Feature Request] Sleep Timer	@mthecolt	2025-09-17T04:29:36Z
+1415	[FEATURE REQUEST] Move Video	@Sergey842248	2025-09-16T18:18:13Z
+1411	[BUG] Unable to open videos in shelter app	@ujjwalmonke	2025-09-07T06:12:47Z
+1409	[FEATURE REQUEST] SUPPORT CUSTOM DE-INTERLACE AND SUPPORT PROPORTIONAL STRETCHING IN VIDEO SOURCE METADATA	@ghost	2025-09-06T18:46:18Z
+1408	Nextplayer hangs frequently on pause or end of playback	@rafnov	2025-09-01T14:36:02Z
+1406	French translation complete	@Altarentys	2025-08-29T18:25:51Z
+1404	Version of the app with keys to help translation	@Altarentys	2025-08-29T11:47:28Z
+1399	[BUG] Some videos sometimes can't be played but sometimes can	@VVaraiotoko	2025-08-22T03:12:28Z
+1392	[Feature Request] Global Subtitles control	@ghost	2025-08-15T16:39:41Z
+1381	[BUG] The bilingual subtitles overlap together	@Qing-Novel	2025-07-31T01:34:05Z
+1380	[BUG] Problem with not being able to retrieve information from videos that only contain video	@odkrys	2025-07-29T13:36:31Z
+1373	[FR] Additional options for Video management	@sahyadrix	2025-07-25T12:01:37Z
+1366	Support Custom Thumbnail Images Based on Filename Matching	@hammadbawara	2025-07-15T11:47:01Z
+1365	Option to Auto-Scroll to Last Played Media	@hammadbawara	2025-07-15T11:38:48Z
+1364	Inconsistent jvm target compatibility	@SunnyVishnu3	2025-07-13T17:31:36Z
+1363	Explicit fullscreen toggle (F key)	@markg85	2025-07-10T21:03:59Z
+1361	Filters	@SunnyVishnu3	2025-07-09T18:02:22Z
+1359	[Feature Request] Chapters and Intro/Ending Skip	@Niloy-Sarker	2025-07-06T17:50:39Z
+1354	Chapters	@SunnyVishnu3	2025-07-04T05:46:19Z
+1352	[BUG] vector shape Subtitle not render but show with plain text	@lhmmh2346894	2025-06-29T08:06:01Z
+1351	Video progress easily reset (to 00:00).	@mr-september	2025-06-28T10:24:52Z
+1347	Implement Yt dlp	@SunnyVishnu3	2025-06-25T14:21:33Z
+1343	可以像华为视频一样增加仿抖音式上下滑动切换视频功能吗	@xiaobaiyimei-001	2025-06-23T07:02:44Z
+1341	[BUG] Device sleeping restarts video when opening via external source	@qspeeter	2025-06-21T10:24:05Z
+1339	Nightly.link	@brnwlshubh	2025-06-20T04:46:44Z
+1337	[BUG] No Audio in HEVC Videos	@Gatijog	2025-06-20T00:48:45Z
+1336	[BUG] crash playing a video	@secretmango	2025-06-19T23:20:53Z
+1327	[Feature Request] Custom position of subtitle in portrait mode.	@smt2526	2025-06-14T10:29:26Z
+1324	SUBTITLE DOWNLOAD	@scarletspeedster881	2025-06-10T06:16:14Z
+1313	[Feature Request] Frame orientation for Portrait Mode	@Sowden	2025-05-31T16:48:07Z
+1300	Add scan hide content and white and black list folders and maybe add "secret media with biometric security" 	@Zzetth	2025-05-26T15:49:46Z
+1299	[BUG] Doesn't scan for media on external storage	@frieza213	2025-05-18T11:56:56Z
+1298	[Request] Hope to add a new feature: video inverted color playback.	@OriginBo	2025-05-16T07:53:28Z
+1297	[FR] mark video as watched	@iz3man	2025-05-04T15:40:58Z
+1296	[FR] last played video on startup screen	@iz3man	2025-05-04T11:03:58Z
+1294	Player UI improvements	@Uvdon	2025-05-01T17:38:49Z
+1290	[BUG] New instance for every video playing	@Blackmask-069	2025-04-28T11:54:24Z
+1289	Support mTLS / two-way SSL	@Appel-flappen	2025-04-27T11:32:38Z
+1288	Labels	@serrq	2025-04-25T14:31:09Z
+1287	Tap on text to copy the video's title in the clipboard	@serrq	2025-04-25T07:41:35Z
+1286	Sound	@wajid-9	2025-04-22T04:12:25Z
+1285	3D Half SBS needs to double the video width	@markg85	2025-04-21T02:25:09Z
+1284	Issue with Stremio - Next Player 0.13.0	@benny-danny	2025-04-16T08:40:48Z
+1283	Some videos don't play	@miteshhgoyal	2025-04-11T14:59:40Z
+1279	[Request] Allow "move to sd card" option (install on sd card)	@nimon30	2025-04-03T18:20:36Z
+1274	[Request] Remember last screen orientation	@safethumb	2025-04-01T12:25:03Z
+1273	UNABLE TO PLAY "application/vnd.apple.mpegurl" also Aksing How to Modify Retrying Function If Link Fails to Play Video	@sarkarabhay64	2025-03-31T09:25:42Z
+1269	[BUG]	@Aliaz-Aliaz	2025-03-26T18:54:27Z
+1268	[Request] Add popup to switch resuming	@safethumb	2025-03-23T12:35:44Z
+1267	[FEATURE REQUEST] In app subtitles download option	@Kakarotdesu	2025-03-21T05:03:39Z
+1266	Support for Keyboard Shortcuts	@ankitshekhawat21	2025-03-18T07:02:55Z
+1264	Add an option to reposition subtitles	@OsakaRider	2025-03-13T16:15:07Z
+1261	[BUG] resume is lost after device sleep	@izac3d	2025-03-10T00:56:29Z
+1260	Add HDR tags to HDR videos.	@Meteorsss	2025-03-09T11:09:39Z
+1258	[Request] Chromecast support	@izadiegizabal	2025-03-05T19:37:59Z
+1257	HDR	@ronfrankhill	2025-03-05T18:32:14Z
+1255	Can u add video playback synchronization across devices?where watch history would b synced across devices	@Aruraka	2025-02-23T03:50:19Z
+1254	[Feature request] Preview while seeking	@hackills	2025-02-21T14:58:48Z
+1252	[FEATURE REQUEST] Backup and restore settings to and from a local file	@Kacperrk	2025-02-15T10:28:47Z
+1251	[FEATURE REQUEST] Remember Network Stream URL and playback position	@Kacperrk	2025-02-15T10:24:01Z
+1250	[FEATURE REQUEST] Allow video speed change in 5% increments instead of 10%	@Kacperrk	2025-02-15T10:12:57Z
+1249	[FEATURE REQUEST] Remember video zoom for each video individually	@Kacperrk	2025-02-15T10:03:42Z
+1248	[FEATURE REQUEST] Dual Subtitle Support	@ghost	2025-02-10T21:51:01Z
+1246	YouTube playback through link	@29aryan29	2025-02-10T14:38:08Z
+1245	[feature request]  Play m4a files	@Gatienzo	2025-02-09T13:52:57Z
+1243	[FEATURE REQUEST] Sleep timer	@ayoubelmhamdi	2025-02-07T08:31:35Z
+1241	[BUG] Properties popup overflowing	@vedxp	2025-01-30T03:28:59Z
+1239	Feature Request Audio player	@Dhruvjdave	2025-01-28T07:00:46Z
+1238	[BUG] PGS subtitles filled top of screen with numbers	@No-Dot7369	2025-01-27T19:22:19Z
+1233	[FEATURE REQUEST] Could it hide forward/backward/pause buttons and do not block the picture when playing videos?	@tp01-gogogo	2025-01-24T08:35:50Z
+1232	[FEATURE REQUEST] Seek Speed (sec/cm) & forward/backward moving button	@tp01-gogogo	2025-01-24T08:16:54Z
+1231	【Opinions and suggestions】Trial one week experience report	@olunju	2025-01-23T05:37:50Z
+1230	Ability to display system time & battery percentage while playing video	@wjang1	2025-01-22T13:05:06Z
+1228	[BUG] Videos Not Updating	@idrakahmedrohan	2025-01-18T12:58:58Z
+1225	[BUG] Video loads too slow	@IndusAryan	2025-01-17T19:38:55Z
+1218	[FEATURE] Opensubtitles Integration	@mertsamig	2025-01-15T12:36:56Z
+1215	[BUG] Audio too loud and sometimes too low	@shockergit	2025-01-12T11:02:53Z
+1210	希望可以在扫描媒体时扫描隐藏文件夹	@Zhanhuo0	2025-01-09T08:03:29Z
+1209	Telegram Video Folder	@Hanzixt	2025-01-08T16:14:29Z
+1208	feature request	@monolit	2025-01-08T07:06:37Z
+1207	[FEATURE REQUEST] Separately change volume and brightness with gestures. Inversion in the folder list	@mak7im01	2025-01-07T18:35:15Z
+1205	[BUG] Can't play torrent sequential downloading videos	@asimovc	2025-01-06T03:46:10Z
+1202	[Enhancement] Right-handed controls 	@idrakahmedrohan	2025-01-04T13:46:04Z
+1200	[FEATURE] Hold shows the name of the button	@Do0maa	2025-01-03T17:43:05Z
+1199	[FEATURE] Thumbnail preview seeking similar to Newpipe	@Pentaphon	2025-01-03T11:25:49Z
+1160	[BUG] The display of multiline subtitles is incorrect	@xYBSx	2024-12-07T13:01:16Z
+1145	[Feature] Player Adaption for Live Streaming	@sammy-senpai	2024-12-01T15:58:31Z
+1140	[BUG] RESUME PLAYBACK not working 	@Bleedblue1221	2024-11-18T04:20:44Z
+1139	[Feature] Support for .ts Files in Android	@qpst4	2024-11-16T14:42:07Z
+1138	[BUG] 	@lsadil	2024-11-15T22:35:41Z
+1137	[BUG] Refresh Volume steps for different audio device when resumed video from background	@vivekguthikonda	2024-11-15T15:00:42Z
+1136	( Bug ) Straight Up trash subs .	@Vincracked	2024-11-11T07:10:23Z
+1135	[BUG] Why is it so hard for this app to generate thumbnails, takes multiple refresh or exit and re-open. 	@raihan-emon	2024-11-09T09:09:05Z
+1134	Swipe seek speed option	@volkannergun	2024-11-07T04:20:46Z
+1132	[FEATURE] ignore .nomedia	@castiel10k	2024-11-03T18:30:55Z
+1131	Feature Request - Data on player screen.	@NripPrajapat	2024-11-02T18:04:14Z
+1129	Remember video settings like volume, brightness and zoom percentage 	@sunnygupta007	2024-10-25T14:59:36Z
+1128	是否可增加仿抖音上下滑动切换视频的功能？	@xiaobaiyimei-001	2024-10-25T07:22:41Z
+1127	[BUG] Vertical swipe misbehaviour	@Hanzixt	2024-10-23T17:39:25Z
+1126	[BUG] Won't add all my video folders	@Hanzixt	2024-10-23T17:33:50Z
+1125	Support for .skp file	@hammedcrack	2024-10-17T04:07:05Z
+1120	[FEARURE] Add music supoort	@athretv	2024-10-10T18:54:09Z
+1119	[FEATURE]Option to permanent enable skip silence in all videos on settings 	@devilapps	2024-10-10T11:40:03Z
+1118	[FEATURE] Automatically Scan Local Subtitle Files	@tdadvocate	2024-10-10T06:20:30Z
+1117	[FEATURE] Ability to add/remove presets in playback speed dialog	@sudoshindo	2024-10-06T17:14:52Z
+1116	[FEATURE] Pause video while dialog box is visible (speed, audio, subtitles)	@sudoshindo	2024-10-06T17:06:07Z
+1115	[FEATURE - LOW PRIORITY] Player > Interface: Allow forward and backward seek increment to be set separately	@sudoshindo	2024-10-06T16:59:25Z
+1114	[FEATURE] Media Library > Scan: Only scan selected folders (whitelist mode)	@sudoshindo	2024-10-06T16:49:32Z
+1113	[FEATURE - LOW PRIORITY] Setting to make Library UI more compact (e.g. smaller folder icons and thumbnails)	@sudoshindo	2024-10-06T16:42:05Z
+1112	[BUG] Audio distortion on 5.1 and 7.1 source	@DjangoZorro	2024-10-06T12:15:36Z
+1111	Feature request	@Ash091	2024-10-05T15:09:48Z
+1110	[BUG] Volume is always high on earphones (3.5mm jack)	@S-Rushidhar-1999	2024-10-05T05:16:36Z
+1109	PiP Mode Don't Works	@HatoGreyrat	2024-10-02T20:16:39Z
+1108	[BUG] The Kito Browser is unable to invoke the next player function	@GD2021	2024-09-29T05:42:00Z
+1107	[BUG]  hdr10 videos 	@One41454	2024-09-27T09:43:28Z
+1106	[BUG] AlertDialog disappears on system-initiated process death	@nicolarevelant	2024-09-25T09:35:42Z
+1105	[BUG] AlertDialog resets on orientation change	@nicolarevelant	2024-09-25T09:34:10Z
+1104	[FEATURE] Disable subtitles by default	@keatit71	2024-09-19T15:22:27Z
+1100	[Feature Request]	@YusufOkasha	2024-09-07T21:25:26Z
+1098	[BUG] Cannot play an incomplete download MKV file with HEVC stream	@h0tk3y	2024-09-06T15:26:15Z
+1097	[BUG] won't play mp3	@mufarm	2024-09-05T21:24:17Z
+1096	[BUG] Double delete request (one from Next Player and another from Android)	@bassmadrigal	2024-09-05T18:33:01Z
+1089	[BUG] cant show all video files in a folder	@KamrulShahed	2024-09-03T11:51:09Z
+1086	Feature request	@diecko69	2024-09-01T14:44:39Z
+1081	[BUG] audio being too low.	@DeepakTCO	2024-08-29T11:43:49Z
+1079	[FEATURE] Possibility to set brightness back to Auto when swipping brightness level below 0%	@djelloul78	2024-08-28T12:05:28Z
+1078	[BUG] Subtitle size not sized back properly when switching from picture-in-picture to fullscreen aspect	@djelloul78	2024-08-28T12:00:07Z
+1075	[G-drive instant links] 	@Mrunknow3	2024-08-26T06:56:14Z
+1074	No search function and file manager support (sd card videos) not showing	@rjsinghpanwar	2024-08-25T10:04:15Z
+1071	[ Feature ] Add support for custom subtitle font	@aquinofroilan	2024-08-25T01:43:46Z
+1069	Add forward seek and reverse seek in picture-in-picture mode	@Trisplus	2024-08-24T16:21:02Z
+1063	UPnP	@shockergit	2024-08-22T04:07:38Z
+1059	Feature Request [Formats]	@waseemhehe	2024-08-21T11:19:07Z
+1054	[FEATURE REQUEST] add bookmarks function 	@Veneering7489	2024-08-18T11:20:41Z
+1051	[BUG] 	@Alfajsk317	2024-08-17T09:16:54Z
+1044	[Feature Request] Keep open after playback finishes when opening videos from other apps	@deivpaukst	2024-08-14T15:52:56Z
+1041	[Feature Request] Online subtitles downloader within the app	@onthejobtraining	2024-08-14T10:06:26Z
+1038	[FR] Hidden file	@brnwlshubh	2024-08-10T16:39:32Z
+1035	[TRANSALTION OVERLAPPING] Polish language	@rehork	2024-08-10T07:13:39Z
+1020	Important features	@vmoffset	2024-07-28T17:12:21Z
+1019	Sd card or external storage not scan[BUG] 	@AdityaMishra135	2024-07-28T11:51:46Z
+1009	Feature：Add whitelist mode to folder indexing	@goddaneel	2024-07-23T04:54:48Z
+999	[FEATURE REQUEST] Video Track Selection	@uu7157	2024-07-11T16:07:48Z
+993	[Request] Please add subtitles color option and Chromecast stream with subtitles	@filnirv	2024-07-06T12:20:35Z
+981	[ FEATURE / ENHANCEMENT ] : Ability to hide `Open local video` & `Open network stream` from the homepage.	@Aryan-Chauhan	2024-06-30T03:13:36Z
+980	vtt subtitle support	@ghost	2024-06-28T15:17:34Z
+978	Netu Tv Support	@HatoGreyrat	2024-06-24T23:23:11Z
+977	[BUG] Player Crash while doing 4k remux stream	@detyso	2024-06-24T01:23:18Z
+976	[BUG] The button for the next video always fails to function properly	@zz541843	2024-06-19T00:53:15Z
+974	Dual subtitle support? 	@slopsommelier	2024-06-18T03:20:30Z
+972	Subtitles not loading	@SuvamPro007	2024-06-15T13:57:18Z
+971	Predefined speed levels and sorting option in folders	@NikunjK8	2024-06-14T10:30:02Z
+969	This support WebDav	@NextPlayerCloud	2024-06-07T02:30:22Z
+968	功能建议	@Aurora2624	2024-06-03T04:13:01Z
+966	[FEATURE REQUEST]	@280867678	2024-06-02T00:10:56Z
+965	[FEATURE REQUEST]	@Srijan-07	2024-06-01T21:06:06Z
+964	[BUG] black screen	@Sureshgorai25	2024-05-30T07:16:02Z
+963	[FEATURE REQUEST] Please add seek buttons and option to select multiple videos at once	@garleac	2024-05-25T11:05:35Z
+960	[FEATURE] Support refresh rate change	@markg85	2024-05-17T17:36:24Z
+959	[BUG] Playback rate resets to default from slight interruption	@hrshtein	2024-05-16T14:34:28Z
+958	[FEATURE REQUEST] Opening video link by share to the app	@1372Slash	2024-05-16T13:42:05Z
+955	[BUG] Can't play video with device decoders on ChromeOS	@ghost	2024-05-14T14:39:53Z
+954	[FEATURE REQUEST] Need high playback speed upto 8x	@hrshtein	2024-05-14T09:39:42Z
+953	[Feature Request] Options for Appearance section	@asifahmad134	2024-05-12T07:05:13Z
+933	Video not playing smoothly	@luffy4u	2024-05-01T04:55:20Z
+926	[Feature request] Add support for .vtt subtitles for online video.	@D3ZOXY	2024-04-28T03:16:41Z
+924	[Feature Request] Add option support nested folders	@wu4339	2024-04-28T01:50:46Z
+921	[BUG] Need  4 seconds later disappear after delete video	@wu4339	2024-04-22T03:03:50Z
+919	[FEATURE] support  move  videos	@wu4339	2024-04-21T15:49:42Z
+917	[FEATURE] Media library folder support additional included folders via SAF. 	@wu4339	2024-04-18T02:01:00Z
+912	Add support for Night mode (Audio normalization clear dialogues)	@shockergit	2024-04-14T16:05:32Z
+909	Add external storage to the media library via SAF.	@Typhonling	2024-04-10T01:57:49Z
+905	Dolby vision playback	@amitsharma791996	2024-04-06T09:12:11Z
+904	[BUG] 	@master1274	2024-04-06T05:38:33Z
+900	[BUG] not support rtsp	@muziling	2024-04-01T15:36:17Z
+899	Implement HARDWARE ACCELERATION feature 	@max5354	2024-04-01T06:50:45Z
+897	[BUG] External SD Card scanning	@derei	2024-03-31T10:25:59Z
+895	Move SPEED AUDIO SUBTITLES button at bottom	@max5354	2024-03-30T11:09:57Z
+893	Implement loop video 	@max5354	2024-03-30T10:41:40Z
+888	Volume control options	@zenxvolt	2024-03-28T20:18:13Z
+887	PLAYBACK SPEED CARD IMPROVEMENTS	@matt873	2024-03-24T12:59:05Z
+881	java.lang.IllegalStateException: Module entity with name: nextplayer should be available	@MarcosBhai	2024-03-22T03:49:39Z
+878	0MediaCodec AudioRenderer error, index=2, format-Format(2, null, null, audio/ alac, null, -1, und, [-1, -1, -1.0, null], [2, 48000]), format_supported=YES  CANCEL  OK	@Luiasp	2024-03-15T04:59:39Z
+876	[BUG] Video goes back to the beginning as soon as the screen is locked.	@rohitghali	2024-03-11T21:17:45Z
+875	Please add tags.	@mak7im01	2024-03-08T20:25:12Z
+873	How do I increase network cache?	@rohitghali	2024-03-07T20:02:08Z
+858	Playing partially downloaded video files.	@shockergit	2024-02-17T19:45:38Z
+855	[BUG] Not supporting all the video Formats	@Kaunain26	2024-02-15T12:25:11Z
+849	[BUG] subtitle embedded into the video	@demonic-avenger	2024-02-11T16:29:15Z
+837	Many issues with Subtitles 	@ankitshekhawat21	2024-02-02T06:46:05Z
+836	Battery	@Lucky390163	2024-02-01T17:37:52Z
+835	no pan	@AlanTse1314	2024-01-31T03:23:26Z
+833	[Feature Request] 	@MAAB-FW	2024-01-29T19:12:58Z
+821	[Feature) darkening of the screen	@Noitarud	2024-01-08T21:30:56Z
+818	[BUG] aborts playback on non-fatal pause error	@Noitarud	2024-01-04T13:12:39Z
+815	[FUTURE] The ability to choose the resolution of the HLS/DASH stream	@Ilya-Ezhik	2024-01-03T06:54:46Z
+814	[FEATURE] Use Cronet network backend 	@markg85	2024-01-02T22:54:21Z
+809	external subtitle not load on webdav share	@ezatgz	2023-12-26T02:49:24Z
+804	Some format not playing , shwoing this error	@amitsharma791996	2023-12-24T06:38:41Z
+789	Ability to copy the video title	@serrq	2023-12-13T15:15:40Z
+787	Support for Stream Headers	@aktivx	2023-12-10T21:28:14Z
+783	[BUG] Seeking forward backward videos in ts format black screen	@sombresu	2023-12-09T07:49:50Z
+782	"Watched" label placed on the right upper corner of each video frame 	@serrq	2023-12-06T13:30:38Z
+781	Archive/unarchive videos	@serrq	2023-12-06T05:10:52Z
+780	Thanks, can the software support webdav in the future?	@Master-Panda	2023-12-05T15:14:25Z
+779	[Feature Requests]  support wma audio format 	@qq528	2023-12-04T02:16:08Z
+771	Add Decoder on Video Playback Screen 	@mehedi2580	2023-11-30T19:50:16Z
+757	[Feature Requests] Playlists & Repeat (+A-B)	@RDusr05	2023-11-22T11:22:04Z
+754	GUI enhancement	@serrq	2023-11-17T07:52:01Z
+753	Two, three columns options to sort videos	@serrq	2023-11-17T07:16:30Z
+744	Screen protection over "recent apps" and "screenshot"	@serrq	2023-11-16T10:14:54Z
+731	[Feature Request] Support hdr	@fredgolightly	2023-11-12T13:18:10Z
+728	[BUG] Nextplayer cannot open previously hidden files.	@sinaaj	2023-11-11T12:35:52Z
+727	[BUG] some videos do not show subtitles	@milindgoel15	2023-11-10T05:29:57Z
+726	[Feature Request] just some simple stuff to make it better	@imshinyu	2023-11-09T21:36:03Z
+724	Add support for casting videos to android TV	@its-pradeeps	2023-11-09T11:53:10Z
+722	[Feature Request] Scroll Play Speed Picker	@ngocanhtve	2023-11-08T07:23:58Z
+719	[BUG] No thumbnail of MPEG-4 part 2 videos	@VasilisKos	2023-11-06T08:03:50Z
+713	Resume playback for uri of third party apps	@anuraag488	2023-11-03T09:12:12Z
+708	Screenshot button	@ourslfs	2023-10-31T17:11:50Z
+703	This app can't remember zoom gesture	@17thRunner	2023-10-27T12:29:40Z
+701	[BUG] codec not supported ig or some other issues🤔	@HikaruIchijyo	2023-10-22T14:22:03Z
+700	crashes when opening any file	@ruboard	2023-10-22T09:08:13Z
+694	Sometimes part of Video becomes blurry 	@mjain234	2023-10-18T15:36:32Z
+693	Audio and Subtitle delay option 	@sp629	2023-10-17T05:26:56Z
+684	[Feature request] - How to know watched videos	@ngocanhtve	2023-10-10T14:55:07Z
+683	How to display resolution	@ngocanhtve	2023-10-10T13:49:57Z
+675	Suport for Dolby vision	@amitsharma791996	2023-10-09T18:55:11Z
+666	[BUG] Lock button does not stop video from switching orientation in automatic (sensor) mode	@Pentaphon	2023-10-05T07:31:18Z
+658	[BUG] Elements are too big	@chromer030	2023-10-03T11:18:28Z
+656	.mkv not supported, please add the support of .mkv (realme 10 pro +) videos also.	@icezach	2023-10-03T06:34:32Z
+648	Add option to load subtitle from link	@Gamer750	2023-09-30T20:43:56Z
+645	Add support for Custom Fonts and subtitle placement	@ghost	2023-09-29T03:15:56Z
+642	[BUG] can't play audio	@WanderMax	2023-09-27T06:58:25Z
+638	Play mts/m2ts video format like VLC player?	@NanyangTaiji	2023-09-26T08:39:10Z
+633	[BUG] 	@BlackSparkz	2023-09-25T04:39:56Z
+627	[BUG] Video fails to play!	@hrshtein	2023-09-22T16:28:47Z
+617	[BUG] Network stream is not working 	@Sureshgorai25	2023-09-20T12:34:13Z
+599	[BUG] Can't play video 	@ONDRA5	2023-09-15T07:39:19Z
+596	[BUG] App doesnt load external subtitles automatically from samba folder	@wennaspeedy	2023-09-13T13:46:21Z
+587	[Feature] Add an option to keep the screen on while the video is paused	@NoobSam777	2023-09-09T19:28:21Z
+564	[feature]restart the video automatically if it's watched more than 70% of its length	@IndusAryan	2023-09-04T11:55:08Z
+554	[BUG] Use libmpv maybe?	@aicynide	2023-08-31T13:31:54Z
+553	[FEATURE] New double tap action	@VasilisKos	2023-08-30T19:15:16Z
+539	Feature Request: Alternative Seekbar 	@HalfBloodprinc3	2023-08-26T12:12:40Z
+532	[FEAT] Option to not play video over the screen cutout	@Pentaphon	2023-08-23T03:55:17Z
+525	Performance not optimal for certain videos	@xd003	2023-08-21T13:51:38Z
+501	Select video quality while having multiple video resolution	@Gamer750	2023-08-11T08:24:55Z
+472	Some questions (buffering, ipfs, cryptography)	@markg85	2023-07-29T19:46:44Z
+468	[Feature] Pin folders	@VasilisKos	2023-07-27T13:56:01Z
+467	Is it possible to add an option to ignore .nomedia files during scan?	@odopo	2023-07-27T11:20:23Z
+464	Proper subtitle styling possibility?	@da3dsoul1	2023-07-23T16:04:45Z
+447	[Suggestion] The resume playback option could be made as a switch	@milindgoel15	2023-07-19T15:32:51Z
+409	[FEATURE] Ability to add outline to subtitles, with option to adjust outline thickness, if possible	@Pentaphon	2023-07-03T04:31:53Z
+401	[BUG] hevc 265 problems	@ghost	2023-06-30T03:21:13Z
+391	Default subs language	@VasilisKos	2023-06-26T17:38:14Z
+375	Tunneled playback option. 	@Learner00100	2023-06-21T20:15:25Z
+364	[FR] Show actual video title instead of `$filename.$extension`	@xfzv	2023-06-15T20:13:33Z
+363	[FR] Chapters navigation	@xfzv	2023-06-15T19:55:34Z
+353	[Request] mpg Support	@ghost	2023-06-11T19:35:08Z
+339	Doesn't play MKV	@HOSAINT	2023-06-05T14:40:02Z
+329	[ Feature ] add audio file	@TeaqariaWTF	2023-06-02T19:46:59Z
+314	Scrolling feels jittery	@Dragonfly-30	2023-06-01T11:36:52Z
+284	[Request] Subs selection improvements 	@VasilisKos	2023-05-27T06:25:20Z
+263	[Request] Samba support	@wennaspeedy	2023-05-21T17:34:27Z
+261	[Request] Play Torrent link media	@Pantyhose-X	2023-05-21T15:53:18Z
+255	Support dual subtitle	@xmha97	2023-05-21T00:49:27Z
+254	Move the subtitle to top	@xmha97	2023-05-21T00:48:20Z
+46	Dependency Dashboard	@renovate[bot]	2023-02-19T02:37:30Z

@@ -1,0 +1,554 @@
+====PR7058====
+fix(YouTube Music - Downloads): 1080p is saved in 720p if the AV1 decoder stops at 720p
+Fixes #6776
+
+With 1080p selected, the download was saved in 720p because the app picks AV1 and this device only decodes it up to 720p.
+
+Adds a "Force 1080p download" setting (off by default) that picks a 1080p stream the device can decode. YouTube Music prefers VP9.
+
+Tested on POCO M6 Pro 5G, Android 15, YouTube Music: 248 vp9 1920x1080 with 251 opus, 0 dropped frames.
+
+====PR7052====
+fix(YouTube Music - Casting): Next track starts twice on UPnP speakers, and Cast devices keep showing the first track
+<!-- claude-projects-attribution -->
+
+### Description
+
+Fixes how the `Casting` patch of YouTube Music changes tracks. Both problems were found on a WiiM soundbar, which shows up in the speaker list as a UPnP speaker and as a Cast device.
+
+**What goes wrong now**
+- **UPnP speakers:** the start of the next track is heard, then a short silence, then the track starts again. All tracks share one endless stream. The reload waits until the speaker has played the previous track, but by then the stream already contains the next track.
+- **Cast devices:** the title and cover stay on the first track, as they are only sent when the stream is loaded.
+- The Cast icon does not show that a speaker is connected.
+
+**What this changes**
+- Each track gets its own stream, which ends where the track ends. The next stream is handed over while the previous track still plays, with `SetNextAVTransportURI` for UPnP and `QUEUE_INSERT` for Cast. If a speaker refuses this, the next track is loaded once the previous one has been played.
+- The app announces a track after it has already written the start of it. 1.5 seconds of audio are held back, so the streams can be split at the right place.
+- Cast devices also get the length of the track, as they otherwise do not load the next track early.
+- The Cast icon is filled while a speaker is connected.
+
+**Settings** (all under `Casting`)
+- Track change, separately for UPnP speakers and Cast devices: preload the next track (default), load it after the previous one, or the original behavior.
+- An option to move the split between two tracks, for phones where it is slightly late.
+
+### Additional context
+
+- **The default changes** for everyone who uses casting. The original behavior stays available for each kind of speaker. If you prefer to keep that as the default, that is a change of one word per setting in `Settings.java`.
+- Pausing responds up to about 1.5 seconds later, because of the audio that is held back. Skipping a track loads the next one at once, without playing the rest of the skipped track. On Cast devices, playback also starts about 1.5 seconds later.
+- On Cast devices a very short gap can remain between some tracks.
+
+### Test results
+
+Tested on a WiiM soundbar, on both the UPnP and the Cast route, with YouTube Music 9.15.51. UPnP was also tested with a simulated speaker, including one that refuses `SetNextAVTransportURI`.
+
+Not tested: Sonos speakers, other Cast devices, other app versions, and `--validate`.
+
+- [x] Tested on both the **minimum** and **maximum** supported versions
+====PR7051====
+fix(YouTube - Theme): Light-mode related video and avatar-glow cards blend into white pages
+### Description
+
+Follow-up to `#6886` (`703dfaebf`). Two light-theme card cases still blended into a white page when `Interface ambient colors` is off:
+
+- **Watch page related videos**: Include the watch list in feed card detection so related video cards get the same light-mode shading (and dark-mode card color preservation) as feed cards.
+- **Avatar-glow cards**: Apply light-mode card shading to avatar-glow layouts too, and match their fade gradient to the card color so there is no white seam.
+
+### Additional context
+
+N/A
+
+### Test results
+
+- [ ] Tested on both the **minimum** and **maximum** supported versions (`21.35.448` tested; `20.26.46` not tested)
+- [x] Tested on **experimental** supported versions (`21.50.523`)
+
+====PR7044====
+feat(YouTube / YT Music): Add `Translate comments` patch
+### Description
+
+Adds a new **Translate comments** patch for YouTube and YouTube Music that automatically
+translates comments as they are shown on screen, instead of relying on YouTube's native
+per-comment translate button.
+
+- New opt-in setting, off by default. When the setting is off the hooks return the text
+  unchanged and no background work is done.
+- Only the body of a comment is translated. It is recognized by its Litho component path,
+  the same way the copy text patch recognizes it, so the author, time and buttons are
+  never translated. Replies are covered as well.
+- Only comments on screen are translated, in batches with a cache and backoff when the
+  translation provider rate limits requests, following the model of the existing
+  **Translate live chat** patch.
+- Two styles: the original comment followed by the translation in parentheses (default),
+  or only the translation. Links, mentions, timestamps and custom emojis of the original
+  comment are preserved in the original-and-translated style, and the translation inherits
+  the text color and size of the original comment.
+- YouTube uses the existing general translation settings (target language, excluded
+  languages and provider, including DeepL). YouTube Music has its own target language
+  setting under Player and uses Google Translate; its lyrics translation settings are
+  not reused.
+- The language arrays used by **Translate posts** were moved unchanged from
+  `values/youtube/arrays.xml` to `values/shared-youtube/arrays.xml` so both apps share
+  them. New strings are added only to the English `values/` resources.
+
+Related to #3470. That issue also mentions Reddit, which is not covered by this pull
+request, so it is intentionally not closed here.
+
+### Additional context
+
+Known limitations:
+
+- Only Litho comment texts are translated. Comments drawn by RenderNext are left
+  untranslated, as RenderNext only gives the identifier of the whole element and the
+  comment body cannot be told apart from the author and the buttons.
+- YouTube's native "Translate" button is left in place.
+- Very long comments (over 2,000 characters), comments without letters and lone links
+  are shown untranslated.
+- YouTube Music currently supports Google Translate only, without the DeepL provider
+  option that YouTube has.
+
+### Test results
+
+Tested on a physical device with a locally built patch bundle:
+
+- YouTube 21.35.448 (latest non-experimental target): comments are automatically
+  translated and shown correctly.
+- YouTube Music 9.35.54 (latest non-experimental target): comments are automatically
+  translated and shown correctly.
+
+Local checks, all passing:
+
+- `:extensions:youtube:testDebugUnitTest` (1,245 tests) and
+  `:extensions:music:testDebugUnitTest` (2,932 tests), including new unit tests for
+  the comment translation logic.
+- `:patches:checkStringResources`
+- `:patches:buildAndroid`
+
+Not tested: minimum and maximum supported app versions, experimental app versions,
+and Morphe Desktop CLI `--validate` (no app APKs available in the test environment).
+
+- [ ] Tested on both the **minimum** and **maximum** supported versions
+- [ ] Tested on **experimental** supported versions (Optional)
+====PR7042====
+feat(YouTube - Shorts): Hide Gemini and direct message top icons
+Closes #6896.
+
+Adds two settings under Shorts: "Hide Gemini top icon" and "Hide direct message top icon". Both are off by default.
+
+The Shorts top bar is an element, not a toolbar, so the buttons are removed from the top bar element model, the same way the chat button is hidden in NavigationBarPatch.
+
+Tested on my phone. Both icons are gone in Shorts and the rest of the top bar still works.
+====PR7029====
+feat(YouTube - Series tracker): Hide and restore individual episodes
+Closes #6623.
+
+Adds the ability to hide individual videos inside a tracked series playlist without marking them watched:
+
+- "Hide video in this series" in the episode menu inside a tracked playlist
+- "Show hidden videos" toggle to reveal hidden episodes
+- "Restore hidden video" per episode, plus "Restore all hidden videos"
+- Hidden state is stored per series and included in library backup/restore
+- Resume planning skips hidden episodes, and recovers if a hidden episode disappears from the playlist
+
+Unit tests added for resume planning with hidden episodes and for backup round-tripping of hidden state.
+====PR7020====
+feat(YouTube - Player): Tint player icons with the selected theme color
+Adds an optional setting to use the selected theme color for YouTube’s player controls.
+
+When enabled, the setting applies the theme color to supported player buttons and their text, including the main playback controls, top overlay controls, and Morphe’s custom player buttons. The setting is off by default, so existing icon colors remain unchanged unless the user opts in.
+
+The tint applies to a fixed set of player controls after their layout updates. This avoids scanning the entire player on every frame and keeps unrelated icons, such as dark icons on ad backgrounds and the miniplayer controls, unchanged. Disabled Previous/Next buttons and unavailable captions remain grey.
+
+- Tested on YouTube 21.50.524
+- Verified the theme color on the player overlay and playback controls
+- Verified the setting is off by default
+
+This PR addresses #4898. The fullscreen video action row and “More videos” button are outside this change.
+
+<img width="3040" height="1440" alt="Screenshot_20261225-000419" src="https://github.com/user-attachments/assets/4541338f-0d19-496e-bc3f-2353c672b36d" />
+
+ 
+### Test results
+
+- [ ] Tested on both the **minimum** and **maximum** supported versions
+- [x] Tested on **experimental** supported versions (Optional)
+
+====PR7018====
+feat(YouTube Music): Add `Show upload date` patch
+### Description
+
+Adds a `Show upload date` patch to YouTube Music, which shows how long ago a song or video was uploaded (such as "1 year, 6 months") under the artist name, in both the player and the song menu.
+
+The setting is in the Player settings, and is off by default. A second setting, `Show upload date as exact date`, shows the date instead (such as "Oct 25, 2009").
+
+The date is fetched from the `player` endpoint with the existing `WebRequests.requestWebRemix`, and is cached in memory. The player only fetches while the app window is visible, so nothing is fetched while songs play in the background. If a song has no upload date, nothing is shown.
+
+Closes #7008
+
+### Additional context
+
+- The player date follows the same calls that set the title and the artist, instead of `musicVideoIdHook`. That hook runs later, so the date of the previous song stayed on screen after the title changed.
+- `VideoInformationPatch` now exposes the method that returns the video ID of a player response, and the root component check of `SongMenuFilter` is now a method so it can be reused.
+- Known limitation: in Litho menus, no date is shown if the title of the song is identical to the artist text.
+
+### Test results
+
+Used on a device with 9.35.54 only (arm64, Android 16). The minimum version and the experimental versions are not tested.
+
+- [ ] Tested on both the **minimum** and **maximum** supported versions
+- [ ] Tested on **experimental** supported versions (Optional)
+
+====PR7000====
+fix(YouTube Music - Gemini support for Android Auto): Improve search result matching
+This patch improves how Morphe chooses what to play from YouTube Music’s search results when you ask Gemini to play music in Android Auto.
+
+- When multiple results match the request, prefer the order YouTube Music lists them in instead of rejecting the request.
+- Compare song titles and artist names separately, allowing for different word orders, spacing and minor spelling differences.
+- Check video titles for requested versions of songs, such as remixes, live performances and slowed recordings.
+- Avoid playing an entire album when the requested song shares its name.
+- If no clear match is found, use the first playable result unless a specific media type, such as an album or playlist, was requested.
+
+### Results
+
+Tested 655 distinct requests using the same YouTube Music search results for both versions.
+
+| Outcome | Before | After |
+|---|---:|---:|
+| Selected the requested recording | 11.0% | **79.8%** |
+| Selected something else | 8.7% | 20.2% |
+| Selected nothing | 80.3% | **0%** |
+
+Preserved 71 of 72 previously correct selections (98.6%).
+====PR6988====
+feat(Reddit): Add `Auto captions` patch
+### Description
+Adds **Auto captions** (Settings > Media > Video, off by default): captions over videos as they play in the feed, in an open post and in full screen. They are made on the phone, so the sound is not sent anywhere.
+
+- **Caption engine:** Android's on-device speech recognition (Android 13 and newer), or Gemini Nano with a fallback to Android.
+- **CC button on videos:** hides or shows the captions. Can be turned off.
+- Videos with their own captions are skipped, and so are videos with subtitles in the picture (Latin letters, usually after a few seconds).
+- Captions stay inside the video while scrolling and inside the column in `Tablet grid feed`.
+
+Works with Reddit 2026.40.0 and newer. Android requires the microphone permission for speech recognition, so Reddit asks for it. Only the sound of the video is given to the recognizer.
+
+Closes #6987
+
+### Additional context
+**New dependencies**, both in `extensions/assistant` next to `genai-prompt`, so they share its ML Kit code and are renamed with it:
+- `com.google.mlkit:genai-speech-recognition:1.0.0-beta1`: Gemini Nano engine (beta)
+- `com.google.android.gms:play-services-mlkit-text-recognition:19.0.2`: finds subtitles in the picture. The model comes through Google Play services.
+
+**Size:** the bundle grows by 460 KB (24,597 to 25,057 KB). YouTube and YT Music builds with `Settings assistant` include the larger assistant extension too.
+
+**How it works:** the `AudioTrack.write` call of the player goes through the extension. The real write always runs first and its result is returned. The Reddit extension reaches ML Kit only through `CaptionEngines`, which has no ML Kit types in its signatures. The assistant and the captions share one ML Kit initializer, because only the first list of registrars in a process is used.
+
+The questions in #6987 about the two libraries and where they belong are still open. I am happy to change either.
+
+**Known limits:** in the two column tablet grid, captions of wide videos are a little further from the edges than on other videos.
+
+### Test results
+- Applied with `--validate` on 2026.51.0, 2026.50.0, 2026.49.0 and 2026.40.0. Force-applied on 2026.45.0 to 2026.48.0. Not applied on 2026.24.0 and 2026.10.0, where the patch does nothing.
+- Phone emulator (2026.51.0): off by default, microphone prompt, feed, scrolling in an open post, full screen, CC button, videos with subtitles in the picture, fallback without Gemini Nano, settings search with AI suggestions. No crashes.
+- Tablet emulator (2026.51.0): three and two columns, portrait, wide videos, side panel, full screen. No crashes.
+- Pixel 11 Pro (2026.51.0): works.
+- Not tested: videos with Reddit's own captions. The versions below 2026.51.0 were only patched, not run.
+- Unit tests for the subtitle rules, line layout, text clean-up and audio conversion.
+
+- [ ] Tested on both the **minimum** and **maximum** supported versions
+- [ ] Tested on **experimental** supported versions (Optional)
+
+### Screenshots
+| Settings | Full screen |
+|---|---|
+| <img src="https://raw.githubusercontent.com/bin0culars/morphe-patches/aa6cc94a2b1a01105cba8ec3c2955b4fc1fe81a3/pr-6988/1_settings.png" width="300"> | <img src="https://raw.githubusercontent.com/bin0culars/morphe-patches/aa6cc94a2b1a01105cba8ec3c2955b4fc1fe81a3/pr-6988/2_full_screen.png" width="300"> |
+
+Tablet grid
+
+<img src="https://raw.githubusercontent.com/bin0culars/morphe-patches/aa6cc94a2b1a01105cba8ec3c2955b4fc1fe81a3/pr-6988/3_tablet_grid.png" width="800">
+
+Tablet side panel
+
+<img src="https://raw.githubusercontent.com/bin0culars/morphe-patches/aa6cc94a2b1a01105cba8ec3c2955b4fc1fe81a3/pr-6988/4_tablet_side_panel.png" width="800">
+
+====PR6970====
+feat(YouTube): Add `Live stream calendar` patch
+### Description
+
+Closes #6887
+
+Adds a `Live stream calendar` patch. Tapping **Notify me** on an upcoming live stream or Premiere offers to add it to the calendar of the device, and turning off the reminder offers to remove it.
+
+Both points from the issue are done:
+
+- The dialogs use the existing `CustomDialog`, and the calendar list uses `ChoiceGroup`.
+- There is a single in-app setting, **General > Add live streams to calendar**, which is off by default. When it is off, the hook returns right away.
+
+<img src="https://raw.githubusercontent.com/yassine-safraoui/morphe-patches/pr-evidence/pr-dialogs.png" alt="The dialogs to add a stream, choose a calendar, add to another calendar and remove a stream">
+
+<details>
+<summary>The setting</summary>
+
+<img src="https://raw.githubusercontent.com/yassine-safraoui/morphe-patches/pr-evidence/pr-setting.png" width="300" alt="The setting in the General screen">
+
+</details>
+
+### Additional context
+
+- **Hook:** one call at the start of the existing `CommandRouterExecuteCommandFingerprint` method. The extension reads the video id from the reminder command, then requests the title and start time without the account of the user.
+- **Permissions:** `READ_CALENDAR` and `WRITE_CALENDAR` are added to the manifest, and access is only asked for after a tap on **Notify me** with the setting on. Root installs keep the original manifest, so there the dialog opens a new event in the calendar app instead, and there is no offer to remove it.
+- **Removing:** events the patch adds have a hidden marker. If an event was edited, or only has the link of the stream, the dialog says so and shows what is different before removing anything.
+
+### Test results
+
+- [x] Tested on both the **minimum** and **maximum** supported versions
+- [ ] Tested on **experimental** supported versions (Optional)
+
+Adding and removing were tested on a phone with 20.26.46 and 21.35.448, before rebasing on the latest `dev`. After the rebase, both versions patch with `--validate` and the unit tests pass. The less common dialogs were tested on an emulator with 21.35.448. The root fallback was only tested up to opening the calendar app, not on a real root install.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+====PR6963====
+feat(YouTube - Navigation bar): Match glass player controls outline
+Closes #6672.
+
+Adds an optional setting to match the glass navigation bar outline with the glass player controls. The preview uses the same outline, and the existing appearance is kept when disabled.
+====PR6959====
+feat(YouTube - Hide layout components): Add your own text to the comments carousel and You menu filters
+### Description
+
+Closes #6825.
+
+Since 2.7.0 the comments carousel filter is a list to pick from, so your own text can't be added anymore, only through an import. Every channel has its own "(channel name)'s Community" item, which has to be found and picked one by one. The summary of the setting still says "Enter a keyword or full name (e.g., Ask, Community, Hype, Listen)".
+
+This adds a text field above the list. Saving adds the text as an entry, and it can be unticked later like the others. "Community" then hides the item of every channel.
+
+The "Library / You bottom menu filter" gets the same field, because it also matches a part of a name. The feed flyout menu and channel tab filters only match full names, so they stay the same.
+
+### Additional context
+
+21.35.448, from left to right: before, the dialog, and after adding "Community" (the carousel has 2 pages instead of 3):
+
+<img src="https://raw.githubusercontent.com/RLalithSeeker/morphe-patches/pr-evidence/evidence/carousel-filter-text.png" width="720">
+
+### Test results
+
+- [x] Tested on both the **minimum** and **maximum** supported versions
+- [ ] Tested on **experimental** supported versions (Optional)
+
+- Tested the comments carousel filter on an emulator with 20.26.46 and 21.35.448, on one channel with a Community item. Also tested removing an added text on 21.35.448.
+- I was signed out, so I did not test the "Library / You bottom menu filter".
+- As before, the setting can only be opened after the app has shown a carousel once.
+- Build and unit tests pass: https://github.com/RLalithSeeker/morphe-patches/actions/runs/51366651521
+
+====PR6958====
+feat(YouTube Music - Miniplayer): Add option to show progress bar when miniplayer is at top
+### Description
+
+Adds a toggle under **Player > Miniplayer > Show progress bar at top** (disabled by default) to keep the miniplayer progress bar visible when the miniplayer is pinned at the top of the screen while viewing lyrics, queue, or comments.
+
+Stock YouTube Music detaches `MiniPlayerTimeBar` from `WatchWhileLayout`'s bottom layer whenever the player state leaves `MINIMIZED`. This patch hooks the state-to-placement mapper method so `MAXIMIZED_PLAYER_ADDITIONAL_VIEW` and `DOCKED_ENGAGEMENT_PANEL_BELOW_MINI_PLAYER` keep the bar attached to `mini_player` when enabled.
+
+The new setting is disabled in UI and ignored at runtime whenever Glass Miniplayer's **Hide progress bar** option is active.
+
+Closes #6920
+
+### Additional context
+
+Verified on YouTube Music 9.44.56 (x86_64):
+- Progress bar renders below the top-pinned miniplayer with Lyrics and Queue open, and does not appear in the full player.
+- Bottom miniplayer behavior is unchanged.
+- Toggling **Hide progress bar** under Glass Miniplayer disables **Show progress bar at top** in settings, and disabling Glass Miniplayer re-enables it.
+
+### Test results
+
+- [ ] Tested on both the **minimum** and **maximum** supported versions
+- [x] Tested on **experimental** supported versions (Optional)
+====PR6951====
+feat(YouTube - Niconico comments): Add a color for translated comments
+### Description
+
+Closes #6592.
+
+Adds "Translated text color" to the translation settings of Niconico comments, with the same choices as the live chat setting. Only the translated part of a comment gets the color. With the "Original (translated)" style, the original text keeps the color of its author.
+
+The default is "Same as the message", so nothing changes unless a color is selected. The setting reuses the existing live chat strings, so there is nothing new to translate.
+
+### Additional context
+
+<img src="https://raw.githubusercontent.com/RLalithSeeker/morphe-patches/pr-evidence/evidence/niconico-translation-color.png" width="600">
+
+### Test results
+
+- [x] Tested on both the **minimum** and **maximum** supported versions
+- [ ] Tested on **experimental** supported versions (Optional)
+
+- Tested on an emulator with 20.26.46 and 21.35.448, using the chat replay of a Japanese stream. 21.35.448 was a build that also had other changes of mine. The default was checked on 20.26.46.
+- Added unit tests.
+- Build and unit tests pass: https://github.com/RLalithSeeker/morphe-patches/actions/runs/51338883091
+
+====PR6862====
+chore: Merge branch `dev` to `main`
+This pull request will Merge branch `dev` to `main`.
+
+## Before merging this PR
+
+- [ ] Pull & merge translations from Crowdin
+- [ ] Update MicroG download link the extension code
+
+====PR6811====
+feat(YouTube - Playback speed): Add Instagram Reels-style 2x speed lock in Shorts
+### Description
+
+Adds an optional **Lock 2x speed in Shorts** toggle (`morphe_shorts_speed_lock`, default off) under **Morphe Settings → Shorts**, implementing Instagram Reels-style hold-and-slide-down 2x playback speed lock for YouTube Shorts.
+
+#### Behavior
+- **Hold left or right edge** of a Short to play at fast speed (`CustomPlaybackSpeedPatch.getTapAndHoldSpeed()`, defaulting to `2x`), showing a top status pill (`2x speed`) and bottom hint (`Slide down to lock 2x`).
+- **Slide down and release** while holding to lock fast speed (`Locked at 2x speed` pill + `Slide down for normal speed` hint with a closed padlock icon). Locked speed persists across Shorts via `VideoInformation.onVideoIdChange`.
+- **Unlock while locked**: swipe down immediately on either edge (intercepted before the Shorts pager scrolls back), or hold and slide down until the padlock opens (`Release for normal speed`) and release, or tap the bottom hint directly. Upward swipes remain native so browsing to the next Short is unaffected.
+- **Disabled state does nothing**: when `Settings.SHORTS_SPEED_LOCK` is off (the default), the hook returns immediately without installing a `Window.Callback`, adding observers, or creating any views.
+
+#### Summary of changes
+- Added `patches/src/main/kotlin/app/morphe/patches/youtube/video/speed/shorts/ShortsSpeedLockPatch.kt` (registered as a dependency of `playbackSpeedPatch` in `PlaybackSpeedPatch.kt`).
+- Added `extensions/youtube/src/main/java/app/morphe/extension/youtube/patches/playback/speed/ShortsSpeedLockPatch.java` using native Morphe APIs (`Settings`, `VideoInformation`, `CustomPlaybackSpeedPatch`, `RememberPlaybackSpeedPatch`, `Utils`, `StringRef`, `Logger`) with zero reflection.
+- Exposed package-private `RememberPlaybackSpeedPatch.setSpeedmasterActive(boolean)`.
+- Added `Settings.SHORTS_SPEED_LOCK` (`morphe_shorts_speed_lock`, default `FALSE`).
+- Added English string resources in `patches/src/main/resources/addresources/values/youtube/strings.xml` using `%s` placeholders.
+
+### Additional context
+
+- This PR contains **only** the Shorts playback speed lock feature (ported from `awesome-vaibhav-07/morphe-custom-youtube-patches`).
+- Locally, `:patches:compileKotlin` succeeded. Full local Gradle compilation of `:extensions:youtube` requires JDK 21 because `:extensions:assistant:library` pulls `litertlm-android-0.19.1` (class file version 65.0), and only JDK 17 was available on this machine. Please let CI verify `:extensions:youtube`.
+- Related prior discussion: #3482 (closed).
+
+### Test results
+
+- [x] Tested on both the **minimum** and **maximum** supported versions
+- [x] Tested on **experimental** supported versions (Optional)
+
+====PR6750====
+feat(YouTube - Captions): Remember caption choices by channel
+### Description
+
+Adds optional per-channel memory for captions in regular videos:
+
+- **Remember captions by channel** saves the manual captions on/off choice for each channel. Channels without a saved choice use the current Automatic captions mode.
+- **Remember bilingual captions by channel** saves the Bilingual captions switch from the player menu for each channel. Channels without a saved choice use the default switch.
+- Both settings are enabled by default. The current playback's manual choice still takes precedence.
+- Reset preferences clear saved channel visibility choices and saved channel bilingual choices. Changing the regular video Automatic captions mode also clears saved channel visibility choices.
+
+This is built on the reworked caption flow from #6499 and #6606: visibility checks use the saved channel choice only when the current playback has no manual selection, and bilingual enablement is resolved per video/channel. Saved channel state is stored in one JSON setting excluded from settings export. Shorts visibility behavior is unchanged.
+
+### Additional context
+
+No matching feature request issue was found, so this is submitted as an improvement to the existing Captions settings. Channel memory is keyed by channel ID (max 128 characters) and keeps the channel name for future UI use.
+
+### Test results
+
+- [ ] Tested on both the **minimum** and **maximum** supported versions
+- [ ] Tested on **experimental** supported versions (Optional)
+- [x] Not built or tested on a device in this environment
+
+- `./gradlew :extensions:youtube:testDebugUnitTest` — 1195 tests passed, including 6 new `CaptionChannelMemoryTest` tests.
+- `./gradlew :patches:checkStringResources` — passed.
+- `./gradlew :patches:buildAndroid` — succeeded.
+- `./gradlew :patches:test` — could not run in this environment: JUnit Jupiter test discovery fails with `EngineDiscoveryRequest` before running tests (local launcher issue also noted in #6690).
+====PR6659====
+feat(YouTube - Hide layout components): Add option to default comments to Newest first
+### Description
+
+Closes #5330.
+
+Adds an **Open comments sorted by newest** setting under Hide layout components that selects the 'Newest first' sort option by default when the comments panel opens, while still allowing manual sort changes.
+
+Split from #6590.
+
+### Additional context
+
+N/A
+
+### Test results
+
+- [ ] Tested on both the **minimum** and **maximum** supported versions
+- [ ] Tested on **experimental** supported versions (Optional)
+- [x] Not built or tested on a device in this environment
+
+====PR6621====
+docs: Add AGENTS.md and morphe-patches skill
+### Description
+
+Adds `AGENTS.md` and `.agents/skills/morphe-patches/`( skill ) so AI coding agents have repo-specific guidance for creating and maintaining patches in `MorpheApp/morphe-patches`.
+
+Closes #
+
+### Additional context
+
+Documentation-only change for Morphe core apps (YouTube, YouTube Music, Reddit, and Shared/All).
+
+### Test results
+
+- [ ] Tested on both the **minimum** and **maximum** supported versions
+- [ ] Tested on **experimental** supported versions (Optional)
+====PR5994====
+feat(YouTube): Add `Language learning toolkit` patch
+### Description
+
+Adds a **Language learning toolkit** patch with its own settings screen. The features are off by default.
+
+- **Tap to define:** tapping a word in the captions shows its translation and dictionary senses, as a sheet or a small bubble. It can read the word aloud, and pause the video until the card is closed.
+- **Word bank:** saves words per language and colors caption words as new, seen, learning or learned. Words can be edited and exported.
+- **Group word forms:** files inflected forms under their dictionary form ("ging" under "gaan"), using Wiktionary.
+- **Seek by subtitle:** a double tap jumps to the previous or next caption line. Only applies if captions are on and in a studied language.
+- **Pause after each subtitle,** with an optional player button.
+- **Match captions to the audio:** starts captions in the language spoken in the video.
+
+Works alongside the existing caption settings: it uses the same language dialog, takes "Known languages" into account, and with bilingual captions only handles the line in the video's language.
+
+### Additional context
+
+**Size:** about 7,900 added lines in 61 files, mostly in the extension's `languagelearning` package. I can split it, for example into tap to define, word bank and playback features.
+
+**Changes to existing features**
+- Voice over translation gains DeepL and an optional Google Cloud Translation key. Both features share the translation service setting.
+- The language dialogs can also be searched by English name ("Swedish" finds "Svenska").
+
+**Hooks:** new fingerprints for the caption cue constructor, the caption track change event and the caption line's text setter. Others are reused from the caption patches.
+
+**Network:** tapped words go to Wiktionary and, when needed, the selected translation service or Google. With the word bank and "Group word forms" on, unknown caption words are also looked up on Wiktionary in the background, at most one every 5 seconds.
+
+**Known limitations**
+- For ambiguous words, the first dictionary entry decides the group. French "suis" is always filed under "être", never "suivre".
+- Seeking by line only knows the lines the player has loaded, and seeks by time otherwise.
+- After seeking while paused, the previous line can stay on screen until playback continues.
+
+### Test results
+
+- [ ] Tested on both the **minimum** and **maximum** supported versions
+- [x] Tested on **experimental** supported versions (Optional)
+
+- `--validate` passes on 20.26.46, 21.23.492, 21.35.448, 21.49.124 and 21.50.524. The patch needs 21.15 and skips older versions with a warning.
+- Used on 21.35.448 and 21.50.524 (Samsung SM-X930, Android 17): tap to define, pausing and resuming, word colors, the word bank, and seek by subtitle with captions in a studied and an unstudied language.
+- Not yet run on a device with 21.23.492.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+====PR5791====
+feat(YouTube Music): Share song and collection playback in Jam sessions
+### Description
+
+When a Morphe Music listener joins an internet Jam, choosing a song from search should play it for everyone and preserve the rest of Up next. Pressing Play on an album or playlist should switch the room to that collection. A companion that only sees the resulting player queue cannot reliably distinguish those gestures.
+
+This extends the existing Jam playback hook and Binder API with explicit song and collection requests. A capable host can insert and play the selected row or dispatch a native playlist playback endpoint. An internet host’s own song selection uses the same insert-and-play operation. The listener also sees the joined room in the Jam bar and panel and can leave from there.
+
+### Additional context
+
+The internet companion advertises support only after a compatible host and relay negotiate the feature. The [Jam Layer fork](https://github.com/anwarulislam/Jam-Layer) and [ytm-rs desktop fork](https://github.com/anwarulislam/ytm-rs/tree/jam-room-codes-macos) implement the matching requests. This lets Android and desktop listeners share a session across networks. The existing local Jam path remains available.
+
+### Test results
+
+- Compiled the changed Java classes against the current development extensions. Three JUnit tests cover a song with playlist context, both collection endpoint forms, and invalid input.
+- Built a [2.4.0-based preview bundle and signed companion APK](https://github.com/anwarulislam/Jam-Layer/releases/tag/ytmrs-1.5.3). The Morphe CLI lists the Jam patch in the bundle. All 69 companion tests passed, including live Cloudflare room and permission checks.
+- Ran the desktop host against a JVM guest using the release companion’s protocol code. Selecting a song preserved Up next. Selecting *After Hours* switched the room to all 14 tracks. A subsequent playlist selection switched it to 100 tracks. The test used live collection metadata and local audio fixtures.
+- The full local Morphe Gradle build stopped while downloading the wrapper distribution. The upstream CI run awaits maintainer approval. The device checks below are pending.
+
+- [ ] Tested on both the **minimum** and **maximum** supported versions
+- [ ] Tested on **experimental** supported versions (Optional)
+

@@ -1,0 +1,122 @@
+=====ISSUE 6886: bug(YouTube): Feed card style not rendering in light theme when "Interface accent colors" is enabled
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.7.0
+
+### Bug description
+
+When "Interface accent colors" is enabled and the feed style is set to "Cards with comments, likes, a save button, and avatar highlight," the card style does not render in the light theme. Everything works fine in the dark theme.
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="1268" height="2756" alt="Screenshot_2026-12-22-16-47-14-817_app morphe android youtube" src="https://github.com/user-attachments/assets/11e11bd8-52db-46b1-a3d7-13cbc8fd3553" />
+
+<img width="1268" height="2756" alt="Screenshot_2026-12-22-16-46-58-396_app morphe android youtube" src="https://github.com/user-attachments/assets/7c4d2ccd-b44a-4ee8-a324-b74a9bae6ae9" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: This issue may be a duplicate of an existing issue:
+
+- #6435
+
+If it is, please close this issue and add a 👍 to the existing issue instead.
+---
+[0xrxL]: @sabopura Can you check this?
+---
+[0xrxL]: @SSaymon99 Try this: https://github.com/MorpheApp/morphe-patches/actions/runs/51624085897/artifacts/17783779277
+---
+[SSaymon99]: > @SSaymon99 Try this: https://github.com/MorpheApp/morphe-patches/actions/runs/51624085897/artifacts/17783779277
+
+@0xrxL Card layout works in light theme, but the top nav bar isn't tinted with the accent color. Turning off UI highlighting also makes the bottom card bar look like a stretched channel avatar.
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot_2026-12-24-18-53-52-539_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/9713db6a-1e40-47f8-bfa5-92554bf95f09)
+![Screenshot_2026-12-24-18-56-30-520_app.morphe.android.youtube-edit.jpg](https://github.com/user-attachments/assets/c0d37de4-c6b4-4652-bd2b-b53cb3a406a3)
+
+</details>
+
+
+
+---
+[0xrxL]: @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51648209563/artifacts/17793791220
+---
+[SSaymon99]: > @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51648209563/artifacts/17793791220
+
+@0xrxL The top navigation bar is now tinted with the UI highlight colors. However, when highlighting is disabled and the card style with channel avatar glow is enabled, the bottom bar of the cards looks like a stretched channel avatar. And when the feed view with like, comment, and save video buttons is enabled, the card styling disappears in light theme—assuming the UI highlight option is turned on.
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot_2026-12-24-21-23-18-810_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/bb37159d-e273-45cb-941a-56be2416fb3c)
+
+![Screenshot_2026-12-24-21-17-33-825_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/dc684a7d-b306-46d5-a2fa-d5f02966e892)
+![Screenshot_2026-12-24-21-25-14-730_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/b4fa6410-5053-47e6-a11c-a5538cb14cd2)
+
+</details>
+
+
+
+
+---
+[0xrxL]: @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51663688166/artifacts/17800268212
+---
+[SSaymon99]: > @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51663688166/artifacts/17800268212
+
+@0xrxL Well, now the cards for "likes, comments, and saving videos" are broken in light mode. The cards are only visible if UI highlighting is enabled. Everything works fine in dark mode.
+Though after restarting the app, they sometimes display normally—but then the background turns kind of pinkish.
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot_2026-12-24-23-12-18-115_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/8df8c889-4c83-49af-95d2-50d97b6d87c0)
+![Screenshot_2026-12-24-23-12-14-525_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/d680f790-6020-473c-a57c-597eed5cca05)
+
+</details>
+
+
+
+
+
+
+---
+[0xrxL]: @SSaymon99 Post logs.
+---
+[SSaymon99]: > @SSaymon99 Post logs.
+
+@0xrxL ![YouTube_Morphe_Debug_Logs_2026-12-24.txt](https://github.com/user-attachments/files/36822008/YouTube_Morphe_Debug_Logs_2026-12-24.txt)
+
+
+---
+[0xrxL]: @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51699021583/artifacts/17814517067
+---
+[sabopura]: @0xrxL Sorry, I missed your mention earlier.
+
+I opened #7051 as a follow-up to `703dfaebf` for two light-mode card cases that still blended into white pages when `Interface ambient colors` is off:
+- Watch page related video cards
+- Avatar-glow feed cards (with the fade gradient matched to the card color)
+
+@SSaymon99 Could you check if this build fixes those for you?
+https://github.com/MorpheApp/morphe-patches/actions/runs/51690344172/artifacts/17811116048
+
+---
+[0xrxL]: Well...we have a double chance of fixing it now.

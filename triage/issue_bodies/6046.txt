@@ -1,0 +1,60 @@
+=====ISSUE 6046: bug(YouTube Music): Animated artwork is not cropped
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.6.0-Dev.4
+
+### Bug description
+
+Animated artwork crop problem. It will be not crop.
+
+Example -
+
+Other app playing animated artwork without cropped - 
+
+<details><summary>Details</summary>
+<p>
+
+Image- <img width="1080" height="2400" alt="Screenshot_20261207-195957 Files by Google" src="https://github.com/user-attachments/assets/e1728aad-8c1b-4858-8a3b-daaf47402821" />
+
+https://github.com/user-attachments/assets/3d32fa6a-e0d6-47b4-9e4a-54e549c8c278
+
+</p>
+</details> 
+
+
+
+
+
+YouTube Music- 
+
+<details><summary>Details</summary>
+<p>
+
+Image- <img width="1080" height="2400" alt="Screenshot_20261207-200018 Files by Google" src="https://github.com/user-attachments/assets/af1072ca-6a1e-4f97-91f6-d5ecd8b425fd" />
+
+https://github.com/user-attachments/assets/3b79e601-2dca-4aae-b72b-a0727937c4aa
+
+</p>
+</details> 
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+

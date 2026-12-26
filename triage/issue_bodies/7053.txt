@@ -1,0 +1,31 @@
+=====ISSUE 7053: bug(YouTube): "Hide community posts" hides posts in all tabs
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.7.0
+
+### Bug description
+
+In the settings, only the "Hide in home feed and related videos" toggle is turned on, and all other toggles are turned off. However, community posts are not visible in any tab.
+​In RVX, the setting was "Show in subscription feed," whereas in the recently updated Morphe, it is "Hide in subscription feed." Could you please check whether this is due to a difference in the code or an issue with the YouTube app itself, and fix it?
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[0xrxL]: @ekdzn Try this: https://github.com/MorpheApp/morphe-patches/actions/runs/51699021583/artifacts/17814517067

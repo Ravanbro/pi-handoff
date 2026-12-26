@@ -1,0 +1,187 @@
+=====ISSUE 6386: bug(YouTube Music): Album cover for private or user-uploaded songs not showing on Discord
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.5.0
+
+### Bug description
+
+1. Play any private/user-uploaded song
+2. Go to Discord and see all info got sent correctly except the album cover
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="1990" alt="Screenshot_20261213_143630" src="https://github.com/user-attachments/assets/d4508ddf-2da4-44d8-b3f8-1f41b7477863" />
+
+</details>
+
+### Error logs
+
+```shell
+ExternalPoTokenProviderPreference: onActivityResumed
+ExternalPoTokenProviderAboutPreference: onActivityResumed
+CrossfadePatch: onActivityStart
+CrossfadePatch: Auto-advance monitor started
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@118300300(FrameLayout vis=0 clickable=true) parent@204265941(LinearLayout) btn@1413339(FrameLayout vis=8 clickable=true) parent@263427960(LinearLayout) [x2]
+SpoofVideoStreamsPatch: Player uses SABR: false for: 94MJX6hn4jQ [x2]
+PrioritizeVideoQualityPatch: videoId: 94MJX6hn4jQ, maxHeightAVC: 1080, maxHeightVP9: 1080, shouldRemoveVP9: false
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@118300300(FrameLayout vis=0 clickable=true) parent@204265941(LinearLayout) btn@1413339(FrameLayout vis=8 clickable=true) parent@263427960(LinearLayout)
+PrioritizeVideoQualityPatch: videoId: 94MJX6hn4jQ, maxHeightAVC: 1080, maxHeightVP9: 1080, shouldRemoveVP9: false
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@118300300(FrameLayout vis=0 clickable=true) parent@204265941(LinearLayout) btn@1413339(FrameLayout vis=8 clickable=true) parent@263427960(LinearLayout)
+CrossfadePatch: Auto-advance monitor: pos=106950ms dur=137000ms remaining=30050ms trigger@5300ms
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@118300300(FrameLayout vis=0 clickable=true) parent@204265941(LinearLayout) btn@1413339(FrameLayout vis=8 clickable=true) parent@263427960(LinearLayout) [x46]
+CrossfadePatch: Auto-advance monitor: pos=111941ms dur=137000ms remaining=25059ms trigger@5300ms
+CrossfadePatch: Auto-advance monitor: pos=116992ms dur=137000ms remaining=20008ms trigger@5300ms
+CrossfadePatch: Auto-advance monitor: pos=121921ms dur=137000ms remaining=15079ms trigger@5300ms
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@118300300(FrameLayout vis=0 clickable=true) parent@204265941(LinearLayout) btn@1413339(FrameLayout vis=8 clickable=true) parent@263427960(LinearLayout) [x55]
+CrossfadePatch: Auto-advance monitor: pos=126995ms dur=137000ms remaining=10005ms trigger@5300ms
+CrossfadePatch: onActivityStop
+MusicActivityHook: Remember repeat state enabled: false
+Utils: Dark mode status: true
+ColorPickerPreference: setText: #FF00D400
+ColorPickerPreference: setText: #FFFFFF00
+ColorPickerPreference: setText: #FFCC00FF
+ColorPickerPreference: setText: #FF00FFFF
+ColorPickerPreference: setText: #FF0202ED
+ColorPickerPreference: setText: #FF008FD6
+ColorPickerPreference: setText: #FF395699
+ColorPickerPreference: setText: #FF7300FF
+ColorPickerPreference: setText: #FFFF9900
+ColorPickerPreference: setText: #0F0F0F
+ToolbarPreferenceFragment: Removing preference: morphe_about
+ColorPickerPreference: setText: #FF00D400
+ColorPickerPreference: setText: #FFFFFF00
+ColorPickerPreference: setText: #FFCC00FF
+ColorPickerPreference: setText: #FF00FFFF
+ColorPickerPreference: setText: #FF0202ED
+ColorPickerPreference: setText: #FF008FD6
+ColorPickerPreference: setText: #FF395699
+ColorPickerPreference: setText: #FF7300FF
+ColorPickerPreference: setText: #FFFF9900
+ColorPickerPreference: setText: #0F0F0F
+ReturnYouTubeDislikeDebugStatsPreferenceCategory: Updating stats preferences
+BaseSearchViewController: Collected 347 searchable preferences
+ExternalPoTokenProviderPreference: onActivityResumed
+ExternalPoTokenProviderAboutPreference: onActivityResumed
+CrossfadePatch: Auto-advance: monitor trigger at remaining=5247ms (fadeDuration=5000ms)
+CrossfadePatch: Auto-advance: TRIGGER FIRED outgoing=@110544926 coordExo=@110544926 fadeDur=5000ms state=3 pos=131753 dur=137000
+CrossfadePatch: Auto-advance: dispatched MEDIA_NEXT key event
+CrossfadePatch: Traversed 3 delegates -> yih
+CrossfadePatch: stopVideo(5): pos=131790ms dur=137000ms remaining=5210ms queueAdvancedByMonitor=true -> AUTO-ADVANCE
+CrossfadePatch: stopVideo(5): STARTING crossfade [paused=false wasInVideo=false]
+CrossfadePatch: Current player state=3 class=bxi
+CrossfadePatch: Pre-factory shared state: cqb=true
+CrossfadePatch: Factory created player @169620929 [created=7 released=6 outstanding=1]
+CrossfadePatch: Post-factory shared state: cqb=true newExo=169620929
+CrossfadePatch: Factory did not re-set timeline (expected on 9.x, field is final, restoring)
+CrossfadePatch: swap: coordinator -> @169620929 (from @110544926)
+CrossfadePatch: outgoing re-enable check: playerIsPlaying=true msSincePause=936129ms -> wasPlaying=true
+CrossfadePatch: 9.x: re-enabled outgoing player @110544926
+CrossfadePatch: stopVideo(5): auto-advance + queue already advanced, BLOCKING natural-end
+VideoInformation: VideoInformation: initialized
+SegmentCategory: updateEnabledCategories
+SegmentPlaybackController: Initialized SponsorBlock
+CrossfadePatch: stopVideo/STOP(1): ALLOW, 9.x native cycle (crossfade in progress)
+SpoofVideoStreamsPatch: useMediaSessionFeatureFlag is set on
+StreamingDataRequest: Fetching streams without a player request for: hHv_t4ivYzk
+StreamingDataRequest: Set auth header: TV_SIMPLY, videoId: hHv_t4ivYzk
+StreamingDataRequest: Fetching video stream for: hHv_t4ivYzk using client: TV_SIMPLY
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@118300300(FrameLayout vis=0 clickable=true) parent@204265941(LinearLayout) btn@1413339(FrameLayout vis=8 clickable=true) parent@263427960(LinearLayout)
+DiscordRpcManager: Discord presence updated with the Discord app
+FixRecycledBitmapPatch: Bitmap copied
+ScrobbleManager: new song detected: Bodies - Kendrick Lamar
+AppleMusicArtworkPatch: Song changed: Bodies|Kendrick Lamar|null
+CrossfadePatch: Poll: state -> 1
+StreamingDataRequest: video: hHv_t4ivYzk took: 151ms
+StreamingDataRequest: Debug: Ignoring unplayable video (TV_SIMPLY), videoId: hHv_t4ivYzk
+StreamingDataRequest: Debug: Ignoring unplayable video (TV_SIMPLY), reason: This video is not available
+StreamingDataRequest: Set auth header: TV_SABR, videoId: hHv_t4ivYzk
+StreamingDataRequest: Fetching video stream for: hHv_t4ivYzk using client: TV_SABR
+AppleMusicCatalog: Search us Kendrick Lamar Bodies found 10 songs and 0 candidates
+AppleMusicArtworkPatch: No animated artwork for: Bodies|Kendrick Lamar|null
+StreamingDataRequest: video: hHv_t4ivYzk took: 115ms
+StreamingDataRequest: End of fetch for JavaScript required client, video: hHv_t4ivYzk, hash: b6fad11a, variant: WEB, useQuackJs: true, took: 274ms
+SpoofVideoStreamsPatch: Overriding video stream: hHv_t4ivYzk with client: TV_SABR
+SpoofVideoStreamsPatch: Overriding player config: hHv_t4ivYzk
+PrioritizeVideoQualityPatch: videoId: hHv_t4ivYzk, maxHeightAVC: -1, maxHeightVP9: -1, shouldRemoveVP9: false
+VideoInformation: VideoInformation: new video id: hHv_t4ivYzk
+VideoInformation: VideoInformation: new video length: 149000
+ReturnYouTubeDislike: Removing expired fetch: L0vwUMzU33M
+ReturnYouTubeDislikeAPI: Fetching votes for: hHv_t4ivYzk
+SegmentPlaybackController: New video ID: hHv_t4ivYzk
+CrossfadePatch: pre-started outgoing fade-out @110544926 over 5000ms
+CrossfadePatch: onBeforeLoadVideo medialibPlayer=@194399339 descriptor=@109510059 crossfadeInProgress=true autoAdvActive=true repeatSingle=false
+Utils: Showing toast: Debug: Ignoring unplayable video (TV_SIMPLY)
+SpoofVideoStreamsPatch: Player uses SABR: true for: hHv_t4ivYzk
+SabrMediaLogger: SABR response: requested at player time 82.5 s, playback rate 1.00, 5799 ms after the previous response, first byte after 33 ms, 98 kB in 48 ms, itag 140: 6.1 s of media (169.7-175.8 s, ends 93.3 s ahead, speed 128.0x), next request policy: audio readahead 93054 ms, video readahead 93054 ms
+SpoofVideoStreamsPatch: Player uses SABR: true for: hHv_t4ivYzk
+CrossfadePatch: fade-out: @110544926 vol=0.88 state=3 elapsed=38ms
+FixRecycledBitmapPatch: Bitmap copied
+ScrobbleManager: Updated duration for Bodies: 149s
+CrossfadePatch: Poll: state -> 2
+ReturnYouTubeDislikeAPI: Voting data fetched: RYDVoteData{videoId=hHv_t4ivYzk, viewCount=0, likeCount=0, dislikeCount=0, likePercentage=0.0, dislikePercentage=0.0}
+SBRequester: No segments found for video: hHv_t4ivYzk
+SabrMediaLogger: SABR response: requested at player time 0.0 s, playback rate 1.00, 223520 ms after the previous response, first byte after 315 ms, 159 kB in 341 ms, itag 140: 9.9 s of media (0.0-9.9 s, ends 9.9 s ahead, speed 29.2x), next request policy: audio readahead 15359 ms, video readahead 15359 ms
+FixRecycledBitmapPatch: Bitmap copied
+ScrobbleManager: Updated album for Bodies: GNX
+AppleMusicArtworkPatch: Song changed: Bodies|Kendrick Lamar|GNX
+CrossfadePatch: Pending track READY, promoting to crossfade
+CrossfadePatch: onPendingPlayerReady (9.x): coordinator listener already migrated at start
+CrossfadePatch: onPendingPlayerReady: outgoing @110544926 fade-out already in flight (pre-started at swap time)
+CrossfadePatch: Crossfade fade-in started for @169620929, duration=5000ms, fading-out players=1
+CrossfadePatch: fade-in: t=0.00 inVol=0.00(st=3) fadingOut=1
+CrossfadePatch: fade-out: @110544926 vol=0.87 state=3 elapsed=527ms
+AppleMusicCatalog: Search us Kendrick Lamar Bodies GNX found 10 songs and 7 candidates
+AppleMusicCatalog: Album 1781270319 motion artwork: null
+AppleMusicCatalog: Album 1781316864 motion artwork: null
+AppleMusicCatalog: Search us Kendrick Lamar Bodies found 10 songs and 0 candidates
+AppleMusicArtworkPatch: No animated artwork for: Bodies|Kendrick Lamar|GNX
+CrossfadePatch: fade-in: t=0.10 inVol=0.16(st=3) fadingOut=1
+CrossfadePatch: fade-out: @110544926 vol=0.84 state=3 elapsed=1029ms
+ListenBrainz: Updated Now Playing status to 'Bodies'
+LastFM: Last.fm: Executing API call for method: track.updateNowPlaying
+LastFM: Last.fm: Response code: 200 for method: track.updateNowPlaying
+LastFM: Updated Now Playing for Kendrick Lamar - Bodies
+CrossfadePatch: fade-in: t=0.20 inVol=0.31(st=3) fadingOut=1
+CrossfadePatch: fade-out: @110544926 vol=0.78 state=3 elapsed=1531ms
+CrossfadePatch: fade-in: t=0.30 inVol=0.46(st=3) fadingOut=1
+CrossfadePatch: fade-out: @110544926 vol=0.71 state=3 elapsed=2033ms
+SpoofVideoStreamsPatch: Ignoring path: /youtubei/v1/player/heartbeat
+CrossfadePatch: fade-in: t=0.40 inVol=0.59(st=3) fadingOut=1
+CrossfadePatch: fade-out: @110544926 vol=0.62 state=3 elapsed=2538ms
+CrossfadePatch: fade-in: t=0.50 inVol=0.71(st=3) fadingOut=1
+CrossfadePatch: fade-out: @110544926 vol=0.51 state=3 elapsed=3039ms
+CrossfadePatch: fade-in: t=0.60 inVol=0.81(st=3) fadingOut=1
+CrossfadePatch: fade-out: @110544926 vol=0.39 state=3 elapsed=3541ms
+CrossfadePatch: fade-in: t=0.70 inVol=0.89(st=3) fadingOut=1
+CrossfadePatch: fade-out: @110544926 vol=0.26 state=3 elapsed=4047ms
+CrossfadePatch: fade-in: t=0.81 inVol=0.95(st=3) fadingOut=1
+CrossfadePatch: fade-out: @110544926 vol=0.12 state=3 elapsed=4549ms
+DiscordRpcManager: Discord presence updated with the Discord app
+CrossfadePatch: fade-out: @110544926 vol=0.00 state=4 elapsed=5003ms
+CrossfadePatch: Fading loop stopped, all fade-outs complete
+CrossfadePatch: fade-in: t=0.91 inVol=0.99(st=3) fadingOut=0
+CrossfadePatch: releasePlayer: @110544926 [created=7 released=7 outstanding=0]
+CrossfadePatch: releasePlayer: 9.x detached cwh from event dispatch on @110544926
+SabrMediaLogger: SABR response: requested at player time 0.0 s, playback rate 1.00, 2 ms after the previous response, first byte after 13 ms, 157 kB in 36 ms, itag 140: 10.0 s of media (9.9-19.9 s, ends 19.9 s ahead, speed 277.4x), next request policy: audio readahead 15342 ms, video readahead 15342 ms
+CrossfadePatch: fade-in: t=1.00 inVol=1.00(st=3) fadingOut=0
+CrossfadePatch: Fade-in complete for @169620929
+CrossfadePatch: Auto-advance monitor started
+CustomDialog: Creating custom dialog with title: Feature flags manager
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+

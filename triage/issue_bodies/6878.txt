@@ -1,0 +1,429 @@
+=====ISSUE 6878: bug(YouTube): Large empty space in the Shorts section of the Subscriptions tab
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.50.524
+
+### Patches version
+
+2.7.0
+
+### Bug description
+
+Device : Xiaomi 12S / Android 15
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_2026-12-22-20-33-19-746_app morphe android youtube" src="https://github.com/user-attachments/assets/95e0752d-1ece-4700-9432-124436182968" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[0xrxL]: @Giang2506 Try this: 
+
+[patches-2.8.0-dev.zip](https://github.com/user-attachments/files/36735536/patches-2.8.0-dev.zip)
+---
+[Giang2506]: Not working
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_2026-12-23-06-36-05-636_app morphe android youtube" src="https://github.com/user-attachments/assets/926c00b2-6e05-40d3-84a3-96d911fc34a7" />
+
+</details>
+---
+[0xrxL]: @Giang2506 I couldn't reproduce this empty space on my side yet, so some data from your device would help a lot. Please use the latest build and reproduce the bug **while the empty space is visible on screen**.
+
+**1. Debug log (most useful)**
+- Open Morphe settings > Advanced > Debugging, turn on debug logging and restart the app.
+- Clear the old logs, open the Subscriptions tab and scroll until the empty space appears.
+- Without leaving the page, scroll it off screen and back once, then export the logs right away and attach the file here.
+
+**2. Screenshot with layout bounds**
+- In the Android developer options, turn on "Show layout bounds".
+- Take one screenshot with the empty space fully visible, including the items directly above and below it. This shows whether the space is an empty item or a margin between two items.
+
+**3. Short screen recording**
+- Start from a cold start of the app and record until the empty space appears.
+
+**4. Settings and flags**
+- The export of your Morphe settings (Settings & backup).
+- The text of the import/export dialog of the feature flags manager (in Debugging). It tells me which layout your account gets.
+
+**5. A few quick questions**
+- Does it always happen, or only sometimes? Is it always in the same position?
+- Does the space stay if you scroll away and back, or if you pull to refresh?
+- Does it also happen with the miniplayer closed?
+- Does it go away if you turn off the options that hide Shorts? If so, which one?
+- Does it happen in other tabs, such as Home or search?
+- Exact YouTube version, patches version, device and Android version.
+---
+[Giang2506]: Patch 2.8.0-dev.2 not working, the bug still persists
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_2026-12-23-23-00-33-246_app morphe android youtube" src="https://github.com/user-attachments/assets/06294726-6e78-4f7a-b9a3-09c1e036951c" />
+
+</details>
+---
+[0xrxL]: > Patch 2.8.0-dev.2 not working, the bug still persists
+> 
+> Screenshot
+> <img alt="Screenshot_2026-12-23-23-00-33-246_app morphe android youtube" width="900" height="2000" src="https://private-user-images.githubusercontent.com/258851450/755641124-06294726-6e78-4f7a-b9a3-09c1e036951c.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTgwNDI2OTIsIm5iZiI6MTc5ODA0MjM5MiwicGF0aCI6Ii8yNTg4NTE0NTAvNzU1NjQxMTI0LTA2Mjk0NzI2LTZlNzgtNGY3YS1iOWEzLTA5YzFlMDM2OTUxYy5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjIzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIyM1QxNjEzMTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kMGM4NWMxNTMzNmIxZThhYTQ5NzliNTA3YWQ4NzIyMmZhYzc0YTIwNWZmNDBkMzA5YzBhNmNkMmNhMGVlZDg1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZqcGVnIn0.4S4LP3n00Brv2v6acoznXLOFABQ44yHCZcaJqqoxARI">
+
+Please answer to the above questions.
+---
+[Giang2506]: [YouTube_Debug_Logs_2026-12-24.txt](https://github.com/user-attachments/files/36775787/YouTube_Debug_Logs_2026-12-24.txt)
+---
+[Giang2506]: <details>
+<summary>Screen recording</summary>
+
+https://github.com/user-attachments/assets/158070e7-9ce0-4b53-9e37-f17c0f8e86ee
+
+</details>
+---
+[Giang2506]: <details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_2026-12-24-01-50-12-286_app morphe android youtube" src="https://github.com/user-attachments/assets/4c984874-a492-4afa-ada4-309f2f99f7eb" />
+
+</details>
+---
+[Giang2506]: "advanced_video_quality_menu": false,
+"ask_summarize_flyout_menu": true,
+"auto_captions_style": "both_disabled",
+"auto_translate_additional_languages": true,
+"bilingual_caption_position": 5,
+"bilingual_caption_style_profile": "1,-1,-1,-1,-1,0,-1,0,2,1",
+"bilingual_caption_width": 90,
+"bilingual_caption_width_mode": 0,
+"bypass_ambient_mode_restrictions": true,
+"bypass_image_region_restrictions": true,
+"caption_cookies": "YSC=oDm35ZOoOks; VISITOR_INFO1_LIVE=OsM-RSdRrTg; VISITOR_PRIVACY_METADATA=CgJWThIEGgAgNw%3D%3D; __Secure-ROLLOUT_TOKEN=CKzG0qqwtvq1hwEQoLiLz_LpmAMYoLiLz_LpmAM%3D",
+"caption_language_order": "video,vi",
+"caption_position": 0,
+"caption_style_profile": "1,-1,-1,-1,-1,0,-1,0,2,1",
+"caption_width_mode": 0,
+"captions_in_pip": true,
+"cast_ad_free_codecs": "av1",
+"cast_ad_free_quality": "p2160",
+"community_captions": true,
+"copy_transcript_chapters": true,
+"copy_transcript_shorts_flyout": true,
+"copy_transcript_timestamps": true,
+"custom_branding_notification_icon": "original",
+"custom_font_file": "UVNVan_B.TTF",
+"custom_font_type": "custom",
+"custom_playback_speeds": "0.25\n0.5\n0.75\n0.9\n1.0\n1.02\n1.03\n1.04\n1.05\n1.06\n1.07\n1.1\n1.13\n1.15\n1.17\n1.2\n1.23\n1.25\n1.27\n1.3\n1.32\n1.35\n1.4\n1.45\n1.5\n1.6\n1.75\n2.0\n2.5\n3.0",
+"custom_seekbar_thumb": true,
+"custom_seekbar_thumb_file": "1000001463_transparent (9).gif",
+"custom_snackbar_color_dark": "#000000",
+"custom_snackbar_color_light": "#FFFFFF",
+"custom_snackbar_corner_radius": 18,
+"custom_snackbar_stroke_color": "#B0FFFFFF",
+"custom_snackbar_theme": true,
+"debug_level": "debug",
+"disable_auto_feed_refresh": true,
+"disable_playlist_autoplay": true,
+"disable_quic_protocol": true,
+"disable_shorts_resuming_on_startup": true,
+"download_force_4k": true,
+"enable_playback_audio_pitch_controls": true,
+"enhanced_ambient_mode": true,
+"enhanced_ambient_mode_blur": 0,
+"enhanced_ambient_mode_dim_while_scrolling": false,
+"enhanced_ambient_mode_smoothing": 0,
+"enhanced_ambient_mode_strength": 100,
+"expand_live_stream_dvr_duration": true,
+"external_downloader_mark_watched": true,
+"external_potoken_provider": true,
+"feed_card_layout": "default",
+"feed_glass_badges": true,
+"feed_long_press_menu": true,
+"feed_thumbnail_scrub": true,
+"force_animations": "always_on",
+"force_hdr_video": true,
+"fullscreen_playlist_panel": true,
+"ghost_play_enabled": true,
+"ghost_play_history_limit": 0,
+"glass_menus": true,
+"glass_menus_blur": 18,
+"glass_menus_dim": 0,
+"glass_menus_opacity": 10,
+"glass_player_control_buttons": true,
+"glass_player_control_buttons_tint_intensity": 0,
+"gms_core_battery_optimization_dialog": false,
+"gradient_loading_screen": true,
+"header_logo": "premium",
+"hide_account_menu_privacy_tos_footer": true,
+"hide_channel_watermark": false,
+"hide_comments_channel_guidelines": false,
+"hide_comments_community_guidelines": false,
+"hide_comments_create_a_short_button": false,
+"hide_comments_thanks_button": false,
+"hide_community_button": false,
+"hide_compact_banner": false,
+"hide_creator_store_shelf": false,
+"hide_emergency_box": false,
+"hide_end_screen_store_banner": false,
+"hide_expandable_card": "show_all",
+"hide_floating_microphone_button": false,
+"hide_get_premium_button": true,
+"hide_image_shelf": false,
+"hide_info_panels": false,
+"hide_join_membership_button": false,
+"hide_links_preview": false,
+"hide_live_chat_gift_button": false,
+"hide_live_chat_shop_button": false,
+"hide_live_chat_thanks_button": false,
+"hide_live_chat_timed_reactions": false,
+"hide_medical_panels": false,
+"hide_members_shelf": false,
+"hide_merchandise_banners": false,
+"hide_movies_section": false,
+"hide_navigation_button_labels": true,
+"hide_notifications_button": true,
+"hide_notify_me_button": false,
+"hide_paid_promotion_labels": false,
+"hide_playables": false,
+"hide_player_popup_ads": false,
+"hide_posts_shelf": false,
+"hide_premium_video_quality": false,
+"hide_privacy_tos_footer": true,
+"hide_self_sponsor_ads": false,
+"hide_shopping_links": false,
+"hide_shorts_effect_button": false,
+"hide_shorts_green_screen_button": false,
+"hide_shorts_hashtag_button": false,
+"hide_shorts_info_panel": false,
+"hide_shorts_join_button": false,
+"hide_shorts_new_posts_button": false,
+"hide_shorts_preview_comment": false,
+"hide_shorts_save_sound_button": false,
+"hide_shorts_search_suggestions": false,
+"hide_shorts_shop_button": false,
+"hide_shorts_subscribe_button": false,
+"hide_shorts_super_thanks_button": false,
+"hide_shorts_tagged_products": false,
+"hide_shorts_upcoming_button": false,
+"hide_shorts_use_sound_button": false,
+"hide_shorts_use_template_button": false,
+"hide_show_more_button": false,
+"hide_store_button": false,
+"hide_subscribers_community_guidelines": false,
+"hide_surveys": false,
+"hide_tap_and_hold_gradient": false,
+"hide_video_labels": false,
+"hide_you_may_like_section": false,
+"hide_youtube_doodles": false,
+"hide_youtube_premium_menu": true,
+"hide_youtube_works_menu": true,
+"interface_ambient_colors": true,
+"keep_playlist_panel_position": true,
+"live_chat_translate": true,
+"live_chat_translate_bold": true,
+"live_chat_translate_color": "#E4FFFD",
+"live_chat_translate_copy_button": true,
+"live_chat_translate_text_color": "none",
+"live_stream_dvr": true,
+"mark_as_watched_flyout_button": true,
+"miniplayer_swipe_up_expand": true,
+"miniplayer_type": "minimal_bar_2",
+"native_queue_fetch_on_scroll": true,
+"native_snackbar": true,
+"navigation_bar_animations": true,
+"navigation_bar_glass": true,
+"navigation_bar_glass_button_spacing": 60,
+"navigation_bar_glass_height": 130,
+"navigation_bar_glass_opacity": 0,
+"navigation_bar_glass_round": true,
+"navigation_bar_glass_width": 85,
+"navigation_bar_style": "translucent",
+"navigation_buttons_order": "FEwhat_to_watch,FEshorts,FEsubscriptions,FEactivity,FElibrary",
+"niconico_comments": true,
+"niconico_comments_font_size": 13,
+"niconico_comments_opacity": 60,
+"niconico_comments_shown": false,
+"niconico_comments_timed_comments_with_replay": true,
+"niconico_comments_translate": true,
+"niconico_comments_translate_style": "original_and_translated",
+"niconico_comments_travel_duration": 10,
+"open_channel_of_live_avatar": true,
+"patches_update_notice": "dev",
+"pip_button_flyout": true,
+"playback_audio_time_stretching": true,
+"playback_buffer_size": "maximum",
+"player_control_buttons_background_opacity": 5,
+"player_overlay_opacity": 0,
+"playlist_long_press_drag": true,
+"prioritize_video_quality": false,
+"reload_video_button": true,
+"remember_shorts_quality_last_selected": true,
+"remember_video_quality_last_selected": true,
+"remove_viewer_discretion_dialog": true,
+"replay_video_seconds": 5,
+"replay_video_slow_seconds": 5,
+"restore_original_titles": true,
+"restore_pinch_to_zoom": true,
+"return_youtube_username": true,
+"return_youtube_username_display_format": "channel_name_and_handle",
+"ryd_toast_on_connection_error": false,
+"save_to_watch_later_redirect_playlist_title": "Xem sau",
+"sb_auto_hide_skip_button": false,
+"sb_enabled": false,
+"sb_offline_segments": false,
+"sb_toast_on_connection_error": false,
+"sb_toast_on_skip": false,
+"sb_track_skip_count": false,
+"searchbar_type": "wide",
+"seekbar_custom_color": true,
+"seekbar_custom_color_accent": "#FFFFFF",
+"seekbar_custom_color_primary": "#D78893",
+"set_caption_cookies": true,
+"settings_ai_search_type": "gemma_embeddings",
+"settings_menu_filter_strings": "Restrictions apply. Cancel anytime.\nCó áp dụng hạn chế và được huỷ mọi lúc.",
+"settings_name": "The NOexistenceN of you AND me",
+"settings_new_indicator_days": 10,
+"shorts_ambient_mode": true,
+"shorts_quality_default_mobile": 2160,
+"shorts_quality_default_wifi": 2160,
+"show_full_feed_titles": true,
+"show_full_video_title": true,
+"show_live_chat_all_messages": true,
+"splash_screen_style": "fps_60_one_second",
+"spoof_device_dimensions": true,
+"spoof_video_streams_av1": true,
+"spoof_video_streams_client_type": "web",
+"spoof_video_streams_player_js_quack": false,
+"spoof_video_streams_player_js_variant": "web_es6",
+"stable_caption_blocks": true,
+"swipe_save_and_restore_brightness": false,
+"tap_to_seek": true,
+"theme_color_dark_accent": "#FF7A7A",
+"transcript_search": true,
+"translate_language": "vi",
+"video_codec": "default",
+"video_delay_button_flyout": true,
+"video_effect": "Sharpen",
+"video_quality_default_mobile": 2160,
+"video_quality_default_wifi": 2160,
+"you_button_account_switcher": true,
+---
+[Giang2506]: - It always happens, though its location sometimes varies.
+- Yes, that empty space remains even after I pull down to refresh the page.
+- No
+- No
+- No
+- YouTube 21.50.524 Patch 2.8.0-dev.2
+  Device : Xiaomi 12S  Android 15
+                 Realme Narzo 50i Prime Android 11
+---
+[0xrxL]: @Giang2506 I added further logs that show exactly what is causing it. Once you patched with this artifact: 
+
+[patches-2.8.0-dev.zip](https://github.com/user-attachments/files/36780807/patches-2.8.0-dev.zip)
+
+Please:
+
+1. Update to it and turn on Morphe Settings → Advanced → Debug → Debug logging, then restart the app.
+2. Open the Subscriptions tab and tap the Shorts filter.
+3. When the empty space appears, keep it on screen without scrolling for about 5 seconds.
+4. Without closing the app, export the debug logs and attach them here with a screenshot of the empty space.
+
+Please also tell me if it still happens after you scroll away and back. 
+---
+[Giang2506]: [YouTube_Morphe_Debug_Logs_2026-12-24.txt](https://github.com/user-attachments/files/36788035/YouTube_Morphe_Debug_Logs_2026-12-24.txt)
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_2026-12-24-10-22-52-358_app morphe android youtube" src="https://github.com/user-attachments/assets/52fb88dc-9da8-47c9-8d2f-9e95cec28b8b" />
+
+</details>
+---
+[Giang2506]: Scroll it back and forth or reload the "short" section to fix it, but after reloaded that the "short" section a few times, the gap reappears.
+---
+[0xrxL]: @Giang2506 Thanks for the logs, my research proceeding well. With your last logs I already excluded some patches from the list of possible causes, but I needs of further logs exported with this new artifact:
+
+[patches-2.8.0-dev.zip](https://github.com/user-attachments/files/36789993/patches-2.8.0-dev.zip)
+---
+[Giang2506]: [YouTube_Morphe_Debug_Logs_2026-12-24 (1).txt](https://github.com/user-attachments/files/36811872/YouTube_Morphe_Debug_Logs_2026-12-24.1.txt)
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_2026-12-24-21-10-50-705_app morphe android youtube" src="https://github.com/user-attachments/assets/c6835530-f111-461c-8ea5-6ead136554f0" />
+
+</details>
+---
+[0xrxL]: @Giang2506 Repatch with last pre-release 2.8.0-dev.5
+---
+[Giang2506]: Patch 2.8.0-dev.5 not working
+
+[YouTube_Debug_Logs_2026-12-24.txt](https://github.com/user-attachments/files/36815437/YouTube_Debug_Logs_2026-12-24.txt)
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_2026-12-24-23-27-50-619_app morphe android youtube" src="https://github.com/user-attachments/assets/74539f3e-f8ea-446e-8beb-afcf0f016c74" />
+
+</details>
+---
+[0xrxL]: @Giang2506 Thanks for testing. In dev.5 I limited the height of a Short after its title is restored, because the empty space in your screenshots is always about as tall as the distance from the top of the Short to its title. That limit was tied to the view on screen rather than to the Short itself, so it could be lost when the list reuses or recreates that view. That is most likely why it didn't work for you, but I haven't been able to reproduce the bug on my side yet.
+
+I rewrote that part and added more logging. Your last log didn't include the Subscriptions tab, so once the next build is out, please:
+
+1. Patch with the following artifact: 
+
+[patches-2.8.0-dev.zip](https://github.com/user-attachments/files/36818770/patches-2.8.0-dev.zip)
+
+2. Turn on Debug logging and restart the app.
+3. Open Subscriptions → Shorts.
+4. When the empty space appears, leave it on screen for about 5 seconds.
+5. Export the logs right away, without closing the app.
+
+It would also help to know if the empty space still appears with "Restore original titles" turned off.
+
+
+---
+[Giang2506]: [YouTube_Morphe_Debug_Logs_2026-12-25.txt](https://github.com/user-attachments/files/36820667/YouTube_Morphe_Debug_Logs_2026-12-25.txt)
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_2026-12-25-03-00-28-737_app morphe android youtube" src="https://github.com/user-attachments/assets/3457413c-c2d5-4120-ae25-8ba8231e0443" />
+
+</details>
+
+Yes, the empty space still appears even with Restore original titles turned off.
+---
+[0xrxL]: @Giang2506 Let's see if this fix the issue. Otherwise post new logs and I'll continue with research: 
+
+[patches-2.8.0-dev.zip](https://github.com/user-attachments/files/36821497/patches-2.8.0-dev.zip)
+---
+[Giang2506]: > [@Giang2506](https://github.com/Giang2506)Hãy xem liệu cách này có khắc phục được sự cố không. Nếu không, hãy đăng nhật ký mới và tôi sẽ tiếp tục nghiên cứu:
+> 
+> [patches-2.8.0-dev.zip](https://github.com/user-attachments/files/36821497/patches-2.8.0-dev.zip)
+
+It work
+---
+[0xrxL]: > > [@Giang2506](https://github.com/Giang2506)Hãy xem liệu cách này có khắc phục được sự cố không. Nếu không, hãy đăng nhật ký mới và tôi sẽ tiếp tục nghiên cứu:
+> > [patches-2.8.0-dev.zip](https://github.com/user-attachments/files/36821497/patches-2.8.0-dev.zip)
+> 
+> It work
+
+Excellent. Finally. I’ll leave to you the task of close the issue. Do it after you’ve tested it a bit more.

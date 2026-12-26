@@ -1,0 +1,41 @@
+=====ISSUE 6994: bug(YouTube): Glass Thumbnail timestamp not updating and showing empty blur
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.47.485
+
+### Patches version
+
+2.8.0-dev.3
+
+### Bug description
+
+Basically when a video plays normally the timestamp thumbnail should constantly change its timestamp while the video is playing but instead it stays the same as before especially alongside within sometimes glass thumbnail show empty blur that just blurs small amount of content instead without any anything to show
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="1220" height="2118" alt="Screenshot_2026-12-24-07-09-20-117_app morphe android youtube-edit" src="https://github.com/user-attachments/assets/9fa5f4e4-1790-44a9-a5e8-c374db168ec8" />
+
+<img width="1220" height="2599" alt="Screenshot_2026-12-24-07-12-02-779_app morphe android youtube-edit" src="https://github.com/user-attachments/assets/32e18704-7839-4563-aed9-0b7ca9e572e0" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[0xrxL]: @taha681976 Repatch with last pre-release 2.8.0-dev.5
+---
+[taha681976]: @0xrxL #7022 

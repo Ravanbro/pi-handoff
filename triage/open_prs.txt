@@ -1,0 +1,22 @@
+PR7058	fix(YouTube Music - Downloads): 1080p is saved in 720p if the AV1 decoder stops at 720p
+PR7052	fix(YouTube Music - Casting): Next track starts twice on UPnP speakers, and Cast devices keep showing the first track
+PR7051	fix(YouTube - Theme): Light-mode related video and avatar-glow cards blend into white pages
+PR7044	feat(YouTube / YT Music): Add `Translate comments` patch
+PR7042	feat(YouTube - Shorts): Hide Gemini and direct message top icons
+PR7029	feat(YouTube - Series tracker): Hide and restore individual episodes
+PR7020	feat(YouTube - Player): Tint player icons with the selected theme color
+PR7018	feat(YouTube Music): Add `Show upload date` patch
+PR7000	fix(YouTube Music - Gemini support for Android Auto): Improve search result matching
+PR6988	feat(Reddit): Add `Auto captions` patch
+PR6970	feat(YouTube): Add `Live stream calendar` patch
+PR6963	feat(YouTube - Navigation bar): Match glass player controls outline
+PR6959	feat(YouTube - Hide layout components): Add your own text to the comments carousel and You menu filters
+PR6958	feat(YouTube Music - Miniplayer): Add option to show progress bar when miniplayer is at top
+PR6951	feat(YouTube - Niconico comments): Add a color for translated comments
+PR6862	chore: Merge branch `dev` to `main`
+PR6811	feat(YouTube - Playback speed): Add Instagram Reels-style 2x speed lock in Shorts
+PR6750	feat(YouTube - Captions): Remember caption choices by channel
+PR6659	feat(YouTube - Hide layout components): Add option to default comments to Newest first
+PR6621	docs: Add AGENTS.md and morphe-patches skill
+PR5994	feat(YouTube): Add `Language learning toolkit` patch
+PR5791	feat(YouTube Music): Share song and collection playback in Jam sessions

@@ -1,0 +1,106 @@
+=====ISSUE 6068: bug(YouTube): Video watch page stuck on loading placeholders
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.49.124
+
+### Patches version
+
+2.6.0-dev.4
+
+### Bug description
+
+
+
+After patching, the video watch page often fails to load its UI elements. The video itself plays, but the area below the player stays as grey/green loading placeholders (skeleton UI) indefinitely.
+
+Missing elements:
+- Like / Dislike buttons
+- Action bar buttons (Share, Save, etc.)
+- Channel info, description, and comments
+- Player next/previous buttons
+
+I did NOT manually hide any of these elements in Morphe settings.
+
+The behavior is intermittent: right after opening the app, everything sometimes works fine for a few minutes, then the bug comes back.
+
+The unpatched (stock) YouTube app on the same version (21.49.124) works normally, so the issue only happens after patching.
+
+Steps to reproduce:
+1. Patch YouTube 21.49.124 with Morphe Patches 2.6.0-dev.4 (134 patches applied)
+2. Open the app and play any video
+3. Use the app for a few minutes / open more videos
+4. The watch page stays on loading placeholders; like/dislike and other buttons never appear
+
+Expected: Like/dislike, action buttons, channel info, description and comments load normally.
+Actual: Only loading placeholders are shown.
+
+Environment:
+- Device: Honor 90
+- Android version: 15
+
+
+Screenshot attached.
+
+
+
+
+
+
+
+
+
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="1223" height="2594" alt="Screenshot_20261208_024011_app_morphe_manager_MainActivity_edit_47543541917331" src="https://github.com/user-attachments/assets/62f6ce27-69f5-403d-af3f-78fb23a13d66" />
+<img width="1222" height="2602" alt="Screenshot_20261208_023951_app_morphe_android_youtube_MainActivity_edit_47556377580399" src="https://github.com/user-attachments/assets/4a4fe7c6-d719-4e78-9210-836e1a5be0ad" />
+
+</details>
+
+### Error logs
+
+```shell
+No logs captured
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[0xrxL]: @mraliien Can you reproduce the same issue by forcing a specific layout too?
+---
+[fish4terrisa-MSDSM]: the same problem still happens some time is there a fix?
+
+<img width="1263" height="2662" alt="Screenshot_2026-12-21-01-50-05-82_b50abca68101f9ac06900ab663f0038c" src="https://github.com/user-attachments/assets/e9fd72b6-725b-4292-80c6-86d5414ffd29" />
+
+I'm on the latest version of patches available, android 14. I dont believe this is network related. Also a weird thing is that this happens and goes from time to time, it doesnt happen all the time, but when it does happen there's no way to intentionally get it temprorarily fixed, at least nothing i've discovered.
+---
+[LisoUseInAIKyrios]: Some users said this was fixed by uninstalling microG and reinstalling latest.
+
+Some others said PotHelper fixed it for them
+---
+[0xrxL]: @mraliien Any update?
+---
+[mraliien]: I'm still having the same issue. The video plays, but the area below the player stays stuck on loading placeholders.
+
+- YouTube version: 21.50.524
+- Morphe Patches: 2.8.0-dev.5 (145 patches applied)
+- Package: cloned (app.morphe.com.google.android.youtubee)
+
+I tried PotHelper and clearing app data, but neither fixed it. Screenshots attached.
+
+Debug file: https://www.file.io/d/cO3hZ?referrer=pq7i8xx7p2#qHIZfUAJUZ
+
+
+ 
+<img width="1224" height="2571" alt="Screenshot_20261225_015121_app_morphe_android_gms_AboutActivity" src="https://github.com/user-attachments/assets/0b045c94-604e-4682-a70b-ff3567c4013f" />
+
+<img width="1223" height="2582" alt="Screenshot_20261225_014623_app_morphe_manager_MainActivity_edit_44545599168266" src="https://github.com/user-attachments/assets/6f08dac1-594c-4b9d-b350-70fb22f3c592" />
+<img width="1223" height="2594" alt="Screenshot_20261225_014706_app_morphe_android_youtube_MainActivity_edit_44537235002852" src="https://github.com/user-attachments/assets/1eaed975-8ff9-4e45-9803-91c0a1a99c9a" />

@@ -1,0 +1,277 @@
+=====ISSUE 6929: bug(YouTube Music): Next song retains position of previous ending timestamp with crossfade
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.7.0
+
+### Bug description
+
+With crossfade enabled, the next song (sometimes) starts playing at the timestamp the previous song ended at.
+
+<details>
+<summary>Screen recording</summary>
+
+https://github.com/user-attachments/assets/6f7aba17-3b33-421c-a5e4-9112284890b9
+
+</details>
+
+### Error logs
+
+```shell
+CrossfadePatch: onActivityStart
+CrossfadePatch: Auto-advance monitor started
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+AppleMusicPlayerPatch: Apple Music player: Full player is not shown
+SegmentPlaybackController: setSeekbarRectangle left: 75 right: 1365
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+SpoofVideoStreamsPatch: Player uses SABR: false for: pwpeIHhtsZk [x2]
+PrioritizeVideoQualityPatch: videoId: pwpeIHhtsZk, maxHeightAVC: 1080, maxHeightVP9: 1080, shouldRemoveVP9: false
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+MusicGlassNavigationBar: Glass navigation bar padding: 0/52 capsule height: 187 buttons height: 180 room below bar: 0
+PrioritizeVideoQualityPatch: videoId: pwpeIHhtsZk, maxHeightAVC: 1080, maxHeightVP9: 1080, shouldRemoveVP9: false
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+SegmentPlaybackController: setSeekbarRectangle left: 0 right: 1440
+SegmentPlaybackController: setSeekbarRectangle left: 75 right: 1365
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout) [x56]
+AppleMusicPlayerPatch: Apple Music player: Player artwork is not square
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout) [x27]
+CrossfadePatch: Seek crossfade: not arming (seek without a touch): not playing
+CrossfadePatch: Traversed 3 delegates -> yih
+CrossfadePatch: stopVideo(5): pos=0ms dur=213000ms remaining=213000ms queueAdvancedByMonitor=false -> MANUAL SKIP
+CrossfadePatch: stopVideo(5): STARTING crossfade [paused=false wasInVideo=false]
+CrossfadePatch: Current player state=3 class=bxi
+CrossfadePatch: Pre-factory shared state: cqb=true
+CrossfadePatch: Factory created player @173260988 [created=24 released=23 outstanding=1]
+CrossfadePatch: Post-factory shared state: cqb=true newExo=173260988
+CrossfadePatch: Factory did not re-set timeline (expected on 9.x, field is final, restoring)
+CrossfadePatch: swap: coordinator -> @173260988 (from @214278829)
+CrossfadePatch: outgoing re-enable check: playerIsPlaying=false msSincePause=147340ms -> wasPlaying=false
+CrossfadePatch: 9.x: outgoing player was paused (genuine), keeping silent @214278829
+CrossfadePatch: stopVideo(5): CHAINED SKIP, creating new player, deferring demotion until READY
+CrossfadePatch: 9.x: internal second stopVideo(5) after 2ms, allowing through
+VideoInformation: VideoInformation: initialized
+SegmentCategory: updateEnabledCategories
+SegmentPlaybackController: Initialized SponsorBlock
+CrossfadePatch: stopVideo/STOP(1): ALLOW, 9.x native cycle (crossfade in progress)
+SpoofVideoStreamsPatch: useMediaSessionFeatureFlag is set on
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout) [x3]
+AppleMusicPlayerPatch: Apple Music player: Player artwork is not shown
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+FixRecycledBitmapPatch: Bitmap copied
+AnimatedArtworkPatch: Song changed: ノーモアフィクション - No More Fiction|Haru-ichiban|null
+ScrobbleManager: new song detected: ノーモアフィクション - No More Fiction - Haru-ichiban
+DiscordRpcManager: Discord presence updated with the Discord app
+CrossfadePatch: Poll: state -> 1
+AppleMusicPlayerPatch: Apple Music player: Player artwork is not square
+CrossfadePatch: Seek crossfade: not arming (time bar touch): crossfade in progress
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+LyricsButtonPatch: Enabling Lyrics button [x2]
+ReturnYouTubeDislikeButtons: Giving the dislike button a margin of 94
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout) [x2]
+ReturnYouTubeDislikeButtons: Dislike button without a view tag
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+SpoofVideoStreamsPatch: Overriding video stream: flqV6FeQY3U with client: TV_SIMPLY
+SpoofVideoStreamsPatch: Not overriding player config: flqV6FeQY3U
+PrioritizeVideoQualityPatch: videoId: flqV6FeQY3U, maxHeightAVC: 1080, maxHeightVP9: 1080, shouldRemoveVP9: false
+SpoofVideoStreamsPatch: Overriding video stream: RSlCIumAXxw with client: TV_SIMPLY
+SpoofVideoStreamsPatch: Not overriding player config: RSlCIumAXxw
+PrioritizeVideoQualityPatch: videoId: RSlCIumAXxw, maxHeightAVC: 1080, maxHeightVP9: 1080, shouldRemoveVP9: false
+VideoInformation: VideoInformation: new video id: flqV6FeQY3U
+VideoInformation: VideoInformation: new video length: 183000
+SegmentPlaybackController: New video ID: flqV6FeQY3U
+CrossfadePatch: onBeforeLoadVideo medialibPlayer=@242644631 descriptor=@108694907 crossfadeInProgress=true autoAdvActive=false repeatSingle=false
+SpoofVideoStreamsPatch: Player uses SABR: false for: flqV6FeQY3U [x2]
+SessionQueue: MediaSession queue holds 25 items
+LyricsCache: LyricsPref read: 3a62b9b6.pref
+SpoofVideoStreamsPatch: Player uses SABR: false for: flqV6FeQY3U
+FixRecycledBitmapPatch: Bitmap copied
+ScrobbleManager: Updated duration for ノーモアフィクション - No More Fiction: 183s
+LyricsManager: LyricsPref skipped: stale auto-saved line-synced lyric while word sync is enabled
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+CrossfadePatch: Pending track READY, promoting to crossfade
+CrossfadePatch: onPendingPlayerReady (9.x): coordinator listener already migrated at start
+CrossfadePatch: onPendingPlayerReady: outgoing remaining=213000ms fadeDuration=3000ms
+CrossfadePatch: Original outgoing player @214278829 -> fade-out list (3000ms)
+CrossfadePatch: Crossfade fade-in started for @173260988, duration=3000ms, fading-out players=1
+SpoofVideoStreamsPatch: Player uses SABR: false for: flqV6FeQY3U
+LastFM: Last.fm: Executing API call for method: track.updateNowPlaying
+CrossfadePatch: fade-out: @214278829 vol=1.00 state=3 elapsed=6ms
+CrossfadePatch: fade-in: t=0.00 inVol=0.00(st=3) fadingOut=1
+LyricsButtonPatch: Enabling Lyrics button [x2]
+ReturnYouTubeDislike: Replaced: '9.8K' with: '9.8K' using video: flqV6FeQY3U [x2]
+ReturnYouTubeDislikeButtons: Giving the dislike button a margin of 125
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout) [x2]
+ReturnYouTubeDislikeButtons: Dislike button without a view tag
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+LastFM: Last.fm: Response code: 200 for method: track.updateNowPlaying
+LastFM: Updated Now Playing for Haru-ichiban - ノーモアフィクション - No More Fiction
+CrossfadePatch: fade-out: @214278829 vol=0.68 state=3 elapsed=529ms
+CrossfadePatch: fade-in: t=0.18 inVol=0.27(st=3) fadingOut=1
+AppleMusicCatalog: Search us Haru-ichiban ノーモアフィクション - No More Fiction found 1 songs and 1 candidates
+SBRequester: Downloaded segments:
+SponsorSegment{category=MUSIC_OFFTOPIC, start=178666, end=182667}
+SegmentPlaybackController: setVideoTime: 0
+SegmentPlaybackController: setVideoTime: 926
+CrossfadePatch: fade-out: @214278829 vol=0.43 state=3 elapsed=1030ms
+CrossfadePatch: fade-in: t=0.34 inVol=0.51(st=3) fadingOut=1
+AppleMusicCatalog: Album 6830514280 motion artwork: null
+AnimatedArtworkPatch: No animated artwork for: ノーモアフィクション - No More Fiction|Haru-ichiban|null
+CrossfadePatch: Seek crossfade: not arming (time bar touch): crossfade in progress
+CrossfadePatch: Seek crossfade: seek during a crossfade, jumping the incoming player
+SegmentPlaybackController: setVideoTime: 172076
+CrossfadePatch: fade-out: @214278829 vol=0.24 state=3 elapsed=1540ms
+CrossfadePatch: fade-in: t=0.51 inVol=0.72(st=3) fadingOut=1
+YouTubeMusicProvider: Could not navigate YTMusic timed lyrics model
+Exception: No value for elementRenderer
+YouTubeMusicProvider: Could not extract YTMusic source provider from description
+Exception: No value for sectionListRenderer
+YouTubeMusicProvider: Could not extract YTMusic plain text lyrics
+Exception: No value for sectionListRenderer
+CrossfadePatch: fade-out: @214278829 vol=0.11 state=3 elapsed=2000ms
+CrossfadePatch: fade-in: t=0.67 inVol=0.87(st=3) fadingOut=1
+YouTubeMusicProvider: Could not navigate YTMusic timed lyrics model
+Exception: No value for timedLyricsModel
+YouTubeMusicProvider: Could not extract YTMusic source provider from description
+Exception: No value for sectionListRenderer
+YouTubeMusicProvider: Could not extract YTMusic plain text lyrics
+Exception: No value for sectionListRenderer
+SegmentPlaybackController: setVideoTime: 172998
+CrossfadePatch: fade-out: @214278829 vol=0.03 state=3 elapsed=2511ms
+CrossfadePatch: fade-in: t=0.84 inVol=0.97(st=3) fadingOut=1
+GeniusProvider: Genius search returned HTTP 403
+CrossfadePatch: fade-out: @214278829 vol=0.00 state=3 elapsed=3018ms
+CrossfadePatch: Fading loop stopped, all fade-outs complete
+CrossfadePatch: fade-in: t=1.00 inVol=1.00(st=3) fadingOut=0
+CrossfadePatch: Fade-in complete for @173260988
+CrossfadePatch: Auto-advance monitor started
+CrossfadePatch: releasePlayer: @214278829 [created=24 released=24 outstanding=0]
+CrossfadePatch: releasePlayer: 9.x detached cwh from event dispatch on @214278829
+SegmentPlaybackController: setVideoTime: 174001
+NetEaseProvider: NetEase anonymous login error
+Exception: NetEase anonymous login failed: {"code":400}
+LyricsCache: LyricsPref wrote: 3a62b9b6.pref lines=40
+LyricsCache: LyricsPref wrote: 333623d.pref lines=40
+LyricsManager: Provider fetch failed: Luna
+Exception: End of input at character 0 of 
+DiscordRpcManager: Discord presence updated with the Discord app
+SegmentPlaybackController: setVideoTime: 175003
+NetEaseProvider: NetEase anonymous login error
+Exception: NetEase anonymous login failed: {"code":400}
+GeniusProvider: Genius search returned HTTP 403
+LyricsManager: Provider fetch failed: Luna
+Exception: End of input at character 0 of 
+LyricsRequests: LRCLIB request failed: 429 Too Many Requests [x2]
+NetEaseProvider: NetEase anonymous login error
+Exception: NetEase anonymous login failed: {"code":400}
+LyricsRequests: Interrupted during throttle sleep
+PetitLyricsProvider: PetitLyrics request failed for type 1
+Exception: Lyrics lookup cancelled
+LyricsRequests: Interrupted during throttle sleep
+PetitLyricsProvider: PetitLyrics request failed for type 3
+Exception: Lyrics lookup cancelled
+LyricsRequests: Interrupted during throttle sleep
+PetitLyricsProvider: PetitLyrics request failed for type 2
+Exception: Lyrics lookup cancelled
+LyricsRequests: Interrupted during throttle sleep
+PetitLyricsProvider: PetitLyrics request failed for type 1
+Exception: Lyrics lookup cancelled
+LyricsCache: LyricsPref wrote: 3a62b9b6.pref lines=40
+LyricsCache: LyricsPref wrote: 333623d.pref lines=40
+LyricsManager: Provider fetch failed: YTMusic
+Exception: thread interrupted
+NetEaseProvider: Could not search NetEase by EAPI
+Exception: thread interrupted
+LyricsRequests: bLyrics request failed: 401 Unauthorized
+SegmentPlaybackController: setVideoTime: 176006
+QQProvider: QQ search failed: https://u.y.qq.com/cgi-bin/musicu.fcg
+Exception: thread interrupted
+LyricsPlusProvider: LyricsPlus fetch failed: https://lyricsplus.prjktla.my.id
+Exception: thread interrupted
+LyricsManager: Provider fetch failed: KuGou
+Exception: thread interrupted
+LyricsManager: Provider fetch failed: YTMusic
+Exception: thread interrupted
+QQProvider: QQ search failed: https://shu6.y.qq.com/cgi-bin/musicu.fcg
+Exception: thread interrupted
+AMLLProvider: Could not fetch lyrics
+Exception: thread interrupted
+SegmentPlaybackController: setVideoTime: 177006
+CrossfadePatch: Auto-advance monitor: pos=177930ms dur=183000ms remaining=5070ms trigger@3300ms
+LyricsRequests: QQ request failed: 500 Internal Server Error
+SegmentPlaybackController: setVideoTime: 178008
+SegmentPlaybackController: Scheduling segment: SponsorSegment{category=MUSIC_OFFTOPIC, start=178666, end=182667} playbackSpeed: 1.0
+SegmentPlaybackController: Running scheduled skip segment: SponsorSegment{category=MUSIC_OFFTOPIC, start=178666, end=182667}
+SegmentPlaybackController: Skipping segment: SponsorSegment{category=MUSIC_OFFTOPIC, start=178666, end=182667} isPlaying: true
+SegmentPlaybackController: Setting new undo range to: [178666, 182666]
+VideoInformation: VideoInformation: seekTo 2147483647ms
+CrossfadePatch: Pre-factory shared state: cqb=true
+CrossfadePatch: Factory created player @125113804 [created=25 released=24 outstanding=1]
+CrossfadePatch: Post-factory shared state: cqb=true newExo=125113804
+CrossfadePatch: Factory did not re-set timeline (expected on 9.x, field is final, restoring)
+CrossfadePatch: swap: coordinator -> @125113804 (from @173260988)
+CrossfadePatch: Seek crossfade: arming shadow @125113804 (seek without a touch) at 178671ms
+CrossfadePatch: onBeforeLoadVideo medialibPlayer=@242644631 descriptor=@108694907 crossfadeInProgress=true autoAdvActive=false repeatSingle=false
+SpoofVideoStreamsPatch: Player uses SABR: false for: flqV6FeQY3U [x2]
+CrossfadePatch: Seek crossfade: seek from 178697ms to 183000ms over 500ms
+CrossfadePatch: stopVideo/UNKNOWN(9): ALLOW, 9.x native cycle (crossfade in progress)
+SpoofVideoStreamsPatch: Player uses SABR: false for: flqV6FeQY3U
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout) [x2]
+CrossfadePatch: stopVideo(5): CHAINED SKIP, creating new player, deferring demotion until READY
+CrossfadePatch: 9.x: internal second stopVideo(5) after 65ms, allowing through
+CrossfadePatch: stopVideo(5): CHAINED SKIP, creating new player, deferring demotion until READY
+CrossfadePatch: 9.x: internal second stopVideo(5) after 65ms, allowing through
+VideoInformation: VideoInformation: initialized
+SegmentCategory: updateEnabledCategories
+SegmentPlaybackController: Initialized SponsorBlock
+CrossfadePatch: stopVideo/STOP(1): ALLOW, 9.x native cycle (crossfade in progress)
+SpoofVideoStreamsPatch: useMediaSessionFeatureFlag is set on
+CrossfadePatch: Poll: state -> 1
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout) [x3]
+AppleMusicPlayerPatch: Apple Music player: Player artwork is not shown
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+FixRecycledBitmapPatch: Bitmap copied
+AnimatedArtworkPatch: Song changed: Dark Patterns (Teto Version)|mekaloton|null
+ScrobbleManager: new song detected: Dark Patterns (Teto Version) - mekaloton
+AppleMusicPlayerPatch: Apple Music player: Player artwork is not square
+SegmentPlaybackController: Ignoring old scheduled show toast
+SpoofVideoStreamsPatch: Overriding video stream: pwpeIHhtsZk with client: TV_SIMPLY
+SpoofVideoStreamsPatch: Not overriding player config: pwpeIHhtsZk
+PrioritizeVideoQualityPatch: videoId: pwpeIHhtsZk, maxHeightAVC: 1080, maxHeightVP9: 1080, shouldRemoveVP9: false
+SpoofVideoStreamsPatch: Overriding video stream: yqy07slSr44 with client: TV_SIMPLY
+SpoofVideoStreamsPatch: Not overriding player config: yqy07slSr44
+PrioritizeVideoQualityPatch: videoId: yqy07slSr44, maxHeightAVC: 1080, maxHeightVP9: 1080, shouldRemoveVP9: false
+VideoInformation: VideoInformation: new video id: pwpeIHhtsZk
+VideoInformation: VideoInformation: new video length: 213000
+SegmentPlaybackController: New video ID: pwpeIHhtsZk
+CrossfadePatch: onBeforeLoadVideo medialibPlayer=@242644631 descriptor=@117165346 crossfadeInProgress=true autoAdvActive=false repeatSingle=false
+SpoofVideoStreamsPatch: Player uses SABR: false for: pwpeIHhtsZk [x2]
+CrossfadePatch: Poll: state -> 2
+LyricsCache: LyricsPref read: 9dfeec6d.pref
+SpoofVideoStreamsPatch: Player uses SABR: false for: pwpeIHhtsZk
+FixRecycledBitmapPatch: Bitmap copied
+ScrobbleManager: Updated duration for Dark Patterns (Teto Version): 213s
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+CrossfadePatch: Seek crossfade: shadow at 0ms, seeking it to 183000
+SpoofVideoStreamsPatch: Player uses SABR: false for: pwpeIHhtsZk
+LyricsManager: LyricsPref skipped: stale auto-saved line-synced lyric while word sync is enabled
+CrossfadePatch: Pending track READY, promoting to crossfade
+CrossfadePatch: onPendingPlayerReady (9.x): coordinator listener already migrated at start
+CrossfadePatch: onPendingPlayerReady: outgoing remaining=3733ms fadeDuration=500ms
+CrossfadePatch: Original outgoing player @173260988 -> fade-out list (500ms)
+CrossfadePatch: Crossfade fade-in started for @125113804, duration=500ms, fading-
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+

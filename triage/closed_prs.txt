@@ -1,0 +1,100 @@
+7036	fix(GmsCore support): No notifications after MicroG is reinstalled
+7019	Fix miniplayer playback pausing when dragged off
+7017	feat(YouTube / YouTube Music - Spoof video streams): Add "Morphe MicroG stream spoofing"
+7015	fix(YouTube Music): Search button disappearing from top bar
+7014	fix(YouTube - Glass player controls): Swipe controls overlay has no glass
+7009	Fix Shorts playback speed leaking into resumed regular video
+7007	fix(YouTube - Return YouTube Dislike): Dislikes are not shown with RenderNext if "Hide like count" is on
+7001	fix(YouTube - Hide layout components): "Hide links preview" does not hide the links of a channel with RenderNext
+6999	fix(YouTube - Force RenderNext): Channel header is missing if a channel link opens the app
+6991	feat(YouTube Music - SponsorBlock): Tap the skip notification to undo the skip
+6977	fix(YouTube Music - Discord Rich Presence): Last online track is shown while playing local files
+6973	fix(YouTube / YouTube Music - Casting): Casting without ads fails if the Cast device is on another subnet
+6955	feat(YouTube - Hide video action buttons): Add an option to hide the like count
+6952	feat(YouTube - Glass player control buttons): Add an option to hide the light edge
+6949	fix(YouTube Music - Third-party lyrics): Do not cache a rate limited LRCLIB request as no lyrics
+6948	fix(YouTube Music - Third-party lyrics): Wait before requesting LRCLIB again after it rate limits the app
+6945	perf(YouTube Music - Third-party lyrics): Do not raise exceptions for missing YouTube Music lyrics
+6943	fix(YouTube Music - Third-party lyrics): Find NetEase lyrics when the login is refused
+6942	feat(Reddit - Download location): Add a {title} token for the title of the post
+6941	feat(YouTube - Video bookmarks): Delete all bookmarks of a video with a tap and hold
+6940	fix(YouTube Music - Third-party lyrics): Do not log errors for lyrics layouts that YouTube Music does not send
+6939	fix(YouTube Music - Third-party lyrics): Do not retry a refused NetEase login on every request
+6938	fix(YouTube Music - Scrobbling): Show one toast instead of an error on every like when Last.fm refuses to love tracks
+6937	fix(YouTube / YouTube Music - Downloads): Files exported to documents are named by the video id instead of the title
+6935	feat(Reddit): Add `Hide search bar logo` patch
+6931	fix(YouTube Music - Third-party lyrics): mark instrumental and unavailable
+6912	Post refactor commits
+6910	chore(YouTube - Captions): Clarify the main switch label
+6906	feat(YouTube - Navigation bar): Add an option to move You to the toolbar
+6903	fix(YouTube Music - Crossfade): Track picked on a watch fades over the seek duration
+6902	fix(YouTube Music - Third-party lyrics): Do not wait for the segments of skipped tracks
+6901	feat(YouTube - Captions): Hide captions while dragging down in fullscreen
+6900	feat(Reddit - Customize post layout): Add option to hide the menu button of posts in the feeds
+6889	fix(YouTube - Force RenderNext): Ask panel suggestions are sent when tapped
+6876	feat(GmsCore support): Use Morphe MicroG 8.0 with package name `app.morphe.android.gms`
+6872	fix(YouTube Music - Open other music player links): Add patch root availability declaration
+6868	refactor(YouTube Music): Unify metadata cleaning
+6866	fix(YouTube Music - Crossfade): Equalizer apps show an error after quick skips and stop working after a pause
+6858	fix(YouTube Music - Crossfade): Find shuffle buttons in one layout pass
+6855	feat(YouTube): Add `Restore old YouTube font` patch
+6849	feat(YouTube - Feed card layout): Restore additional feed card styles
+6848	fix(YouTube - Force RenderNext): Draw playlist rows with Litho only if a drag handle option of "Playlist improvements" is on
+6847	fix(YouTube - Disable layout updates): "More videos" overlay of fullscreen is broken when layout updates are not disabled (#6797)
+6846	fix(YouTube - Hide player flyout menu components): "Hide On-the-go menu" does not hide the item of accounts with Premium (#6839)
+6845	fix(YouTube - Hide layout components): "Hide view count" does not hide the view counts of the watch history and the playlist panel of the player (#6833)
+6842	refactor(YouTube): Separate the RenderNext code from the Litho code
+6841	fix(YouTube - Return YouTube Dislike): Show the dislikes after the dislike icon with RenderNext and classic player layout
+6840	feat(YouTube - Hide layout components): Restore "Hide preview comment" of the video player with a better way to filter it, with both Litho and RenderNext
+6834	feat(YouTube - Ambient mode): Add Watch page ambient colors
+6827	fix(YouTube): Keep Downloads selected when opened from the navigation bar
+6814	fix(YouTube - Discord Rich Presence): Keep Discord notifications arriving while logged in
+6808	feat(Reddit): Add `Recently visited community limit` patch
+6807	feat(YouTube - Hide layout components): Show full video titles in feeds
+6804	feat(Reddit): Add `Hide pinned posts` patch
+6801	fix(YouTube Music - Android Auto): Premium screen on player after Bluetooth connection
+6795	fix(YouTube - Force RenderNext): Show and hide comment replies
+6790	fix(YouTube Music - Third-party lyrics): VideoId state, lrc enhancement, download lyrics tag intergration
+6782	fix(YouTube - Hide Shorts components): Prevent OutOfMemoryError when filtering Shorts
+6779	fix(YouTube - Client side queue): Start the next queued video in the background
+6775	fix(YouTube - Client-side queue): Restore replay behavior
+6773	feat(Reddit): Add `Navigation icon size` patch
+6772	feat(Reddit): Reorganise the Morphe settings pages
+6771	fix(YouTube Music - Manual song replacement): Prevent crash when opening Liked Music
+6768	feat(YouTube): Add Liquid glass navigation bar, Shorts seekbar position, and Shorts custom liked heart
+6764	feat(YouTube - Spoof video streams): Expose TV_DASH as a selectable spoof streaming client
+6763	fix(YouTube - Ghost mode): Restore Save to playlist on watch pages and menus
+6755	feat(YouTube Music - Navigation bar): Add `Restore Samples tab` option
+6749	Feat/caption channel memory
+6748	fix(YouTube - Fullscreen playlist panel): Playlists do not open on tablets
+6747	fix(YouTube - Channel search): Avoid UI freeze on large sorted results
+6744	feat(Reddit): Add `Change start page` patch
+6742	fix(YouTube): Skip Shorts on exit fullscreen and keep feed inline badges/actions (#6136, #6576)
+6741	feat(YouTube - Captions): Allow overriding publisher styles
+6740	fix(YouTube - Spoof video stream): Retry visible stale website session page
+6739	fix(YouTube - Fix page padding): Restore cold-start feed offset and Search exit animation
+6738	feat(YouTube - Replay slower button): Allow hiding the button without disabling swipe to replay
+6737	chore(deps-dev): bump @semantic-release/git from 11.0.1 to 12.0.0
+6736	chore(deps-dev): bump @semantic-release/exec from 7.1.0 to 8.0.0
+6735	chore(deps): bump org.json:json from 20260814 to 20261213
+6734	fix(YouTube - Captions): Preserve shadow and outline effects on progressive captions
+6733	fix(YouTube Music - Player view count): Keep the count in place and show it in right to left layouts
+6732	fix(YouTube - Force RenderNext): Drag to reorder Watch later videos
+6721	fix(Reddit): Add experimental support for `2026.51.0`
+6710	fix(YouTube Music): Return a typed null from playlist browse ID hook
+6700	feat(YouTube Music - Third-party lyrics): Auto-fetch lyrics on download and separate from cache
+6699	fix(Clone app): Clone Google Photos providers
+6697	feat(YouTube Music - Ask Music): Add SoundFxEngine, Beat Blast, independent 8D spatial layer & AskMusic integration
+6696	feat(YouTube Music): Add toggle to hide No connection bar offline
+6695	fix(YouTube - Hide layout components): Hide buttons of search channel card with RenderNext
+6693	fix(Reddit - Hide media viewer components): Prevent feed flicker when closing the media viewer
+6690	fix(YouTube - Captions): Map generic zh captions to Simplified Chinese
+6686	fix(YouTube): Keep feed badges on inline card after Shorts
+6685	feat(YouTube): Add Force RenderNext
+6680	fix(YouTube - Interface ambient colors): Keep feed bars tinted on light gray pages
+6678	feat(YouTube - Captions): Allow disabling the patch or using the Android caption style
+6674	fix(Reddit - Rounded post cards): Keep black cards black in the Midnight theme
+6670	fix(Spoof video stream): Only decompress SABR bodies of rewritten clients
+6668	fix(YouTube - Client/Premium-style queue): Fix the first video added to the queue from History page
+6665	feat(YouTube Music - Theme): Add a light theme, text and accent colors
+6663	feat(YouTube - Hide Shorts components): Add option to hide Shorts header

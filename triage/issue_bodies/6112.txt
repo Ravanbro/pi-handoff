@@ -1,0 +1,43 @@
+=====ISSUE 6112: bug(YouTube Music): RMM Revival lyrics prioritized instead of Spicy Lyrics
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.49.51
+
+### Patches version
+
+2.6.0-dev.6
+
+### Bug description
+
+Spicy Lyrics in Third-party lyrics contains Spicy Lyrics and RMM Revival lyrics. Problem jn this - RMM Revived lyrics showing instead of Spicy Lyrics in lyrics UI, and update button do not helping show Spicy Lyrics.
+Steps to reproduce:
+1. Get sure that Spicy Lyrics provider enabled
+2. Play a song that has lyrics on Spicy Lyrics (for example: "I'm Gone" by Oliver Tree)
+3. It shows "RMM Revived" instead of "Spicy Lyrics", and lyrics are not word-synced, they are line-synced.
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="720" height="1600" alt="Screenshot_2026-12-08-20-50-01-959_app morphe android apps youtube music" src="https://github.com/user-attachments/assets/fbd0de9f-0b32-43f1-8550-ab401909e13a" />
+
+![Screenshot_2026-12-08-21-00-56-153_app.morphe.android.apps.youtube.music.jpg](https://github.com/user-attachments/assets/4ba46d64-da83-4a13-a92f-622e907edcce)
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[BingoKingo]: Spicy Lyrics implement haven't completed yet... We are working on it.

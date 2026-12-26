@@ -1,0 +1,39 @@
+=====ISSUE 6020: bug(YouTube Music): Pause button delays when "Fade out on pause" is enabled
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.47.52
+
+### Patches version
+
+2.6.0-dev.2
+
+### Bug description
+
+Pause button delays when pausing a song with `Fade out on pause` option enabled. Check the clip. 👇
+<details>
+<summary> Clip </summary>
+
+https://github.com/user-attachments/assets/295c2bf9-e58b-4dcd-83d6-e411f1b0a068
+
+</details>
+
+### Expected behaviour 
+Pause button animation should be instant when pausing a song like how the Play button behaves with `Fade in on resume.`
+
+### Error logs
+
+```shell
+N/A
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[sr-shishir]: @VazerOG 

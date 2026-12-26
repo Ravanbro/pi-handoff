@@ -1,0 +1,143 @@
+=====ISSUE 6416: bug(YouTube): "Glass menus" blur doesn't fill the entire menu
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.49.128
+
+### Patches version
+
+2.6.0
+
+### Bug description
+
+When activating the glass menu option, the blur of the video option menu doesn't fill the entire menu properly, making it difficult to read. The blur should fill the entire menu.
+
+- activate the glass menu option 
+- open a video
+- open the video's option menu
+- the blur dosent scale properly
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_20261214_121320_YouTube" src="https://github.com/user-attachments/assets/7f650fca-4578-4758-88c4-fc03498e9904" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[0xrxL]: @qt-qwerty Try this: https://github.com/MorpheApp/morphe-patches/actions/runs/49621003234/artifacts/16917194250
+---
+[qt-qwerty]: It's still broken.
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_20261215_215909_YouTube Morphe" src="https://github.com/user-attachments/assets/7131cef4-faf0-481a-bf2e-4066cee46730" />
+
+</details>
+
+I'd also like to add that I'm on a Samsung with One UI 5.1 and android 13, if it can help pinpoint the origin of the bug
+---
+[0xrxL]: @RAMiK4 Maybe you can reproduce it better than me. 👍 
+---
+[0xrxL]: @qt-qwerty Meanwhile try the last dev.4.
+---
+[RAMiK4]: > Maybe you can reproduce it better than me. 👍
+
+After user feedback, if the issue still persists, I'll try to take the time to look into it
+---
+[qt-qwerty]: It still dosent work properly on the latest patch
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="2400" height="1080" alt="Screenshot_20261216_191010_YouTube" src="https://github.com/user-attachments/assets/171fe4d1-a861-4f29-b3bf-1bf461c70ccb" />
+<img width="1080" height="2400" alt="Screenshot_20261216_191026_YouTube" src="https://github.com/user-attachments/assets/6ead2996-17af-43a1-b8ee-d472e44b1713" />
+
+</details>
+
+I noticed that in full screen the blur rentrer the part on top of the video as black, and in portrait the blur only apply on the thumbnails.
+
+On an unrelated note, I'm kinda sad of the removal of the card theme for the videos in the feed. Is it's removal permanent or just a temporary fix ? 
+---
+[0xrxL]: @qt-qwerty Try this: https://github.com/MorpheApp/morphe-patches/actions/runs/50172084200/artifacts/17169924226
+---
+[qt-qwerty]: It still the same outcome
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_20261218_000421_YouTube Morphe" src="https://github.com/user-attachments/assets/198dfbd9-59d7-4158-b210-eadfe0d4d93e" />
+
+</details>
+
+
+---
+[0xrxL]: @qt-qwerty Behind the menu the images are blurred but the text stays sharp, so the blur is drawn, but the sharp content still shows through it. On your device (Galaxy S20, One UI 5.1) the menu probably uses the One UI window blur, and on this One UI version that blur doesn't fully cover what's behind the menu. That would also explain the black area over the video in fullscreen.
+
+To confirm this, could you please send:
+
+1. **A debug log**: turn on debug logging in Morphe settings, restart the app, open a video and open the video's option menu, then share the log (or at least the lines about the Glass menus / window blur).
+2. **Two Samsung settings**: is *Reduce transparency and blur* (Settings → Accessibility → Visibility enhancements) on or off? Is *Power saving* on?
+3. **A quick check**: while a video is playing, pull down the notification panel. Is the video behind it blurred, or black?
+---
+[RAMiK4]: > It still the same outcome
+
+If battery saver mode is on, could you turn it off and try again? Since the device is on older Android versions, there may be things like battery saver or the device's battery optimization restricting this feature
+---
+[0xrxL]: > > It still the same outcome
+> 
+> If battery saver mode is on, could you turn it off and try again? Since the device is on older Android versions, there may be things like battery saver or the device's battery optimization restricting this feature
+
+If you noticed the blur is there, but is wrongly renderized. Probably that One Ui version is bugged?
+---
+[RAMiK4]: > If you noticed the blur is there, but is wrongly renderized. Probably that One Ui version is bugged?
+
+The current situation is most likely due to battery optimizations, but the Android version and One UI interface on the device they mentioned are old, and it can't really be expected to support the blur in this feature the way a current device would
+---
+[qt-qwerty]: It seems to be linked to the battery optimisation, disabling it fixes the issue! 
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_20261218_065237_YouTube Morphe" src="https://github.com/user-attachments/assets/2387e556-4b8d-4320-ad27-1c9b96414c66" />
+
+</details>
+
+Weirdly enough, now that I've disabled battery optimisation once, the blur sometimes apply properly with battery optimisation on, but not every time.
+
+[18_12-06-55-35_185.log](https://github.com/user-attachments/files/36532471/18_12-06-55-35_185.log)
+
+Here's the logs of two consecutive launch, but with the first one having it's blur working properly and the second one being broken
+
+Edit: I think it was just because the cache still had the working effect saved, now it consistently has the broken blur on battery optimisation mode
+
+Edit n°2: now I can't make the glass menu work even without the battery optimisation mode off, but when I cycle from light to dark theme (or the other way around) the glass menu turns out fine. I have no idea why it's happening 🤷‍♀️
+
+[18_12-10-30-21_646.log](https://github.com/user-attachments/files/36540659/18_12-10-30-21_646.log)
+
+Here's the log from a fresh launch of the app, with the glass menu broken, and a change from light to dark theme that fixed it
+---
+[0xrxL]: @qt-qwerty https://github.com/MorpheApp/morphe-patches/actions/runs/50284884051/artifacts/17221965774
+---
+[qt-qwerty]: The latest update didn't visibly change anything on my issue, it still occur se same way
+---
+[RAMiK4]: Sorry, but there's no guarantee that every feature will work on every device.
+
+The problem here unfortunately isn't with the feature itself, but with the fact that the device I'm using has older specs, and as was mentioned before, the feature in question is intended for more current devices.
+
+You need to accept this, meaning using this feature isn't mandatory; if it works, disabling it and continuing to use the normal menus is always a working option

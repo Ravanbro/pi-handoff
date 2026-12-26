@@ -1,0 +1,39 @@
+=====ISSUE 6584: bug(YouTube Music): Apostrophes in lyrics show as &apos;
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.6.0
+
+### Bug description
+
+Apostrophes in lyrics show as &apos; instead of an actual apostrophe. I have default settings (so maybe it is using a third party lyrics or smth, I don't really know)
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_20261217-143026" src="https://github.com/user-attachments/assets/3213095d-7723-4072-8a2b-954aca619391" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[imannig]: ~Which lyrics provider do these lyrics come from?~
+
+Working on this

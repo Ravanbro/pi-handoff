@@ -1,0 +1,100 @@
+49148694	chore: Release v2.7.0 [skip ci]
+52257080	fix: Merge `Force RenderNext` into `Debugging` patch
+b4171acb	chore: Merge branch `dev` to `main` (#6410)
+56f77de6	chore: Update translations from Crowdin
+0609d384	chore: Release v2.7.0-dev.15 [skip ci]
+46db8e1d	chore: Update translations from Crowdin
+591bcfc6	feat(YouTube - Feed card layout): Restore additional feed card styles (#6849)
+3875d0b5	fix(YouTube - Return YouTube Dislike): Dislikes are too near to the end of the button with RenderNext and classic player layout
+a852efa2	chore: Release v2.7.0-dev.14 [skip ci]
+bb12befd	fix(YouTube - Force RenderNext): Draw playlist rows with Litho only if a drag handle option of "Playlist improvements" is on (#6848)
+12654195	fix(YouTube - Disable layout updates): "More videos" overlay of fullscreen is broken when layout updates are not disabled (#6797) (#6847)
+eca1c8f0	fix(YouTube - Hide player flyout menu components): "Hide On-the-go menu" does not hide the item of accounts with Premium (#6839) (#6846)
+5a4baa37	fix(YouTube - Hide layout components): "Hide view count" does not hide the view counts of the watch history and the playlist panel of the player (#6833) (#6845)
+d15ace92	fix(YouTube): Keep Downloads selected when opened from the navigation bar (#6827)
+c3363def	chore: Release v2.7.0-dev.13 [skip ci]
+c57ef1c6	chore: Update translations from Crowdin
+e357982d	refactor(YouTube): Separate the RenderNext code from the Litho code (#6842)
+0bc8bebe	fix(YouTube - Return YouTube Dislike): Show the dislikes after the dislike icon with RenderNext and classic player layout (#6841)
+c30067fc	refactor(YouTube - Hide layout components): Use the shared RenderNext touch hook for the preview comment
+73dfde7d	fix(YouTube - Force RenderNext): Apply the RenderNext fixes also if YouTube uses RenderNext without forcing it
+2e87e905	fix(YouTube - Feed badges): Do less work while scrolling the feed (#6836)
+04b25380	fix(YouTube - Restore original titles): The description shows another title than the watch page if the title is not verified yet
+0fba1442	feat(YouTube - Hide layout components): Restore "Hide preview comment" of the video player with a better way to filter it, with both Litho and RenderNext (#6840)
+b6eb02d1	fix(YouTube - Ambient mode): The current video of the playlist panel does not show the light of the player
+c444f51c	feat(YouTube - Video action bar): Show the full video title on as many lines as it needs
+0b41c384	feat(Spoof video streams): Use the current versions of Edge, WebView and the website for the web clients
+ea95f59a	fix(YouTube - SponsorBlock): Skip buttons are not aligned with the timestamp in fullscreen
+7ad8b33c	feat(YouTube - Loop video): Loop from the start of the video if the start of the range is empty
+c325c50e	fix(YouTube - Morphe snackbar): Snackbar can be shown at the height of the closed keyboard
+5302e5a2	fix(YouTube - Force RenderNext): Require YouTube 21.51 or newer
+1d456c14	feat(YouTube - Force animations): Animate the cursor of the search bar
+f9f878c5	fix(YouTube - Force RenderNext): View count and like count badges are not shown on playlists and channel video lists
+a5feb5d1	fix(YouTube - Force RenderNext): App crashes when the notifications show a like notification
+6a457705	fix(YouTube - Force RenderNext): RenderNext flags of the Shorts overlay were always turned off
+eec12818	chore: Release v2.7.0-dev.12 [skip ci]
+7285fc69	fix(YouTube Music - Save start time): Add colons while typing the time
+2bcde1cc	feat(YouTube - DeArrow): Add setting to pick if DeArrow toggle icon is shown for titles, thumbnails, or both
+bd6da928	fix(YouTube Music - Animated artwork): Keep video colors in the light theme
+56d8b94d	fix(YouTube - Discord Rich Presence): Keep Discord notifications arriving while logged in (#6814)
+c1f244e7	fix(YouTube - Ghost mode): Start videos at the default playback speed
+aa1a5ef2	chore: Release v2.7.0-dev.11 [skip ci]
+b53d918a	fix(Settings assistant): Show settings matching AI hints if Gemini Nano fails
+bc821ae9	chore: Update translations from Crowdin
+698efd6d	fix(Settings assistant): Find settings by words of their AI hints
+99fa093a	chore: Remove unused strings and fix setting summaries and AI hints
+bb0d2dd4	fix(YouTube - Shorts action buttons): Turn off the view count by default
+5c40e0bd	feat(YouTube Music - Theme): Add a light theme, text and accent colors (#6665)
+15093ed5	fix(YouTube - Navigation bar): Improve selected button icons
+a1fe6d47	feat(YouTube - Navigation bar): Add Downloads and History buttons (#6538)
+30ee778c	fix(YouTube - Client side queue): Start the next queued video in the background (#6779)
+d2c32a75	feat(Reddit): Add `Navigation icon size` patch (#6773)
+3cd7ae68	fix(YouTube - Client-side queue): Restore replay behavior (#6775)
+404931f1	fix(YouTube Music - Android Auto): Premium screen on player after Bluetooth connection (#6801)
+9d061bbf	fix(YouTube - Hide Shorts components): Prevent OutOfMemoryError when filtering Shorts (#6782)
+9a952c63	feat(Reddit): Reorganise the Morphe settings pages (#6772)
+a91e2579	fix(YouTube - Ghost mode): Restore Save to playlist on watch pages and menus (#6763)
+cc63a865	feat(YouTube - Captions): Allow overriding publisher styles (#6741)
+f124305f	fix(YouTube - Fix page padding): Restore cold-start feed offset and Search exit animation (#6739)
+0f285d53	fix(YouTube - Captions): Preserve shadow and outline effects on progressive captions (#6734)
+225fa916	feat(YouTube Music): Add "Gemini support for Android Auto" patch (#6601)
+179a5a2b	fix(YouTube - Force RenderNext): Show and hide comment replies (#6795)
+783e955f	chore: Release v2.7.0-dev.10 [skip ci]
+8fc44643	fix(YouTube Music - Crossfade): Fix track change failing on 9.51
+70b51b5c	chore: Release v2.7.0-dev.9 [skip ci]
+e769469b	chore: Update translations from Crowdin
+1d08406a	chore(YouTube): Adjust experimental app target
+fb1af9ab	fix(YouTube Music - Manual song replacement): Prevent crash when opening Liked Music (#6771)
+be01bee8	feat(Reddit): Add `Change start page` patch (#6744)
+19d5fde7	fix(YouTube - Spoof video stream): Retry visible stale website session page (#6740)
+4f5980a4	feat(YouTube - Spoof video streams): Expose TV_DASH as a selectable spoof streaming client (#6764)
+33220c42	bump(YouTube Music): Add experimental support for `9.51.51`
+46493393	feat(YouTube Music - Third-party lyrics): Auto-fetch lyrics on download and separate from cache (#6700)
+7005a2f4	feat(YouTube Music - Navigation bar): Add `Restore Samples tab` option (#6755)
+1597fecf	fix(YouTube - Channel search): Avoid UI freeze on large sorted results (#6747)
+889a0e08	feat(YouTube - Replay slower button): Allow hiding the button without disabling swipe to replay (#6738)
+af8f937b	fix(YouTube Music - Player view count): Keep the count in place and show it in right to left layouts (#6733)
+ddaeed4c	fix(YouTube - Fullscreen playlist panel): Playlists do not open on tablets (#6748)
+74e53409	feat(YouTube - Hide layout components): Remove the deprecated "Hide preview comment" setting of the video player
+f66e2bb0	chore(deps-dev): bump @semantic-release/git from 11.0.1 to 12.0.0 (#6737)
+1f43d2fd	chore(deps): bump org.json:json from 20260814 to 20261213 (#6735)
+514bba9d	chore(deps-dev): bump @semantic-release/exec from 7.1.0 to 8.0.0 (#6736)
+6dd473af	fix(YouTube - Force RenderNext): Drag to reorder Watch later videos (#6732)
+1ff54a52	feat(YouTube - Captions): Allow disabling the patch or using the Android caption style (#6678)
+626bb58c	fix(Reddit): Add experimental support for `2026.51.0` (#6721)
+a0875668	fix: solved CI compilation error
+a17f8b5e	fix(Spoof video stream): Only decompress SABR bodies of rewritten clients (#6670)
+c6860daa	fix(YouTube - Interface ambient colors): The status bar is transparent while a playlist slides in
+9373ccb2	fix(YouTube - Force RenderNext): Return YouTube Dislike was not showing the dislikes of the player, the glass duration badge did not move with a swiped video, the preview comment was not hidden, and the description had a dark band above 'Show more'
+a0b88963	chore: Release v2.7.0-dev.8 [skip ci]
+adb02054	chore(YouTube Music - Manual song replacement): Fix VerifyError crash on browse page
+d1bf5f68	feat(Reddit - Theme): Add a color editor with a live preview and theme cards (#6649)
+d1cabe90	feat(YouTube Music): Add toggle to hide No connection bar offline (#6696)
+4ffc9e19	fix(Clone app): Clone Google Photos providers (#6699)
+64ebe65d	chore: Release v2.7.0-dev.7 [skip ci]
+a6e7cf2f	chore: Update translations from Crowdin
+17700435	feat(YouTube Music - Change miniplayer color): Add custom miniplayer background color (#6643)
+8c230691	fix(Reddit - Hide media viewer components): Prevent feed flicker when closing the media viewer (#6693)
+b6503169	fix(YouTube - Captions): Map generic zh captions to Simplified Chinese (#6690)
+653aa6af	fix(Spoof video streams): Remove experimental visionOS clients that no longer work reliably
+b026e77d	fix(YouTube - Hide layout components): Hide buttons of search channel card with RenderNext (#6695)

@@ -1,0 +1,80 @@
+=====ISSUE 6170: bug(YouTube): Picture-in-Picture doesn't appear when swiping out of Morphe
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.5.0
+
+### Bug description
+
+When I swipe out of YouTube Morphe, audio continues to play from the video I am watching but no Picture-In-Picture window appears. For Shorts, there isn't a PIP or audio. It worked just fine in an old version but after I updated today it doesn't. The switch to picture-in-picture feature still works fine (but only for videos, not Shorts). 
+
+Expert mode off, no battery optimisations 
+
+1. Play a regular video or Short with PiP enabled in both YouTube and Android settings.
+2. Swipe out of the app to the home screen.
+3. Regular videos continue playing audio without a PiP window; Shorts stop completely without PiP or audio.
+
+Samsung A17 5G, Android 16 
+
+#4467 #4165 are both closed and none of the things suggested there fixed it.
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: The patches version 2.10.2 does not exist. Please include the patches version as shown in YouTube > Settings > Morphe > About
+---
+[S-PScripts]: As I said,
+
+# #4467 #4165 are both closed and none of the things suggested there fixed it.
+
+They should be re-opened
+---
+[LisoUseInAIKyrios]: Please patch older YouTube such as 20.26.46 and check if fixed.
+---
+[S-PScripts]: > Please patch older YouTube such as 20.26.46 and check if fixed.
+
+That didn't fix it. The version of morphe I was using prior to 21.35.448 I'm not sure but it was newer than 20.26.46.
+
+I believe I was using morphe patches v1.47.0 prior to updating.
+---
+[S-PScripts]: seemingly fixed either by morphe or my phone
+
+
+---
+[S-PScripts]: It broke again 
+---
+[anuraggr]: > It broke again
+
+It probably is your device or YT issue
+
+Still, try what the user did in #4394 and see if it fixes it.
+
+Also maybe see if it works with buttons instead of gestures.
+---
+[S-PScripts]: Toggling pip features on and off doesn't fix, and neither does using a virtual home button instead of the home gesture.
+
+I guess I'll need to use the pip button **but that only appears on videos, not shorts.**
+
+OneUI being crap... (also I checked pip not showing happens in unpatched youtube too for me )
+---
+[anuraggr]: @S-PScripts Does PIP work on some other app like Chrome or VLC?
+---
+[S-PScripts]: Doesn't seem like it, if the website doesnt have a button to enter external pip gestures/navigation bar won't do anythkng
+
+And now morphe pip is working fine again...

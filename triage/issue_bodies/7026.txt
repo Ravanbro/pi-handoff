@@ -1,0 +1,100 @@
+=====ISSUE 7026: bug(YouTube): "Glass Player Controls Background" setting not working
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.8.0 dev5
+
+### Bug description
+
+I have Glass Player Controls Background setting toggled off, yet my player overlay buttons are drawn with glass background. Am I doing something wrong? And I do have overlay buttons background opacity set to 0% as well.
+<details>
+<img width="1440" height="1394" alt="Screenshot_20261224_180946" src="https://github.com/user-attachments/assets/ffbcb907-97eb-4d8a-98b6-337a0c6a2520" />
+
+<img width="1440" height="1099" alt="Screenshot_20261224_181015" src="https://github.com/user-attachments/assets/1f8b2aba-281d-4f16-b06b-ce18a8fad7f5" /></details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: This issue may be a duplicate of an existing issue:
+
+- #6968
+
+If it is, please close this issue and add a 👍 to the existing issue instead.
+---
+[DomerImpson]: > This issue may be a duplicate of an existing issue:
+> 
+> * [bug(YouTube): "Glass player controls Background" patch not working properly in full screen #6968](https://github.com/MorpheApp/morphe-patches/issues/6968)
+> 
+> If it is, please close this issue and add a 👍 to the existing issue instead.
+
+Nope, unrelated.
+---
+[0xrxL]: @DomerImpson https://github.com/MorpheApp/morphe-patches/actions/runs/51629241683/artifacts/17785836814
+---
+[DomerImpson]: > [@DomerImpson](https://github.com/DomerImpson) https://github.com/MorpheApp/morphe-patches/actions/runs/51629241683/artifacts/17785836814
+
+It hid the player overlay buttons background, but miniplayer overlay buttons still have glass effect.
+<details>
+<img width="1440" height="771" alt="Screenshot_20261224_190558_YouTube Morphe" src="https://github.com/user-attachments/assets/e6877edb-0c5b-4a4c-b7dc-8267fa1a023c" /></details>
+---
+[DomerImpson]: Another issue I noticed, this time from the feed. Glass Thumbnail Badges doesn't work. It turned into solid black. This Glass thing is a real headache isn't it? :D
+---
+[0xrxL]: @DomerImpson https://github.com/MorpheApp/morphe-patches/actions/runs/51648209563/artifacts/17793791220
+---
+[DomerImpson]: > [@DomerImpson](https://github.com/DomerImpson) https://github.com/MorpheApp/morphe-patches/actions/runs/51648209563/artifacts/17793791220
+
+Miniplayer is fixed, but feed badges are still default, not glass.
+---
+[0xrxL]: > > [@DomerImpson](https://github.com/DomerImpson) https://github.com/MorpheApp/morphe-patches/actions/runs/51648209563/artifacts/17793791220
+> 
+> Miniplayer is fixed, but feed badges are still default, not glass.
+
+Post a screenshot
+---
+[DomerImpson]: > > > [@DomerImpson](https://github.com/DomerImpson) https://github.com/MorpheApp/morphe-patches/actions/runs/51648209563/artifacts/17793791220
+> > 
+> > 
+> > Miniplayer is fixed, but feed badges are still default, not glass.
+> 
+> Post a screenshot
+<details>
+<img width="1440" height="1067" alt="Screenshot_20261224_215157_YouTube Morphe" src="https://github.com/user-attachments/assets/98d8d315-bda6-4d74-bbb1-1e5b9e93b69a" /></details>
+---
+[0xrxL]: @DomerImpson https://github.com/MorpheApp/morphe-patches/actions/runs/51663688166/artifacts/17800268212
+---
+[DomerImpson]: > [@DomerImpson](https://github.com/DomerImpson) https://github.com/MorpheApp/morphe-patches/actions/runs/51663688166/artifacts/17800268212
+
+Doesn't work.
+---
+[0xrxL]: > > [@DomerImpson](https://github.com/DomerImpson) https://github.com/MorpheApp/morphe-patches/actions/runs/51663688166/artifacts/17800268212
+> 
+> Doesn't work.
+
+Export logs after you reproduced the issue, then post them here.
+---
+[DomerImpson]: > > > [@DomerImpson](https://github.com/DomerImpson) https://github.com/MorpheApp/morphe-patches/actions/runs/51663688166/artifacts/17800268212
+> > 
+> > 
+> > Doesn't work.
+> 
+> Export logs after you reproduced the issue, then post them here.
+
+[YouTube_Morphe_Debug_Logs_2026-12-24.txt](https://github.com/user-attachments/files/36821833/YouTube_Morphe_Debug_Logs_2026-12-24.txt)
+---
+[0xrxL]: @DomerImpson https://github.com/MorpheApp/morphe-patches/actions/runs/51699021583/artifacts/17814517067

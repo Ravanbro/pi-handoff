@@ -1,0 +1,61 @@
+=====ISSUE 6752: bug(YouTube): "Glass thumbnail badges" don't count down during inline playback
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.7.0-dev.8
+
+### Bug description
+
+With `Glass thumbnail badges` enabled, the duration badge stays at the full video length while a preview plays in the Home feed.
+
+For example, the second video in the recording starts playing around 0:05. The badge still reads `15:52` at 0:08, even though the video is playing.
+
+**Steps to reproduce**
+1. Enable `Glass thumbnail badges` and playback in feeds.
+2. Open the Home feed.
+3. Let a video preview play for a few seconds and watch the duration badge.
+
+**Expected behavior**
+
+The badge should count down to show the remaining time as the preview plays.
+
+[Screen recording (MP4, 15 seconds)](https://gist.githubusercontent.com/ayushTNM/35b8a62d5ad74e61d6dfa04c5a1acc15/raw/dd9afb28511ebde6e0d5230b0ce065e881cf3c34/preview.mp4)
+
+### Error logs
+
+_No response_
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+
+COMMENTS:
+[0xrxL]: @Ravanbro
+---
+[Ravanbro]: @ayushTNM Confirmed and investigated: with Glass thumbnail badges enabled, the Glass duration overlay hides YouTube's native inline-player remaining-time badge and redraws the card's captured static duration badge, so it stays at the full length during feed preview playback. This is not a regression from #6742; it's the current Glass duration design on legacy inline player.
+
+I've added a minimal fix to the grouped draft PR #6742: while a card is playing inline, it will keep/show YouTube's native countdown badge and skip the static glass duration overlay; static cards keep the glass duration. I'll post a test build artifact here once CI passes.
+---
+[Ravanbro]: A test build with the Glass inline countdown fix is ready: https://github.com/MorpheApp/morphe-patches/pull/6742 (head 364e0fe3f)
+Build artifact: [patches-2.7.0-dev.8.mpp](https://github.com/MorpheApp/morphe-patches/actions/runs/50593784851/artifacts/17352504888) — open the [run page](https://github.com/MorpheApp/morphe-patches/actions/runs/50593784851), download the artifact at the bottom, unzip and apply the `.mpp` in Morphe Manager.
+
+While a card is playing inline, the Glass duration overlay now skips hiding the native badge and lets YouTube's own remaining-time countdown show; static cards keep the glass duration badge.
+
+Please test with Glass thumbnail badges + playback in feeds enabled: the duration badge should count down during inline preview, and static cards should look unchanged. Share a log/screenshot if it still stays static.
+---
+[ayushTNM]: @Ravanbro The countdown works now, including on music videos. I did notice that the switch to the native badge seems to happen slightly too early, before the preview actually becomes visible. Would it be possible to delay the switch until the first video frame is shown?
+
+[Screen recording (MP4)](https://gist.githubusercontent.com/ayushTNM/76b8f727357bbf20b28256879b045740/raw/c07cf7ff75e0dd50ef2f0964ecc3738b28945ffc/countdown-test.mp4)
+---
+[Ravanbro]: @ayushTNM Great to hear the countdown works, including on music videos. The switch currently happens when the card is classified as playing inline, which can be a little before the first frame is drawn. Delaying it until the first video frame is shown is a polish follow-up; I'll look into whether there's a reliable first-frame hook we can use without lagging the static badge. Thanks for testing.
+---
+[0xrxL]: @ayushTNM Repatch with last pre-release 2.8.0-dev.5

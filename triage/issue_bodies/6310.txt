@@ -1,0 +1,329 @@
+=====ISSUE 6310: bug(YouTube Music): In-app Downloads patch applies -14.0LK video loudness target instead of native -7.0LK music target
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.5.0
+
+### Bug description
+
+When playing tracks with YouTube Music's default loudness configuration (Smart Loudness Control turned OFF), online streams use YouTube Music's native -7.0 LK loudness target, but tracks downloaded via Morphe's in-app Downloads patch fall back to YouTube's -14.0 LK video loudness target and play at roughly half volume.
+
+Steps to reproduce:
+1. Keep Smart Loudness Control turned OFF (using YouTube Music's default audio configuration).
+2. Play a song online (e.g., Video ID: Dx7u5UXhPtk) and check Stats for nerds.
+3. Download the same song using Morphe's in-app Downloads patch.
+4. Play the downloaded song offline from Library > Downloads and check Stats for nerds.
+
+Expected behavior:
+The downloaded track should preserve YouTube Music's native -7.0 LK music loudness target (G: 0.0LK) just like online playback.
+
+Actual behavior:
+- Online stream: Audio format: 251 opus (visionOS 1.02) | Volume/Normalized: 13%/13% (F:-7.3LK / T:-7.0LK / G:0.0LK)
+- Offline download: Audio format: 251 opus (Unknown) | Volume/Normalized: 13%/6% (F:-7.3LK / T:-14.0LK / G:-6.7LK)
+
+Because the offline download saves a video-backed [vod] stream with -14.0 LK target metadata, ExoPlayer applies -6.7 LK gain reduction during offline playback.
+
+Device: Motorola Edge 60 Fusion (Android 17)
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="1220" height="2712" alt="Screenshot_20261212-123338_Youtube Music" src="https://github.com/user-attachments/assets/4f1f1a59-bcbb-41c8-88ea-9396d53e3668" />
+<img width="1220" height="2712" alt="Screenshot_20261212-123357_Youtube Music" src="https://github.com/user-attachments/assets/0c1bf626-0cb9-4b69-a280-ed47fddf0984" />
+
+</details>
+
+### Error logs
+
+```shell
+N/A — no crash. Stats for nerds comparison screenshots are attached above.
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[Abu103]: @HyperBoss1729 Tried this on my A03 with current dev (9.47.53): downloaded Dx7u5UXhPtk in-app, offline stats show F:-7.3LK/T:-7.0LK — the same −7 target as online, with and without Smart Loudness Control. Couldn't repro on this version. Could you retest on dev.11+ and check whether it still happens on 9.35.54? If it's 9.35-only, I'll dig into what changed there.
+---
+[error-reporting]: @HyperBoss1729 can't reproduce the issue on youtube music version 9.35.54 patched with 2.6.0-dev.10 patch version  
+<details>
+<summary>Screenshots</summary>
+online
+<img width="1080" height="2400" alt="Screenshot_20261212_190054" src="https://github.com/user-attachments/assets/b73c02f6-2288-4dee-a09c-80bb3a64e2da" />
+offline
+<img width="1080" height="2400" alt="Screenshot_20261212_185559" src="https://github.com/user-attachments/assets/5f78a13f-04eb-4911-8f2d-c1738caab4ba" />
+
+</details>
+---
+[HyperBoss1729]: @Abu103 Retested on 2.6.0-dev.13 with YouTube Music 9.35.54 on my Motorola Edge 60 Fusion running Android 17 using fresh tracks, and the offline volume drop still reproduces on both:
+
+- North Star feat. Casey Cook
+- Pretend You're Mine
+
+Settings active during test:
+- Smart Loudness Control: Off
+- Spoof video streams: visionOS 1.02
+
+Attaching all four online and offline screenshots below — let me know if exporting my Morphe settings JSON would help pinpoint what differs from your test setup.
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="1220" height="2712" alt="Screenshot_20261213-233053_Youtube Music" src="https://github.com/user-attachments/assets/478a81b4-8c4a-4c19-9444-23b013ca3ed5" />
+<img width="1220" height="2712" alt="Screenshot_20261213-233308_Youtube Music" src="https://github.com/user-attachments/assets/20d259d7-6849-4635-8299-072f5088cc99" />
+<img width="1220" height="2712" alt="Screenshot_20261213-233037_Youtube Music" src="https://github.com/user-attachments/assets/ad0d6bf7-0aaf-4e99-819d-ed9ea7e73cab" />
+<img width="1220" height="2712" alt="Screenshot_20261213-232835_Youtube Music" src="https://github.com/user-attachments/assets/b804464e-d76b-4b6c-8a0b-76f49f95b4f6" />
+
+</details>
+
+---
+[Abu103]: @HyperBoss1729 , still can't reproduce: YTM 9.35.54, downloaded song, offline stats show T:-7.0LK / G:0.0LK, same as online - and same on 9.47.53. Your offline shot has T:-14.0 with the same F, so something in your setup picks the video target. Could you attach your Morphe settings JSON export? I'd compare it before blaming the patch 
+---
+[HyperBoss1729]: @Abu103 
+"custom_branding_name": 1,
+"glass_menus": true,
+"glass_menus_blur": 16,
+"glass_menus_dim": 0,
+"glass_menus_opacity": 10,
+"gms_core_battery_optimization_dialog": false,
+"music_apple_music_artwork": true,
+"music_artwork_background_brightness": 100,
+"music_auto_song_version": true,
+"music_background_audio_video_search": true,
+"music_change_miniplayer_color": true,
+"music_change_navigation_bar_color": true,
+"music_custom_filter_strings": "No connection",
+"music_enable_audio_video_switch": true,
+"music_enable_swipe_to_dismiss_miniplayer": true,
+"music_lyrics_blur_inactive": true,
+"music_lyrics_fullscreen_bg_color": "#ff47241f",
+"music_lyrics_keep_screen_on": true,
+"music_lyrics_offset_ms": -300,
+"music_lyrics_panel_bg_color": "#ff47241f",
+"music_lyrics_player_live": true,
+"music_lyrics_romanization_provider": "embedded,-openai_compatible,google,-local,-rime,icu,-gemini_nano",
+"music_lyrics_romanize": true,
+"music_lyrics_source": "Apple,QQ,Musixmatch,bLyrics,Spotify,LRCLIB,YTMusic,LyricsPlus,-NetEase,-KuGou,-Deezer,-SimpMusic,-AMLL,Lyricify,-LrcRed,-PetitLyrics,-Kuwo,-Luna,-Unison,-SpicyLyrics,-LunaBeat,-Genius,-Captions",
+"music_lyrics_translation_provider": "embedded,-openai_compatible,-deepl,google",
+"music_miniplayer_glass": true,
+"music_miniplayer_glass_artwork_padding": 8,
+"music_miniplayer_glass_blur": 15,
+"music_miniplayer_glass_corner_radius": 32,
+"music_miniplayer_glass_hide_progress_bar": true,
+"music_miniplayer_glass_opacity": 25,
+"music_miniplayer_glass_rim": 0,
+"music_miniplayer_glass_spinning_artwork": true,
+"music_miniplayer_next_button": false,
+"music_miniplayer_previous_button": false,
+"music_navigation_bar_glass": true,
+"music_navigation_bar_glass_blur": 15,
+"music_navigation_bar_glass_button_spacing": 64,
+"music_navigation_bar_glass_full_width": false,
+"music_navigation_bar_glass_height": 125,
+"music_navigation_bar_glass_opacity": 15,
+"music_navigation_bar_glass_round": true,
+"music_play_album_songs": true,
+"music_smart_loudness_confirmed_gain": 9,
+"music_smart_loudness_target": -7,
+"music_spotify_canvas": true,
+"music_spotify_token": "(edited to hide)",
+"sb_enabled": false,
+"settings_ai_search_type": "gemma_embeddings",
+"settings_name": "PREMIUM",
+"settings_new_indicator_days": 14,
+"splash_screen_style": "fps_60_one_second",
+"spoof_app_version": true,
+"spoof_app_version_target": "9.13.51",
+"spoof_video_streams_client_type": "visionos_1_02",
+---
+[Abu103]: Tried your settings (visionOS 1.02 + app version 9.13.51) on downloaded songs across 9.47.53 and 9.35.54 - the offline stats line still shows T:-7.0LK / G:0.0LK, same as online. I can't get the -14 target to appear on any build here, so there's nothing I can pin down or fix right now. If it still happens for you on 2.6.0 (or 2.6.1-dev.1), could you post the stats line and a logcat from when it does? Leaving this open until then.
+---
+[HyperBoss1729]: @Abu103 Quick check — I'm testing on a free (non-Premium) Google account. Are you testing on a free account or a paid YouTube Premium account? If your test account has Premium, YouTube's official offline pipeline might be handling the download and keeping `T:-7.0LK`, whereas a free account goes through Morphe's synthetic downloader (`251 opus (Unknown)` `[vod]`) which ends up with `T:-14.0LK`.
+
+Meanwhile, I'll also test on `2.6.0` / `2.6.1-dev.1` and share the stats line and logcat once I capture them.
+---
+[Abu103]: I tested on a free account. I don't have Premium on any account
+
+The account on my phone gets the Download menu. A test account I tried on an emulator gets no Download menu at all. But the patched download still saves the same way either way: offline stats on mine show 251 opus (Unknown), same as your shot
+
+With that, offline T is still -7.0LK here on 9.47.53 and 9.35.54, also with the visionOS 1.02 + app version 9.13.51 spoofs on. So i still can't make -14 happen , something in your setup differs from mine
+
+You said you'd test on 2.6.0 / 2.6.1-dev.1. If it still shows -14 there, could you post the stats line and a logcat from that run? Any settings diff from what I used would help too 
+---
+[HyperBoss1729]: @Abu103 Retested on `2.6.0`
+
+[ytm_offline_loudness_clean.txt](https://github.com/user-attachments/files/36381395/ytm_offline_loudness_clean.txt)
+
+ (YouTube Music `9.35.54`) with a fresh download after force-stopping the app, and it still drops to `-14.0LK` offline.
+
+Offline Stats for nerds:
+- Audio format: `251 opus (Unknown)`
+- Loudness offset: (`T: -14.0LK` offline vs `T: -7.0LK` online)
+
+Attaching the full Shizuku logcat below (`ytm_offline_loudness_clean_2.txt`).
+---
+[Abu103]: Thanks for the log. I read it through; it starts when you open the downloaded song, so it shows the offline playback but not the download itself. The last file you mentioned "full Shizuku logcat" (`ytm_offline_loudness_clean_2.txt`) does not seem to have attached; there is no download link for it on my end.
+
+One capture would settle this. On 2.6.0:
+
+1. Turn on debug logging in Morphe settings, then force-stop YTM.
+2. Delete the download of one song first. Force-stop alone keeps the old saved copy, so a fresh download may just replay the old one.
+3. While online, download that same song again and play it offline once. Capture logcat from before the download tap to after playback starts.
+
+From that log I need these lines, if they appear:
+
+- `Replaced declined offline player response of: <videoId>`
+- `Fetching streams of <client> for: <videoId>`
+- `Saving the video details of the queue entry of:` or `No queue entry for the video details of:`
+
+If the "Replaced declined" line is there, your download was saved from another client's response instead of the app's own, and that is where the -14 comes from. If it is not there, the app's own response was kept and the difference is somewhere else in your setup. Either way, those lines tell me which way to look.
+
+The stats screenshots for the same song, online and offline, alongside the log would help too.
+---
+[HyperBoss1729]: @Abu103 Got the exact debug log with Verbose logging enabled after force-stopping YTM and re-downloading `dixloN1O7-0` fresh on `2.6.0` (YTM `9.35.54`).
+
+The `"Replaced declined"` line **does** appear — Morphe intercepted the declined offline response and saved it using `VISIONOS_1_03` (`music video type: 1`), which explains why the saved stream ends up with `-14.0LK`:
+
+[ytm_debug_260.txt](https://github.com/user-attachments/files/36400853/ytm_debug_260.txt)
+
+```text
+12-16 01:21:13.465 20947 21059 D morphe: StreamingDataRequest: Fetching video stream for: dixloN1O7-0 using client: VISIONOS_1_03
+12-16 01:21:13.793 20947 21059 V morphe: StreamingDataRequest: dixloN1O7-0: streams from VISIONOS_1_03 after 328ms (download)
+12-16 01:21:13.795 20947 20981 D morphe: BaseInAppDownloadsPatch: Saving Opus audio, removed: 2 non-WebM audio formats
+12-16 01:21:13.796 20947 20981 D morphe: BaseInAppDownloadsPatch: Replaced declined offline player response of: dixloN1O7-0 savable formats: 21 of: 21
+12-16 01:21:13.953 20947 20981 D morphe: DownloadsPatch: Saving the video details of the queue entry of: dixloN1O7-0 title: North Star (feat. Casey Cook) artist: SABAI & Hoang music video type: 1
+12-16 01:21:13.954 20947 20981 D morphe: SpoofVideoStreamsPatch: Keeping the streams of the player response: dixloN1O7-0
+12-16 01:21:16.053 20947 21010 D morphe: SpoofVideoStreamsPatch: Not overriding streaming data (saved offline video): dixloN1O7-0
+---
+[Abu103]: I built a test bundle that only adds log lines, no behavior change, to find out which player config the saved download really uses. One run with it would settle this. This build logs a bigger window of the config bytes than the first one, so the loudness fields fit in the log.
+
+1. Get the test bundle from the CI run: https://github.com/Abu103/morphe-patches/actions/runs/49803897999 (artifact patches-2.7.0-dev.4.mpp). Patch YouTube Music 9.35.54 with it the same way you did with 2.6.0, and install it.
+2. Turn on debug logging in Morphe settings, like you did for the last log.
+3. Force-stop YouTube Music.
+4. Play the song online for a few seconds.
+5. Download the song.
+6. Play the downloaded song offline for a few seconds.
+7. Share the logcat lines that contain [6310-diag]. There should be a few, all short.
+---
+[HyperBoss1729]: @Abu103 First off, I owe you an apology—it turns out my own setup was the culprit the whole time, and it was my mistake for not clarifying a spoofing trick I was using earlier.
+
+To be clear, your 2.7.0-dev.4 patch didn't actually need to change anything here—offline -7.0LK was already working on its own (I even tested the older stable 2.6.0 build and it worked fine too). The -14.0LK drop was purely caused by 8.23.51.
+
+How I Caught It & What Actually Happened
+Out of curiosity—just to check whether old app data on my daily install was causing the issue—I tested everything in a fresh cloned app using the exact same patching rules and my backed-up/restored settings. That immediately exposed what was really going on:
+ 
+Proof that i actually cloned : 
+
+<img width="1220" height="2712" alt="Screenshot_20261217-015641_Morphe" src="https://github.com/user-attachments/assets/ecefaf41-ba73-4cc8-9c92-12b7656fd999" />
+
+
+My new cloned downloaded image:
+
+<img width="1220" height="2712" alt="Screenshot_20261217-001339_YT Music Morphe" src="https://github.com/user-attachments/assets/5904643c-426b-471e-a210-5cecd6c3ae29" />
+
+
+To get my favorite older UI layout, I had been toggling Spoof app version back and forth between 9.13.51 and 8.23.51 while keeping the app active in the background in my original one (which i was testing so far). That put the app into a hybrid state:
+- 8.23.51 (server-side): YouTube's servers treated the client as 8.23.51 and served the classic old UI (smaller album artwork and the progress bar with a dot while playing), which is purely server-side—that's why the old UI stayed stuck even days later.
+- 9.13.51 (local app data): Switching back to 9.13.51 only made the icons bold via local app data, without overwriting the server-side 8.23.51 flags.
+
+Just like this : 
+
+<img width="1220" height="2712" alt="Screenshot_20261217-002407_Youtube Music" src="https://github.com/user-attachments/assets/fea7bef1-30c6-4eb2-a7a9-003d35ee8f4c" />
+
+Because those 8.23.51 server-side flags stayed active, they were overriding loudness normalization at playback time and forcing offline tracks down to T: -14.0LK. I verified this completely:
+1. Even right after turning Spoof app version off, offline playback stayed at T: -14.0LK for as long as the cached 8.23.51 UI/flags remained loaded.
+2. The moment the native 9.35.54 UI and server flags finished loading, the exact same untouched offline downloads (like tQO_XzVSvxg) immediately jumped back to T: -7.0LK / G: -0.8LK (Bandwidth: 0.00 kbps) without re-downloading.
+
+Proof that it actually switched 
+
+<img width="1220" height="2712" alt="Screenshot_20261217-015454_Youtube Music" src="https://github.com/user-attachments/assets/2f45ff4e-a51b-4397-af93-b0ff37a28432" />
+
+Really sorry for the extra troubleshooting this caused! Since we now know it was purely triggered by the 8.23.51 server flags from my back-and-forth spoofing, do you still want a logcat captured under 8.23.51, or is that no longer needed?
+
+Small Feature Question
+I know this is a separate thing, so feel free to ignore it if it's out of scope, but I really love that classic OG UI (smaller album artwork + the dot on the progress bar) that lasted for years—it's my all-time favorite layout. On a flat screen I can adjust to either UI, but on a curved display like my Motorola Edge 60 Fusion, the smaller artwork on the old UI fits the screen way better than the newer full-width layout.
+
+Would it ever be possible to integrate or preserve that OG UI cleanly while keeping the main -7.0LK loudness normalization values constant, without having to rely on 8.23.51 server flags? It would be very appreciated feature atleast for me
+
+Thanks again for all your time and help!
+---
+[Abu103]: Thanks for chasing this down, and no apology needed.
+
+Your finding matches what we measured on my A03: a download that came back declined still kept the app's own config, whose loudness message carries both targets, and it played -7.0LK offline. So the patch needs no change here, and it is good that the fresh clone confirmed it on both 2.6.0 and 2.7.0-dev.4.
+
+The part worth keeping for anyone else reading: toggling Spoof app version while the app stays in the background can leave old server-side flags loaded, and those flags can override loudness normalization at playback. Turning the spoof off does not clear them until the native flags load again.
+
+No logcat under 8.23.51 needed. The OG UI idea is separate from this bug, so it would need its own feature request if you want it tracked.
+---
+[HyperBoss1729]: @Abu103 Really appreciate you saying no apology is needed. Thanks again for confirming the same behavior on your A03 too!
+
+Before I open a separate feature request, I wanted to ask which approach you think makes more sense (and is easier to maintain):
+
+1. Keeping native online loudness on 8.23.51: Would it be possible with just a few lines of code (or a flag override) to stop 8.23.51 from overriding offline loudness at playback time, so it just copies the exact online loudness values instead? That way songs, music videos, and podcasts each keep their own original online values rather than forcing one fixed target.
+
+OR
+
+2. Introducing the OG UI directly: Would it be better to bring back the classic compact UI (smaller artwork + dot on the progress bar) natively on newer versions, so there is no need to rely on spoofing 8.23.51 at all?
+
+Whichever option you think is better, let me know and I'll open the feature request focused on that. Thanks again for all your time and help!
+---
+[Abu103]: Between the two, the compact player layout is the one worth a feature request, and I would skip the loudness workaround /\\
+
+On the loudness side: the -14 comes from the server treating the app as 8.23.51, so forcing music back to -7 while that spoof is on would mean hardcoding a target instead of reading the app's own values. That would stop songs, music videos and podcasts from keeping their own targets, and the loudness code is one big method that changes between app updates, so it would not be a small maintained patch. The spoof app version toggle is there for small things like the bold icons and the player tabs, not for a full old-version setup.
+
+On the player look: the artwork on the current player is an image view that patches already change (the Apple Music player option resizes and redraws it), so smaller artwork is doable. The layout around it and the dot on the progress bar would need their own drawing changes, so it is real UI work tied to the current player. That is the one to open as a feature request if you want it; it would then work on the normal app version and you would not need 8.23.51 at all.
+
+If you do keep toggling the spoof target, restart the app after changing it so the old server flags clear!
+---
+[HyperBoss1729]: @Abu103 Wait—before we close this, I made a new discovery and it turns out we were both wrong about 8.23.51 being the culprit!
+
+I got it figured out because I just kept 9.13.51 as i still anyway wanted the bottom tabs.
+
+I tested pure 9.13.51 completely from scratch (without ever touching 8.23.51), and I found out two things:
+
+1. The full OG UI actually emerges in 9.13.51 itself: It just takes a fair amount of time and quite a few cycles of closing and reopening the app before the server-side flags settle. Earlier, when I said switching from 8.23.51 to 9.13.51 only gave local bold icons while keeping 8.23.51's server-side UI, I was wrong—that was actually the whole 9.13.51 package itself (smaller artwork, Song/Video toggle, progress bar dot, and the Up next / Lyrics / Related tabs).
+2. Pure 9.13.51 triggers the exact same -14.0LK offline drop: Once those 9.13.51 flags finally settled, online playback stayed normal at T: -7.0LK / G: -0.1LK (visionOS 1.02), while offline playback (0.00 kbps) immediately dropped to T: -14.0LK / G: -7.1LK.
+
+That also explains why it's so easy to miss during a quick test—if you only restart once or twice after enabling 9.13.51, the flags haven't finished settling yet.
+
+Since 9.13.51 is an official built-in spoof target (to restore the Up next, Lyrics, and Related tabs), I wanted to update you on this before closing in case it changes anything.
+
+And also just a quick heads-up that #6598 got closed as not planned by @LisoUseInAlKyrios, who mentioned to use spoofing instead, then how to overcome the loudness normalisation values then along with trying to preserve the old UI?
+
+
+Attaching screenshots of the pure 9.13.51 setting, online playback (-7.0LK), and offline playback (-14.0LK) below. Thanks again for all your time and patience!
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="1220" height="2712" alt="Screenshot_20261217-235704_Youtube Music" src="https://github.com/user-attachments/assets/4d3d35f6-19c8-46dd-a13e-efe1e1abf0da" />
+<img width="1220" height="2712" alt="Screenshot_20261217-235652_Youtube Music" src="https://github.com/user-attachments/assets/ce0a9d9b-a640-4939-94f0-80870e169a53" />
+<img width="1220" height="2712" alt="Screenshot_20261217-235644_Youtube Music" src="https://github.com/user-attachments/assets/0c4497da-55dc-43cb-b736-c217eeb51d77" />
+
+</details>
+---
+[Abu103]: Thanks for testing this again, and for the correction. You're right that 8.23.51 was not the cause: pure 9.13.51 gives the same classic UI and the same offline -14.0LK once the flags settle, so the stale 8.23.51 flag theory is dead.
+
+On versions, I checked your reports and screenshots: your installed app is the supported 9.35.54 build, and 9.13.51 is the built-in Spoof app version target, not the app version you installed. The 2.6.0 and 2.7.0-dev.4 builds both behave the same on this path. If the last run used a different installed YTM or Morphe build, tell me which ones, though I don't expect it to change the answer.
+
+Why online and offline differ: the loudness target comes from the player config the app uses. On my A03 with the native version, the saved download keeps the app's own config, which has both the -14.0 and -7.0 targets, and offline plays -7.0LK like online. The config Morphe's download path gets from the visionOS client only has the -14.0 target. With the 9.13.51 spoof your saved download ends up without the -7.0 target, so offline falls back to -14.0LK, while online still uses the app's own player config and stays at -7.0LK. That is also why a quick test with only one or two restarts misses it.
+
+On a patch that keeps the old UI and fixes the offline loudness: I don't think there is a maintainable one. Forcing -7.0 over the app's values would also change music videos and podcasts that should keep their own targets, and grafting the native loudness values into the saved download would need a new hook in the loudness code that changes every app version. Splitting the version spoof so only browse requests send 9.13.51 is worse: the UI flags are server-side and sticky, and those same old flags are what change the offline loudness, so the two halves would fight each other. That is the same maintenance cost Liso pointed out on #6598, so I would not want to ship it.
+
+So the honest choice is: keep the 9.13.51 spoof and accept that downloads play at -14.0LK offline (online playback still reads -7.0LK), or use the native version and get the normal offline loudness with the current UI. Since #6598 was closed as not planned, a new feature request for the classic layout would likely get the same answer.
+---
+[HyperBoss1729]: @Abu103 That makes sense—so right now I really have two choices: stay on 9.13.51 for the classic UI and live with -14.0LK offline, or stay on the native version for normal offline loudness with the current UI.
+
+Before we close this out, I had one quick question: could you check your logcats by comparing native 9.35.54 and settled 9.13.51 to find the exact flag number that switches the loudness behavior, and let me know the way to block it during spoofing so the old loudness behavior never kicks in?
+
+If that's not doable, no worries at all—I'm good to close this out. Thanks again for all your time and help!
+

@@ -1,0 +1,40 @@
+=====ISSUE 6708: bug(YouTube): Playlist thumbnail missing in "Watch later" and "Liked videos"
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.6.0
+
+### Bug description
+
+bug: in my watch later playlist playlist thumbnail is missing also in liked videos 
+
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[0xrxL]: @Ravanbro
+---
+[Ravanbro]: Thanks for the report. I couldn't find a default playlist/thumbnail patch in 2.6.0 that hides these thumbnails, so I need a bit more detail to narrow it down:
+
+- A screenshot showing whether it's the playlist cover itself or video thumbnails inside the playlist.
+- Clarify whether "Watch later" and "Liked videos" are the playlist rows in Library/You, or the videos inside them.
+- Your full patch list / exported settings (especially whether Hide video thumbnail or Hide account menu → Liked videos/Watch later is enabled), and whether it still happens on latest dev (2.7.0-dev.7).
+- Does it reproduce with only GmsCore support enabled or on stock YouTube 21.35.448?
+
+Once we know which element is missing, we can check whether it's a Morphe patch issue or a YouTube layout/server change.

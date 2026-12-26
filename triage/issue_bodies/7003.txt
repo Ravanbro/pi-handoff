@@ -1,0 +1,131 @@
+=====ISSUE 7003: bug(YouTube): Shorts view and like badges lose glass effect when paused
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.8.0-dev.3
+
+### Bug description
+
+View and like count badges on the Shorts video panel do not have the glass effect when the video is not playing.
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1268" height="2756" alt="Screenshot_2026-12-24-12-10-49-218_app morphe android youtube" src="https://github.com/user-attachments/assets/0ab61e2c-848e-497e-b9a0-cce8dbcecd35" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[0xrxL]: @SSaymon99 Try dev.4
+---
+[SSaymon99]: > @SSaymon99 Try dev.4
+
+@0xrxL Unfortunately it's still broken.🙁![Screenshot_2026-12-24-15-38-38-474_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/54eea167-fb97-4578-b830-159915b2cb94)
+
+
+---
+[khushiayush9211-cmd]: I Also Face This Problem Sometimes.. 👀
+---
+[0xrxL]: @SSaymon99 Repatch with last pre-release 2.8.0-dev.5
+---
+[SSaymon99]: > @SSaymon99 Repatch with last pre-release 2.8.0-dev.5
+
+@0xrxL The badges still look weird on some Shorts shelves, and some stay black.
+<details>
+<summary>Screenshot</summary>
+
+![Screenshot_2026-12-24-18-14-29-540_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/3ec9819f-f2ea-4b6e-b719-bda98c0c13a6)
+
+</details>
+
+
+---
+[0xrxL]: @SSaymon99 Yeah...Liquid glass need to be improved a bit. Nothing of exceptional. I'm working on it right now. 👍 
+---
+[SSaymon99]: > @SSaymon99 Yeah...Liquid glass need to be improved a bit. Nothing of exceptional. I'm working on it right now. 👍 
+
+@0xrxL Got it, I understand that this still needs more work. I'll look forward to testing the latest fix, because the badges on currently playing videos in the feed just turn blurry instead of having a glass effect.
+---
+[0xrxL]: @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51629241683/artifacts/17785836814
+---
+[SSaymon99]: > @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51629241683/artifacts/17785836814
+
+@0xrxL Well, it looks more or less fine, except that if there's a music icon on the timestamp badge, it clips the duration text.
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot_2026-12-24-19-11-02-787_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/ef134fff-025c-45d9-b136-9b9ad337d8cb)
+
+![Screenshot_2026-12-24-19-11-47-818_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/7ecfbe0c-d5d7-4e6c-9be8-a5b1a2bc1363)
+
+</details>
+
+
+---
+[0xrxL]: @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51648209563/artifacts/17793791220
+---
+[SSaymon99]: > @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51648209563/artifacts/17793791220
+
+@0xrxL Everything looks fine at first glance. However, when you open the history carousel bar and scroll through it, the subsequent video thumbnails don't have the glass effect on their badges. The glass effect only appears when you scroll back.
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot_2026-12-24-21-19-32-302_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/717342af-57e1-4ef9-860d-9db19646e8b0)
+
+![Screenshot_2026-12-24-21-30-59-578_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/9ae017e5-3c34-40b4-9aa2-879dcf8cd675)
+
+</details>
+
+
+---
+[0xrxL]: @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51663688166/artifacts/17800268212
+---
+[SSaymon99]: > @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51663688166/artifacts/17800268212
+
+@0xrxL Well, it seems more or less fine now. However, if a timestamp badge has a music note icon, it disappears after swiping left. And sometimes the badge loses the glass effect completely.
+<details>
+<summary>Screenshot</summary>
+
+![Screenshot_2026-12-24-22-57-21-475_app.morphe.android.youtube.jpg](https://github.com/user-attachments/assets/4bee3c26-c239-4c3c-8046-74fcb1c07a79)
+
+</details>
+
+
+---
+[0xrxL]: @SSaymon99 Post logs.
+---
+[SSaymon99]: > @SSaymon99 Post logs.
+
+@0xrxL ![YouTube_Morphe_Debug_Logs_2026-12-24.txt](https://github.com/user-attachments/files/36821940/YouTube_Morphe_Debug_Logs_2026-12-24.txt)
+
+
+---
+[SSaymon99]: @0xrxL This last one will be more correct. 
+<details>
+<summary>Screenshot</summary>
+
+![YouTube_Morphe_Debug_Logs_2026-12-24.txt](https://github.com/user-attachments/files/36821974/YouTube_Morphe_Debug_Logs_2026-12-24.txt)
+
+</details>
+
+
+---
+[0xrxL]: @SSaymon99 https://github.com/MorpheApp/morphe-patches/actions/runs/51699021583/artifacts/17814517067

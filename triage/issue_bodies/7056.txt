@@ -1,0 +1,43 @@
+=====ISSUE 7056: bug(YouTube): Popup suggesting to check "dontkillmyapps" appears repeatedly
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.50.524
+
+### Patches version
+
+2.8.0-dev.5
+
+### Bug description
+
+I've never encountered something like that in YT morphe. So I thought I should share here. Already saw it 3 times.
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2460" alt="Screenshot_20261225-093332" src="https://github.com/user-attachments/assets/0e92f77d-b7b0-4f6e-81d1-cf5f5c40d248" />
+
+</details>
+
+⠀
+⠀
+⠀
+Additional info: 
+I've installed new MicroG app experimental version and uninstalled the previous one. Now in Tablet (android 14) everything seems fine. But in mobile (android 11) it almost always shows to check "dontkillmyapps" to give all permission and off all battery optimisation. But I already gave almost all permissions. I already turned off all battery optimization. So, I really don't know what it actually wants me to do. There was no issue here with the previous MicroG app.
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+

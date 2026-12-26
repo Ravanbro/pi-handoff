@@ -1,0 +1,140 @@
+=====ISSUE 6928: bug(YouTube Music): Crossfade skips next song after "Skip non-music sections"
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.7.0
+
+### Bug description
+
+Playing a song with crossfade enabled where skip non music skips the end of the current song causes the player to skip the next song in queue, immediately jumping to the third song.
+
+<details>
+<summary>Screen recording</summary>
+
+https://github.com/user-attachments/assets/35a305ad-53d3-43d0-ad14-e196ce1aecb0
+
+</details>
+
+### Error logs
+
+```shell
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout) [x27]
+CrossfadePatch: Traversed 3 delegates -> yih
+CrossfadePatch: stopVideo(5): pos=2843ms dur=164000ms remaining=161157ms queueAdvancedByMonitor=false -> MANUAL SKIP
+CrossfadePatch: stopVideo(5): STARTING crossfade [paused=false wasInVideo=false]
+CrossfadePatch: Current player state=3 class=bxi
+CrossfadePatch: Pre-factory shared state: cqb=true
+CrossfadePatch: Factory created player @211048074 [created=12 released=11 outstanding=1]
+CrossfadePatch: Post-factory shared state: cqb=true newExo=211048074
+CrossfadePatch: Factory did not re-set timeline (expected on 9.x, field is final, restoring)
+CrossfadePatch: swap: coordinator -> @211048074 (from @238585619)
+CrossfadePatch: outgoing re-enable check: playerIsPlaying=false msSincePause=33635ms -> wasPlaying=false
+CrossfadePatch: 9.x: outgoing player was paused (genuine), keeping silent @238585619
+CrossfadePatch: stopVideo(5): CHAINED SKIP, creating new player, deferring demotion until READY
+CrossfadePatch: 9.x: internal second stopVideo(5) after 2ms, allowing through
+VideoInformation: VideoInformation: initialized
+SegmentCategory: updateEnabledCategories
+SegmentPlaybackController: Initialized SponsorBlock
+CrossfadePatch: stopVideo/STOP(1): ALLOW, 9.x native cycle (crossfade in progress)
+SpoofVideoStreamsPatch: useMediaSessionFeatureFlag is set on
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout) [x3]
+AppleMusicPlayerPatch: Apple Music player: Player artwork is not shown
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+ArtworkOverlayCleaner: Hiding view at the artwork: com.google.android.apps.youtube.music.player.MusicPlayerView{d4310a9 V.E...... .......D 0,0-1290,1290 #7f0b0e85 app:id/watch_player}
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+ArtworkOverlayCleaner: Hiding view at the artwork: com.google.android.apps.youtube.music.player.MusicPlayerView{d4310a9 V.E...... .......D 0,0-1290,1290 #7f0b0e85 app:id/watch_player}
+FixRecycledBitmapPatch: Bitmap copied
+AnimatedArtworkPatch: Song changed: Die a hero|Pips|null
+ScrobbleManager: new song detected: Die a hero - Pips
+DiscordRpcManager: Discord presence updated with the Discord app
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+ArtworkOverlayCleaner: Hiding view at the artwork: com.google.android.apps.youtube.music.player.MusicPlayerView{d4310a9 V.E...... .......D 0,0-1290,1290 #7f0b0e85 app:id/watch_player}
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+ArtworkOverlayCleaner: Hiding view at the artwork: com.google.android.apps.youtube.music.player.MusicPlayerView{d4310a9 V.E...... .......D 0,0-1290,1290 #7f0b0e85 app:id/watch_player}
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+ArtworkOverlayCleaner: Hiding view at the artwork: com.google.android.apps.youtube.music.player.MusicPlayerView{d4310a9 V.E...... .......D 0,0-1290,1290 #7f0b0e85 app:id/watch_player}
+CrossfadePatch: Poll: state -> 1
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+ArtworkOverlayCleaner: Hiding view at the artwork: com.google.android.apps.youtube.music.player.MusicPlayerView{d4310a9 V.E...... .......D 0,0-1290,1290 #7f0b0e85 app:id/watch_player}
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+ArtworkOverlayCleaner: Hiding view at the artwork: com.google.android.apps.youtube.music.player.MusicPlayerView{d4310a9 V.E...... .......D 0,0-1290,1290 #7f0b0e85 app:id/watch_player}
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+ArtworkOverlayCleaner: Hiding view at the artwork: com.google.android.apps.youtube.music.player.MusicPlayerView{d4310a9 V.E...... ........ 0,0-1290,1290 #7f0b0e85 app:id/watch_player}
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+ArtworkOverlayCleaner: Hiding view at the artwork: com.google.android.apps.youtube.music.player.MusicPlayerView{d4310a9 V.E...... ........ 0,0-1290,1290 #7f0b0e85 app:id/watch_player}
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+ArtworkOverlayCleaner: Hiding view at the artwork: com.google.android.apps.youtube.music.player.MusicPlayerView{d4310a9 V.E...... ........ 0,0-1290,1290 #7f0b0e85 app:id/watch_player}
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+AppleMusicPlayerPatch: Apple Music player: Showing the player artwork
+SpoofVideoStreamsPatch: Overriding video stream: f-4kshqrApo with client: TV_SIMPLY
+SpoofVideoStreamsPatch: Not overriding player config: f-4kshqrApo
+PrioritizeVideoQualityPatch: videoId: f-4kshqrApo, maxHeightAVC: 1080, maxHeightVP9: 1080, shouldRemoveVP9: false
+SpoofVideoStreamsPatch: Overriding video stream: yqy07slSr44 with client: TV_SIMPLY
+SpoofVideoStreamsPatch: Not overriding player config: yqy07slSr44
+PrioritizeVideoQualityPatch: videoId: yqy07slSr44, maxHeightAVC: 1080, maxHeightVP9: 1080, shouldRemoveVP9: false
+VideoInformation: VideoInformation: new video id: f-4kshqrApo
+VideoInformation: VideoInformation: new video length: 151000
+SegmentPlaybackController: New video ID: f-4kshqrApo
+CrossfadePatch: onBeforeLoadVideo medialibPlayer=@242644631 descriptor=@177946726 crossfadeInProgress=true autoAdvActive=false repeatSingle=false
+SpoofVideoStreamsPatch: Player uses SABR: false for: f-4kshqrApo [x2]
+LyricsCache: LyricsPref read miss: videoId=f-4kshqrApo videoFile=125fbcfe.pref trackFile=6c03ade2.pref
+SessionQueue: MediaSession queue holds 25 items
+SpoofVideoStreamsPatch: Player uses SABR: false for: f-4kshqrApo
+FixRecycledBitmapPatch: Bitmap copied
+ScrobbleManager: Updated duration for Die a hero: 151s
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+SpoofVideoStreamsPatch: Player uses SABR: false for: f-4kshqrApo
+CrossfadePatch: Pending track READY, promoting to crossfade
+CrossfadePatch: onPendingPlayerReady (9.x): coordinator listener already migrated at start
+CrossfadePatch: onPendingPlayerReady: outgoing remaining=161157ms fadeDuration=3000ms
+CrossfadePatch: Original outgoing player @238585619 -> fade-out list (3000ms)
+CrossfadePatch: Crossfade fade-in started for @211048074, duration=3000ms, fading-out players=1
+CrossfadePatch: fade-out: @238585619 vol=0.88 state=3 elapsed=13ms
+CrossfadePatch: fade-in: t=0.00 inVol=0.01(st=3) fadingOut=1
+LyricsButtonPatch: Enabling Lyrics button [x2]
+FixRecycledBitmapPatch: Bitmap copied
+AnimatedArtworkPatch: Album changed: Die a hero for: Die a hero|Pips
+ScrobbleManager: Updated album for Die a hero: Die a hero
+ReturnYouTubeDislike: Replaced: '195' with: '195' using video: f-4kshqrApo [x2]
+ReturnYouTubeDislikeButtons: Giving the dislike button a margin of 94
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true) parent@251376109(LinearLayout) btn@196028450(FrameLayout vis=8 clickable=true) parent@68854451(LinearLayout)
+ReturnYouTubeDislikeButtons: Dislike button without a view tag
+SBRequester: No segments found for video: f-4kshqrApo
+CrossfadePatch: stopVideo(5): CHAINED SKIP, creating new player, deferring demotion until READY
+CrossfadePatch: Pre-factory shared state: cqb=true
+CrossfadePatch: Factory created player @178125473 [created=13 released=11 outstanding=2]
+CrossfadePatch: Post-factory shared state: cqb=true newExo=178125473
+CrossfadePatch: Factory did not re-set timeline (expected on 9.x, field is final, restoring)
+CrossfadePatch: swap: coordinator -> @178125473 (from @0)
+CrossfadePatch: stopVideo(5): CHAINED SKIP, creating new player, deferring demotion until READY
+CrossfadePatch: Pre-factory shared state: cqb=true
+CrossfadePatch: Factory created player @224499636 [created=14 released=11 outstanding=3]
+CrossfadePatch: Post-factory shared state: cqb=true newExo=224499636
+CrossfadePatch: Factory did not re-set timeline (expected on 9.x, field is final, restoring)
+CrossfadePatch: swap: coordinator -> @224499636 (from @178125473)
+CrossfadePatch: Chained skip: releasing old pending @178125473 (never reached READY)
+CrossfadePatch: Detached @178125473 from UI listeners (cleared listener set)
+CrossfadePatch: releasePlayer: @178125473 [created=14 released=12 outstanding=2]
+CrossfadePatch: releasePlayer: 9.x detached cwh from event dispatch on @178125473
+VideoInformation: VideoInformation: initialized
+SegmentCategory: updateEnabledCategories
+SegmentPlaybackController: Initialized SponsorBlock
+CrossfadePatch: stopVideo/STOP(1): ALLOW, 9.x native cycle (crossfade in progress)
+SpoofVideoStreamsPatch: useMediaSessionFeatureFlag is set on
+CrossfadePatch: Long-press attach: matched=[playback_queue_shuffle_button_view(1), overlay_queue_shuffle_button_view(1)], attaching to: btn@207513604(FrameLayout vis=0 clickable=true)
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+

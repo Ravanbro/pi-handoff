@@ -1,0 +1,43 @@
+=====ISSUE 6908: bug(YouTube Music): "Force autoplay" setting disappeared
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.8.0-dev.1
+
+### Bug description
+
+I have the autoplay patch installed and I've set the fallback to 9.13.51, but just a while ago I've noticed that the force autoplay is gone and now no matter which elements I hide, the mix is still there
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_20261222_215926_YT Music Morphe" src="https://github.com/user-attachments/assets/96d1642f-89ba-4eca-a7e0-194a77ab278b" />
+
+</details>
+
+I've also reinstalled and repatched the app
+
+Here are my settings:
+[YT_Music_Morphe_Settings_2026-12-22 (9.35.54 - 2.8.0-dev.1).txt](https://github.com/user-attachments/files/36732000/YT_Music_Morphe_Settings_2026-12-22.9.35.54.-.2.8.0-dev.1.txt)
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[Lach-anonym]: Update: I found out that it happens when playlist or mix is played, otherwise the autoplay is back (and it's quite annoying when there's a mix playing)
+However there is still that bar for creating a playlist, although I've checked to hide all such buttons

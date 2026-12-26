@@ -1,0 +1,69 @@
+=====ISSUE 6875: bug(YouTube / YT Music): Apps stuck loading and cannot connect to internet
+BODY:
+### App
+
+YouTube and YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.7.0
+
+### Bug description
+
+it doesn't receive internet and keep loading. Today new patch releases 2.7.0 which causes this. Before these morphe releases. Everything was great.
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: <!-- morphe-triage:missing-info -->
+Thanks for the report. Please edit the issue to add:
+
+- Steps to reproduce the bug (Step 1. ... Step 2. ...)
+---
+[LisoUseInAIKyrios]: What do you mean "no internet"?
+
+Please uninstall MicroG, uninstall patched YouTube, and reinstall.
+---
+[muaviarafiq]: no internet means the app keeps loading like i do not have an internet
+package. but all other things are working fine. now i have installed
+previous morphe patches which were 2.6.0 and they are working fine now. so
+i am not installing 2.7.0 which are the latest patches
+
+On Tue, Dec 22, 2026 at 7:12 PM LisoUseInAIKyrios ***@***.***>
+wrote:
+
+> *LisoUseInAIKyrios* left a comment (MorpheApp/morphe-patches#6875)
+> <https://github.com/MorpheApp/morphe-patches/issues/6875#issuecomment-7954117469>
+>
+> What do you mean "no internet"?
+>
+> Please uninstall MicroG, uninstall patched YouTube, and reinstall.
+>
+> —
+> Reply to this email directly, view it on GitHub
+> <https://github.com/MorpheApp/morphe-patches/issues/6875?email_source=notifications_author&email_token=BNVPO2CJR5Q2AA2ETQGSORT57J6LTBFGORXXA2LDOOJIFJLWMFWHKZNKGEYTANBVHAZTANZVUR2HS4DFVJZGK4DPONUXI33SPGBKK5TBNR2WLKRXGE4DMOJTGIYTQMVEOR4XAZNFNFZXG5LFVJQXI5DSNFRHK5DFOOLIFJLWMFWHKZNEORZHKZNENZQW2ZN3ORUHEZLBMRPXAYLSORUWG2LQMFXHIX3BMN2GS5TJOR4YFJLWMFWHKZNEORZHKZNENZQW2ZNOO5QXIY3IL5QWG5DJOZUXI6MCUV3GC3DVMWSWS43TOVS2I3TBNVS2W5DIOJSWCZC7OR4XAZMCUV3GC3DVMWUTCMJYG4YTMNJSGKSG4YLNMWUGCY3UN5ZF62LEQKSXMYLMOVS2UOJXGIYDMNBVHE3DLJDOMFWWLKLIMFZV63DBMJSWZAVFOZQWY5LFVI4TSMZYHE3DKMJRG6SG4YLNMWUWQYLTL5WGCYTFNSWHG5LCNJSWG5C7OR4XAZNMJFZXG5LFINXW23LFNZ2KO5DSNFTWOZLSUZRXEZLBORSQ&notification_id=%2FMorpheApp%2Fmorphe-patches%2Fissues%2F6875%23issuecomment-7954117469#issuecomment-7954117469>
+> or unsubscribe
+> <https://github.com/notifications/unsubscribe-auth/BNVPO2EYEA6DA4VMT2XML4D57J6LTBFGORXXA2LDOOJIFJLWMFWHKZNKGEYTANBVHAZTANZVUR2HS4DFVJZGK4DPONUXI33SPGBKK5TBNR2WLKRXGE4DMOJTGIYTQMVEOR4XAZNFNFZXG5LFVJQXI5DSNFRHK5DFOOLIFJLWMFWHKZNEORZHKZNENZQW2ZN3ORUHEZLBMRPXAYLSORUWG2LQMFXHIX3BMN2GS5TJOR4YFJLWMFWHKZNEORZHKZNENZQW2ZNOO5QXIY3IL5QWG5DJOZUXI6MCUV3GC3DVMWSWS43TOVS2I3TBNVS2W5DIOJSWCZC7OR4XAZMCUV3GC3DVMWUTCMJYG4YTMNJSGKSG4YLNMWUGCY3UN5ZF62LEQKSXMYLMOVS2UOJXGIYDMNBVHE3DLJDOMFWWLKLIMFZV63DBMJSWZAVFOZQWY5LFVI4TSMZYHE3DKMJRG6SG4YLNMWUWQYLTL5WGCYTFNSWHG5LCNJSWG5C7OR4XAZNMJFZXG5LFINXW23LFNZ2KO5DSNFTWOZLSUZRXEZLBORSQ>
+> .
+> You are receiving this email because you authored the thread.
+>
+> Triage notifications on the go with GitHub Mobile for iOS
+> <https://apps.apple.com/app/apple-store/id1477376905?ct=notification-email&mt=8&pt=524675>
+> or Android
+> <https://play.google.com/store/apps/details?id=com.github.android&referrer=utm_campaign%3Dnotification-email%26utm_medium%3Demail%26utm_source%3Dgithub>
+> .
+>
+>
+

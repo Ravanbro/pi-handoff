@@ -1,0 +1,44 @@
+=====ISSUE 6370: bug(YouTube / YT Music): Apps appear with empty spaces and cannot be opened via enter in Pixel search
+BODY:
+### App
+
+YouTube and YouTube Music
+
+### App version
+
+v21.35.448 and v9.35.54
+
+### Patches version
+
+2.5.0
+
+### Bug description
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2400" alt="Screenshot_20261212-215248" src="https://github.com/user-attachments/assets/5a25f605-1b6a-49bc-a035-1bbf959ca23b" />
+
+</details>
+
+When I search for YouTube or yt music after patching and installing, they appear in pixel search (the app drawer search bar) with empty spaces around them. This list should align left. This only happens with these 2 apps when patched, I've never seen this issue before with any other apps, and it wasn't an issue with Revanced or Vanced patched apps. 
+It also breaks pressing enter to open the app, I'm assuming because there's no app in the leftmost slot (it still works when searching for other apps). 
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[0xrxL]: @AdriandeLima This may be caused by changing the app icon. Each icon is a separate launcher entry, and Android's app index can keep pointing to the old entry after the icon is changed. I could confirm the outdated index entry, but not the empty space itself, so I need your help to check it.
+
+1. Did you change the app icon or name in the Morphe settings, or patch with a different icon than before?
+2. Without changing the icon, install the same patched APK again over the current app (do not uninstall it), then search again. Is the empty space gone?
+3. If it is still there, which Pixel model and Android version do you use, and are the original YouTube and YT Music apps disabled, or installed next to the patched ones?
+
+If step 2 helps, select the icon you want with the `App icon` patch option. After an update that changes the icon, open the app once and then install the same APK again.

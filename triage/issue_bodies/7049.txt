@@ -1,0 +1,39 @@
+=====ISSUE 7049: bug(YouTube): Toast error: `HoldGestureController: onWindowTouchEvent failure (length=6; index=6)`
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.50.524
+
+### Patches version
+
+2.8.0-dev.5
+
+### Bug description
+
+### Summary
+A toast error appears during hold and swipe up gesture interaction:
+```text
+HoldGestureController: onWindowTouchEvent failure
+Exception: length=6; index=6
+
+
+### Error logs
+
+```shell
+HoldGestureController: onWindowTouchEvent failure
+Exception: length=6; index=6
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: To report a bug or request a feature, open a new issue and choose one of the forms: https://github.com/MorpheApp/morphe-patches/issues/new/choose
+---
+[TheVetterI]: I did use the form
+

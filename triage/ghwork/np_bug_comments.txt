@@ -1,0 +1,271 @@
+===== 2225
+Ravanbro @ 2026-12-24T12:46:22Z: Fixed in PR #2232.  The issue was in `HdrToneMapping.kt` - HDR10+ detection was triggered by both: 1. Actual HDR10+ SEI metadata in video buffer data (reliable) 2. `MediaCodec.PARAMETER_KEY_HDR10_PLUS_INFO` from the deco
+===== 2192
+===== 2188
+===== 2180
+===== 2178
+===== 2159
+===== 2158
+anilbeesetti @ 2026-12-13T04:06:42Z: @sudoshindo Will be fixed in the next release
+sudoshindo @ 2026-12-13T04:34:22Z: https://github.com/anilbeesetti/nextplayer/issues?q=is%3Aissue+author%3Asudoshindo  Please revisit my old suggestions, thanks.
+===== 2149
+===== 2143
+anilbeesetti @ 2026-11-25T15:55:29Z: @xavimaa can you please send a sample video file
+xavimaa @ 2026-11-25T16:21:38Z: @anilbeesetti Sure! Here is a 30-second sample cut from the original MKV (no re-encoding, all subtitle tracks and attachments kept):  [sample.zip](https://github.com/user-attachments/files/35420902/sample.zip)  The issue
+===== 2129
+anilbeesetti @ 2026-11-18T15:38:48Z: @DrHurt if possible can you share the video file
+DrHurt @ 2026-11-18T19:07:06Z: > [@DrHurt](https://github.com/DrHurt) if possible can you share the video file  It's not just one file. It's every single eac3 (Dolby Digital Plus) file with or without Atmos.
+===== 2125
+Bec-de-Xorbin @ 2026-11-16T19:30:27Z: > Tunnelling requires a compatible codec combination (device dependent)  True. >ExoPlayer automatically disables tunnelling if requested for unsupported codec combinations.  False. It just fails. > You cannot tunnel vide
+DrHurt @ 2026-11-16T19:34:00Z: On my TV it doesn’t fail. It just doesn’t tunnel (Android 12).  I would suggest trying Just Player as well to see if this problem is reproducible. It also has a toggle for tunnelling.  That will help narrow it down furth
+===== 2105
+===== 2071
+===== 2048
+NextNext333 @ 2026-11-01T20:20:15Z: > 2\. This bug affects me too, did you find any good alternative players?  I downgraded to v0.18 while the bug is being fixed.
+Faha335 @ 2026-11-02T08:26:11Z: dear developer, are you aware of this issue?
+===== 2045
+Arshia-123 @ 2026-10-26T13:15:18Z: I'm facing the same bug, he needs to fix this idk what he cooked up with this new update but the app is becoming unusable   https://github.com/anilbeesetti/nextplayer/issues/2039
+===== 2042
+===== 2041
+===== 2040
+===== 2039
+Felix14-v2 @ 2026-10-27T00:54:46Z: Can conform the problem, I get this error immediately if I lock the screen:  <img width="1080" height="2460" alt="Image" src="https://github.com/user-attachments/assets/c8194495-aac1-4ef3-a095-0f8e6ece65e4" />  The inter
+===== 2038
+roseberg1988 @ 2026-10-24T17:17:34Z: Screenshot attached.  <img width="1440" height="3200" alt="Image" src="https://github.com/user-attachments/assets/be7c2fae-e959-41f4-9a61-0482b033983b" /> <img width="1440" height="3200" alt="Image" src="https://github.c
+===== 2025
+yuehua525 @ 2026-11-02T15:07:56Z: > 3\. [@yuehua525](https://github.com/yuehua525) Can you try the latest version (v0.20.0) and see if the issue is fixed  AV1 videos play very smoothly! However, within the NextPlayer app, AV1 videos are not loading (H.26
+anilbeesetti @ 2026-11-03T01:09:53Z: @yuehua525 I didn't understand what you mean, can you attach screen recording or screenshots
+===== 2020
+===== 2008
+===== 2007
+===== 2002
+anilbeesetti @ 2026-10-11T03:15:50Z: Hey @Itsuki73, can you test the fix https://github.com/anilbeesetti/nextplayer/actions/runs/38076708561/artifacts/11679376792 and let me know
+Itsuki73 @ 2026-10-11T03:25:57Z: It still doesn't show the OTG folder
+===== 1988
+===== 1900
+marisaoite @ 2026-09-12T03:20:19Z: https://github.com/the-mskd-dev/Flux
+===== 1896
+anilbeesetti @ 2026-08-31T01:32:22Z: @ZicoVanCo Can you share a screen recording
+===== 1895
+Itsuki73 @ 2026-08-29T14:55:54Z: > How is this different from [#1624](https://github.com/anilbeesetti/nextplayer/issues/1624) and [#1802](https://github.com/anilbeesetti/nextplayer/issues/1802)?  In those two cases, it was different versions, but even w
+mirh @ 2026-08-29T15:36:01Z: I'm guessing it's the first case. #1019 was complaining that no external storage could be accessed, and the supposed fix [doesn't seem](https://developer.android.com/reference/androidx/core/content/ContextCompat#getExter
+===== 1883
+smbd-az @ 2026-10-15T04:22:22Z: Not only clearing all-recent-apps kills the pip window; Even auto locking screen, after device default screen-out-time, turns off the pip window. Issues persist in latest 0.19.0 version too. Please admin, consider doing 
+===== 1870
+anilbeesetti @ 2026-11-03T16:06:11Z: @raxelbyte forgot about this, can you share a link for me look into this issue.
+raxelbyte @ 2026-11-03T16:19:12Z: > 3\. [@raxelbyte](https://github.com/raxelbyte) forgot about this, can you share a link for me look into this issue.  [Link1](https://photolinx.beauty/download/r-EcHd-_AEx) [Link2](https://gdflix.vip/file/ogeXebZYsIsDFH
+===== 1836
+===== 1819
+===== 1816
+anilbeesetti @ 2026-07-18T00:21:44Z: @arijit4 needs more info. Like your device details. How to reproduce?. Please fill out the bug report template
+arijit4 @ 2026-07-18T05:25:06Z: Done. Check please
+===== 1812
+===== 1797
+===== 1796
+===== 1781
+===== 1743
+SJH090 @ 2026-06-21T08:29:17Z: <img width="1080" height="2400" alt="Image" src="https://github.com/user-attachments/assets/1d8531fb-7012-4fa2-a36a-7d309d6438f6" />
+===== 1724
+===== 1723
+===== 1722
+===== 1711
+===== 1704
+erelst @ 2026-05-18T03:35:14Z: Maybe related to #464 or not. The subtitle size is very large and almost covers the entire screen. Reducing the text size in settings has no effect.
+===== 1698
+megabugman @ 2026-06-17T09:02:31Z: issue reproducible: https://i.postimg.cc/1yyBxrLj/2026-06-17-10h59-20.gif  video link: https://youtu.be/4ECoZTo_ZsQ  SRT: 0 00:00:01,964 --> 00:00:03,984 [musique]  1 00:00:05,040 --> 00:00:09,360 Le Moyen-Âge est complè
+===== 1695
+===== 1693
+licaon-kter @ 2026-12-18T13:15:42Z: https://gitlab.com/fdroid/fdroiddata/-/jobs/19117972602#L1357 :(  we usually advise to clean all caches, clean gradle cache, clone a fresh tree, check out the tagged commit, then rebuild a new APK  but... you are using G
+anilbeesetti @ 2026-12-18T16:22:28Z: Yes, we use GitHub Actions to build the release APKs. We reproduced the mismatch with the same compiler inputs, the same JDK, and Gradle build caching disabled. R8 9.5.29 sometimes narrowed a Kotlin Flow method’s paramet
+===== 1687
+===== 1680
+odkrys @ 2026-04-12T11:21:39Z: 1. If the "android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" property is missing, the rotation button and PlayerScreenOrientation features of the nextplayer app do not work on Android 16 tablets.  2. I tested
+===== 1670
+nightznero @ 2026-04-05T22:48:07Z: And again, after few slides its comes again;  ```-------------------------------------------------- Exception: java.lang.OutOfMemoryError: Failed to allocate a 48 byte allocation with 280000 free bytes and 273KB until OO
+===== 1667
+===== 1627
+gmankab @ 2026-04-03T07:44:05Z: still reproducible on 0.16.2
+===== 1626
+===== 1618
+===== 1612
+===== 1596
+anilbeesetti @ 2026-02-19T15:24:37Z: @wrn491, Can you please share the video files
+wrn491 @ 2026-02-22T05:31:21Z: https://t.me/thenamemoana2,   I have created a Telegram channel, and I have forwarded the video there. Please take a look from there, because GitHub doesn't allow uploading such a large file.
+===== 1580
+anilbeesetti @ 2026-02-19T03:38:54Z: @dewo44-debug, Can you share the video file and also a screen recording of the crash happening. Thank you
+===== 1575
+extraSix @ 2026-03-30T12:02:08Z: Version 0.16.1 is also affected by this issue.
+===== 1574
+===== 1557
+wwhho9 @ 2026-02-05T03:45:48Z: > [@wwhho9](https://github.com/wwhho9), Is it working when pip button is clicked? @anilbeesetti I don't see any PiP button  There is no PiP button like play in background button  ![Image](https://github.com/user-attachme
+wwhho9 @ 2026-02-05T11:45:21Z: @anilbeesetti 
+===== 1552
+anilbeesetti @ 2026-02-04T03:08:57Z: @pixelatedsky, Needs more info. Can you please add more info like what's the app version and also add screenrecording
+Sharma97sagar @ 2026-02-27T17:04:44Z: The double-tap seek (forward and backward) and horizontal swipe to seek gestures are not working for this video and a few others. However, the same video works properly on other players. The app is the latest stable Play
+===== 1531
+===== 1470
+===== 1465
+===== 1462
+===== 1441
+RssThis @ 2026-09-16T11:20:03Z: Same here  [next_player_logs.txt](https://github.com/user-attachments/files/32285164/next_player_logs.txt)
+===== 1439
+iamhaunt @ 2025-11-20T01:47:17Z: > the file name of the video and the subtitles are same as you can see on the picture below and they are on the same folder >  > ![Image](https://github.com/user-attachments/assets/8210f7e7-071a-4f35-b2fd-05d73ebfa1d2) >
+bakinazik @ 2025-12-08T19:45:59Z: Same issue. Sometimes it doesn’t show existing subtitles even when they have the same title as the video. Reopening the app sometimes makes them appear by chance.
+===== 1435
+===== 1434
+===== 1432
+dezzo77 @ 2025-10-17T08:01:19Z: I would like to say I also have this issue.   Sometimes the playback position is remembered, sometimes it isn't. Samsung Tab S7 with Android 13.
+Aadesh001 @ 2025-10-21T06:17:41Z: Duplicate of https://github.com/anilbeesetti/nextplayer/issues/1419#issue-3438114102
+===== 1430
+===== 1421
+Zeddy-Coder @ 2025-11-12T00:59:33Z: Next Player does not fully support ASS subtitles, this is due to the fact that Exo Player (AndroidX Media) does not have a library for advanced support for rendering subtitles of this type. 
+===== 1419
+scisaacsmop @ 2025-10-01T11:04:55Z: Nudged. Toggled the setting off and on again. Doesn't return to previous position if the process gets held or terminated when a user switches to another app or the device is locked.  Galaxy A55 5G  ![Image](https://githu
+CasperKioske @ 2025-10-05T04:57:31Z: Same thing I noticed happening after the update. It worked fine before.   It just starts the last played videos from beginning instead of where left of last time. 
+===== 1411
+===== 1399
+VVaraiotoko @ 2025-08-22T06:38:00Z: @srdalai It is a page of Nyaa.si, a BitTorrent index site. Maybe your ISP blocks BT sites. I've uploaded the video to [Google Drive](https://drive.google.com/file/d/1UDfPrlK03t9PVSQ9XZvvFprleBPsRZWR/view?usp=sharing).  T
+VVaraiotoko @ 2025-09-05T12:55:21Z: @srdalai @anilbeesetti I found an interesting workaround: play the temporarily unplayable video in [XPlayer](https://play.google.com/store/apps/details?id=video.player.videoplayer) first, then the video will be playable 
+===== 1381
+Qing-Novel @ 2026-02-08T07:44:44Z: The subtitle file used is this  [Lupin III：Castle of Cagliostro.zip](https://github.com/user-attachments/files/25159782/Lupin.III.Castle.of.Cagliostro.zip)
+===== 1380
+srdalai @ 2025-08-21T17:45:59Z: @odkrys   Is this issue with any specific file or with multiple files?  I have verified the following file with no audio in the latest version, and it is working fine.  [https://drive.google.com/file/d/1tbe40fOBepiswvGVM
+odkrys @ 2025-08-22T01:51:31Z: I tested h264 vp9 av1 codec with mp4 mkv containers and the problem only occurs with vp9+mp4.
+===== 1352
+===== 1341
+ShareASmile @ 2025-07-28T10:22:49Z: dup of #1140
+===== 1337
+anilbeesetti @ 2025-06-20T04:13:46Z: Hey @Gatijog, Can you send me the video or link where i can download this
+Gatijog @ 2025-06-20T07:28:30Z: > Hey [@Gatijog](https://github.com/Gatijog), Can you send me the video or link where i can download this  https://drive.google.com/file/d/1x9haJArRKZmlR49L0mtpk2VaQa9JIRrM/view?usp=drivesdk
+===== 1336
+===== 1299
+mirh @ 2026-08-29T15:41:23Z: Duplicate of #1895
+===== 1290
+===== 1284
+===== 1273
+===== 1269
+Pentaphon @ 2025-03-30T03:50:33Z: > Chromecast with Google TV (4K).  This app is not TV-ready. Use Just Player for now.   https://play.google.com/store/apps/details?id=com.brouken.player&hl=en_US
+Aliaz-Aliaz @ 2025-04-08T03:38:00Z: I’m using just player but sometimes it fails to play remux videos. I just hope they build one for TV.
+===== 1261
+ShareASmile @ 2025-07-28T10:16:12Z: @anilbeesetti this issue should be clubbed with #1140
+anilbeesetti @ 2025-07-28T16:00:19Z: Hi @ShareASmile, @izac3d I think this is fixed in v0.14.0 which is currently in internal testing. If you would like to test. Have a look at this post https://github.com/anilbeesetti/nextplayer/discussions/1379
+===== 1241
+===== 1238
+No-Dot7369 @ 2025-01-30T13:25:17Z: I am sorry that is the software version of the Nvidia shield pro. the software verson of Nextplayer is 0.13.0  On Thu, Jan 30, 2025 at 6:54 AM drogga ***@***.***> wrote:  > @No-Dot7369 <https://github.com/No-Dot7369
+===== 1228
+IndusAryan @ 2025-01-19T06:50:43Z: yes, I can confirm this bug exists on my side too.
+===== 1225
+===== 1215
+===== 1205
+shockergit @ 2025-01-12T11:00:46Z: > Sequential downloading videos update frequently to add the missing pieces maybe that's why the player is unable to play it  But MX and VLC is able to play it.
+asimovc @ 2025-01-13T17:23:26Z: > > Sequential downloading videos update frequently to add the missing pieces maybe that's why the player is unable to play it >  > But MX and VLC is able to play it.  Yeah and other players can do to 
+===== 1160
+xYBSx @ 2024-12-09T07:38:56Z: > 嘿 .您能否为我提供带有 srt 的视频文件并分享一些屏幕截图或屏幕截图？  ![NextPlayer](https://github.com/user-attachments/assets/5f18d748-fdc1-4ae0-9e4e-49187a317c87) Screenshot from NextPlayer  ![XPlayer](https://github.com/user-attachments/asse
+xYBSx @ 2024-12-19T10:21:43Z: > Hey @xYBSx. Can you provide me with the video file with srt and also share some screenshots or screen recordings?  Multiple subtitles still display errors in the new version 0.13.0-RC01  Screenshot from XPlayer ![mmexp
+===== 1140
+joost-quro @ 2025-02-15T18:07:43Z: Next player is amazing but this bothers me a lot. Please fix 🙏
+qspeeter @ 2025-07-28T10:36:19Z: +1
+===== 1138
+===== 1137
+===== 1136
+adarsh-geethub @ 2025-01-11T14:42:59Z: thanx for recommending MpvKt, goated player atm
+ericheeese @ 2025-10-14T02:13:55Z: Very subtitles  ![Image](https://github.com/user-attachments/assets/59e94e5f-75c5-4386-aa9c-7f519a203019)
+===== 1135
+champvikash @ 2024-11-29T05:46:01Z:  ![image](https://github.com/user-attachments/assets/447bfc0b-1388-4ee8-95fe-689456f072a8) 
+raihan-emon @ 2024-12-02T14:21:30Z:  https://github.com/user-attachments/assets/efd741b0-b786-4847-8b7d-0df7e735d28b  On my side, it won't load until I keep refreshing. Which also takes almost a minute. I tried other video players, load almost instantly
+===== 1127
+===== 1126
+drogga @ 2024-10-24T09:53:13Z: It's not a bug, AFAIK every sub-folder in the Telegram directory has a `.nomedia` file, which tells the system's MediaScanner to not index and show the media files (Videos, Audios, Images) in Media/Gallery apps and it's 
+drogga @ 2024-10-24T10:01:59Z: Related to / duplicate of #467 #965 #1038 #1086 #1132 #1193 #1209 #1210
+===== 1112
+mkbhdana @ 2024-11-17T07:56:02Z: I am also facing this issue on android tv
+===== 1110
+===== 1108
+GD2021 @ 2024-09-29T05:42:41Z: ![image](https://github.com/user-attachments/assets/97de6db0-2f94-452b-b22e-822f3b75b54e) 
+===== 1107
+===== 1106
+===== 1105
+===== 1098
+h0tk3y @ 2024-09-06T15:40:15Z: I can look for more specific logs if pointed to what to look for, like a tag to filter the logcat.
+===== 1097
+VasilisKos @ 2024-09-21T20:32:38Z: Wake up! This is only a VIDEO PLAYER! 
+MissThee @ 2026-08-10T01:31:39Z: change file name from “xxx.mp3” to "xxx.mp4"
+===== 1096
+===== 1089
+KamrulShahed @ 2024-09-03T17:09:04Z: I already tried rebooting. Didnt solve the problem. Its an actual external sd card.
+drogga @ 2024-09-03T17:35:35Z: There are many reports (open issue tickets) about SD Cards, maybe what I commented in #1019 can fix it, the owner wrote that it will be looked at.
+===== 1081
+DeepakTCO @ 2024-10-25T14:56:40Z: Any update to this? Audio on tws is fine now but in speaker even 200 % is just so much low
+drogga @ 2024-10-26T09:27:26Z: Are you sure those percentages aren't just in player, while the system **media** isn't to 100% max, making it something like 200% in NextPalyer of the 30% total system volume and any particular video with any particular 
+===== 1078
+===== 1051
+anilbeesetti @ 2024-08-18T03:40:02Z: Hey @Alfajsk317 Can you check this debug version fixes the issues and let me know if you find any other issues in the debug version  https://github.com/anilbeesetti/nextplayer/actions/runs/10437537684/artifacts/1823909
+Paramirage @ 2024-09-03T09:03:35Z: No this debug version does not solve the issue. Though I tried it from USB storage, I am currently searching for a video player with a mx player and USB storage access feature like a vlc player. Vlc player can smoothly a
+===== 1019
+ThatAnnoyingVegan @ 2024-08-16T06:30:31Z: Same here! After updating to version 0.12.0, it wouldn't scan or show any external sdcard content. Android 13.2
+anilbeesetti @ 2024-08-17T08:49:31Z: > @anilbeesetti This might not be filled correctly as the issue template is used as is, but it might be related to discussion 1021 (I'm not linking it on purpose). Anyway, I would like it to have all files access as well
+===== 977
+===== 976
+iamhaunt @ 2024-07-10T07:42:23Z: Can confirm this. I'm running on Pixel 7a Android 14 June Patch.
+===== 964
+Akshaykomar890 @ 2024-06-14T17:56:55Z: @Sureshgorai25 can you assign it to me ?
+Sureshgorai25 @ 2024-06-15T02:58:47Z: > @Sureshgorai25 can you assign it to me ?  How to?
+===== 959
+===== 955
+===== 921
+===== 904
+===== 900
+===== 897
+mirh @ 2026-08-29T14:23:24Z: Probably duplicate of #1019
+===== 878
+Luiasp @ 2024-03-16T05:20:03Z: Video ID :	1 Format :	HEVC Format/Info :	High Efficiency Video Coding Format profile :	Main 10 Format level :	6 Format tier :	Main Codec ID :	hvc1 Duration :	3 min 5 s Bit rate :	20.1 Mb/s Maximum bit rate :	35
+Luiasp @ 2024-03-16T05:24:23Z: > ALAC - That's Apple's preparatory code for Lossless audio, probably that's why it can't be played, can other players, like `Just (Video) Player`, `VLC`, `mpv`, built-in system one like Google Photos or any other play t
+===== 876
+rohitghali @ 2024-03-24T07:17:53Z: > Hey @rohitghali, Could you provide more details like is it happening for all videos and if you could please provide the video for me look into.  Not just any particular video. All videos just go to the beginning as s
+ShareASmile @ 2025-07-28T10:18:36Z: Close in favor of #1140,  to keep all resume not working properly issues in one place.
+===== 855
+ShenKang4181 @ 2026-01-09T08:41:56Z: me too! this video is from a iso unpack;
+ShenKang4181 @ 2026-01-09T08:42:31Z: > 我也是！这个视频来自ISO拆包;  ![Image](https://github.com/user-attachments/assets/8355f66c-06c3-44e9-bbd0-0c7519b8f5a7)  ![Image](https://github.com/user-attachments/assets/686a5777-6667-4a83-b701-7aa523782147)  ![Image](https://g
+===== 849
+Tanmandal @ 2024-04-18T21:30:10Z: https://mega.nz/file/J5IBSBba#Rgge9eU5fbAkHOm65ieDvg9xmVC-BqABYNyxkKv-j6o  Check this video. Embedded subtitles are not shown. I have also checked with vlc . There it works fine
+demonic-avenger @ 2024-05-23T05:46:09Z: > @demonic-avenger Could you please share the video sample in which this problem is observed?  Right, so I figured something more out about the issue, if video format is .mkv then the embedded subtitle wouldn't show, b
+===== 837
+ankitshekhawat21 @ 2024-02-22T03:34:24Z: Okay, I'll post the sample the next time i get the issue. 
+ankitshekhawat21 @ 2024-06-17T12:13:37Z: @anilbeesetti for the subtitle sample, try this  https://my-subs.co/downloads/doVPQxbyKSU3Z2PhF0Wb7MAg8U.dGCkmv_jWQ9MPP43DKVUtIpv.5fzYgZ70pBOgC9NwFp1iN4OJ6SzXtdTDtt5.MTTmP8QS6rGSj7OS6t.Oxz5.1v.HbakDEnzfNDwFwaToqXXz9I0FI
+===== 818
+===== 804
+===== 783
+===== 728
+===== 727
+milindgoel15 @ 2023-11-13T11:37:40Z: > @milindgoel15 can you send the specific video file or torrent  Shall I send the link to the torrent on other platforms? Are you on telegram?
+anilbeesetti @ 2023-11-13T11:41:59Z: Yeah I'm on telegram but can you send the link through pastebin.com
+===== 719
+anilbeesetti @ 2023-11-13T03:19:44Z: @VasilisKos if possible could you send  video file
+VasilisKos @ 2023-11-13T06:45:29Z: Here...  https://github.com/anilbeesetti/nextplayer/assets/12777771/506a632f-f6a2-491c-a1ef-f9083d5c9f7e  P. S. Please, don't forget to update the Play version. 
+===== 701
+===== 700
+ruboard @ 2023-11-01T13:05:59Z: > @ruboard Thank you opening the issue. Could you check this issue is in latest debug apk. Get latest debug apk: https://github.com/anilbeesetti/nextplayer/suites/17806448810/artifacts/1020849294  thank you very much f
+anilbeesetti @ 2023-11-01T14:36:53Z: @ruboard what about the debug app
+===== 666
+===== 658
+chromer030 @ 2023-10-04T10:21:48Z: Fonts are OK , overall UI is large for smaller screens, let me send screenshots from a 1080p 5.5 inches display:   ![Screenshot_20231004-134453](https://github.com/anilbeesetti/nextplayer/assets/13361552/da6b8353-1ef2
+VasilisKos @ 2023-10-04T17:27:51Z: I'm talking about the text of the titles of each setting inside a category of settings, in portrait mode, not landscape. Check the setting in the screenshot in portrait and landscape modes. In portrait the second word is
+===== 642
+WanderMax @ 2023-09-27T07:47:54Z: can play in HW+/HW/SW mode, I  tried.
+anilbeesetti @ 2023-09-27T08:04:13Z: If possible can you share the video file
+===== 633
+BlackSparkz @ 2023-09-25T04:48:40Z: > @Shivamhobbyist can you share that video  Screenshot section
+anilbeesetti @ 2023-09-25T04:49:28Z: That's screen recording. I need the video not screen recording
+===== 627
+hrshtein @ 2023-09-23T06:43:55Z: @anilbeesetti it is working!
+anilbeesetti @ 2023-09-23T06:55:19Z: I will work on decoder to switch to app decoders automatically when device decoders fails then you won't have to change to app decoders the app will do it automatically
+===== 617
+anilbeesetti @ 2023-09-20T14:09:35Z: Can you share the link
+Sureshgorai25 @ 2023-09-20T14:19:25Z: As soon as I get issue with the another link, I'll share   On 20 September 2023 7:39:45 pm IST, Anil Kumar Beesetti ***@***.***> wrote: >Can you share the link > >--  >Reply to this email directly or view it on Git
+===== 599
+anilbeesetti @ 2023-09-15T08:28:25Z: @ONDRA5 It would be helpful if you can share the video file
+===== 596
+===== 554
+===== 401
+ghost @ 2023-07-03T07:47:11Z: alright bro. https://drive.google.com/file/d/1-04dqRxTjDQcaoetfeAXoItq0prqGQBj/view?pli=1 I am sure if it isn't prohibited to share these links. But I really want to get this fixed.  Coz this is a damn good video playe
+anilbeesetti @ 2023-07-03T08:54:53Z: The video is H265 10bit, which poco x4 can't decode natively. But don't worry, I will be adding software decoders for h265 in the next release. Check out this debug build until then:- https://github.com/anilbeesetti/next

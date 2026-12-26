@@ -1,0 +1,39 @@
+=====ISSUE 6530: bug(YouTube Music): Blank white space when opening three-dot menu in playlists with "Ask Music Studio" enabled
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.50.51
+
+### Patches version
+
+2.7.0-dev.4
+
+### Bug description
+
+When the "Ask Music Studio" feature is enabled, an additional three-dot menu appears in playlists. Tapping this menu opens blank white space.
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="1268" height="824" alt="Screenshot_2026-12-16-11-47-57-116_app morphe android apps youtube music-edit" src="https://github.com/user-attachments/assets/a1fcffe9-9706-4c4e-8aa4-2016a3784478" />
+
+<img width="1268" height="1170" alt="Screenshot_2026-12-16-11-48-23-814_app morphe android apps youtube music-edit" src="https://github.com/user-attachments/assets/65e4a7b6-b66d-442c-82c5-6c0c3b08ec24" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+

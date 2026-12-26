@@ -1,0 +1,2724 @@
+e0a5d1ed fix: opening a video can no longer delete the app's data (#219)
+132e11d9 feat: Immersive mode to hide the system bars across the app (#221)
+0ba4b4dc fix: first id lookup for a title never finishes (#215)
+a8f6c94a chore: bump nix channels.json
+cd6d1ab3 ci: fix macos builds failing due to rustup not configured for x86 version of macs
+f356eebd chore: translations generated also removed galo it was causing builds to break
+0a997ceb fix: forum thread menu matches the title menu and comments drop in
+e2899643 fix: deep forum replies stop indenting off the screen
+097526c4 fix: forum html rows stay inside the card
+4aa8a8e7 fix: forum loading chips stay gray
+3d749f11 fix: forum lists drop in the same way as the extension list
+badfa056 chore: weblate
+d4042fb4 chore: upgrade flutter version to 3.50.3 for github actions
+9c6ed04b fix: reply button having surface container
+8d5bf320 chore: bump nix channels.json
+0e2d7ab7 chore: pub upgrade [build.all]
+2c58772b feat: Trakt sign-in asks for a Client ID first and explains how to create the app
+4daad36d fix: AniList home keeps sections in the user's layout order and caches them in display order
+ec2280b0 chore: bump the extension bridge
+9bf56779 fix: both composers share one markup toolbar and preview, the forum uses the shared chips and no comments in the PR code
+8bab2677 fix: forum categories are service data, italics skip URLs, tracker lookup is cached and lives in its own file
+d3636bab chore: app_localizations.dart matches the gen-l10n output again
+88159956 chore: bump the extension bridge for exttracker search
+8ea0f4ed feat: add AniList forums (#208)
+d6916e22 feat: add external tracker search (exttracker) lookup
+73784828 chore: pub upgrade [build.all]
+634f97e0 feat: Simkl search runs for guests and only asks to sign in when it fails or finds nothing
+1180b62c feat: translate button on synopsis sections next to read aloud
+79f25ef8 fix: Web Video Caster gets proxied videos with a file extension and falls back to the raw url
+6637f74e fix: the trailer embed loads the player page directly and stays off the YouTube site
+94ed13d4 fix: ignore rhttp stream cancel errors instead of reporting them and opening the error screen
+74e50271 fix: the id mapper download no longer hits the 30 second total timeout
+81c86a8a feat: long-press opens the list editor on detail relations, entity pages, profile favourites, the calendar and the resume shelf
+c9d4e0d8 feat: MangaBaka light novels show volume progress on cards and the detail page, with volumes first in the list editor
+3a3b731a feat: novel reader text alignment replaces the justify switch
+d7b86090 ci: remove temporary drive upload
+98eb6474 ci: temporary drive upload
+4e4b1fd5 ci: remove temporary drive upload
+b10e83c3 ci: temporary drive upload
+2afeb7bf ci: remove temporary drive upload
+5bd1ede1 ci: temporary drive upload
+9f2c9565 chore: bump nix channels.json
+46438e9a chore: pub upgrade [build.all] [ping]
+f7d80cb0 chore: remove the test folder
+a9cea385 feat: MangaBaka volume progress in the list editor, read from and written to the library
+430b9a6c fix: Trakt library sync fails as a whole instead of saving a library with missing watched shows
+7a06c556 fix: Simkl library keeps a valid disk cache, refreshes episode counts daily and takes totals from trending and detail data
+0a022c72 fix: source tools header is a quiet status card with the text next to its dot
+0c56b764 fix: trailers try the iOS HLS stream, then a muxed stream, then the YouTube embed, and no longer probe googlevideo
+0e46997e fix: HLS segments are retried through short network drops instead of being skipped
+6f679152 chore: drop unused strings, log source filter failures and fix analyzer infos
+8cd1b7f7 fix: reader retries pages that arrive truncated instead of caching a broken image
+4e2f11b3 fix: HLS streams that need HTTP/2 play through the proxy, with keys and segments rewritten and ending in the right extension
+baf7fdf1 feat: setting to stop the player page from rotating into fullscreen
+0ef32190 fix: reader page placeholders no longer break layout when crop borders wraps them in a FittedBox
+028e1ce5 Update Beta link to Dartotsu-Downloader (#194)
+71518b0c fix: resolve CI workflow security issues
+dcbca355 chore: bump nix channels.json
+a8bb37c5 Update changelog for version v1.2.2
+6c9e6a67 chore: format MangaBaka client and library sync
+41964057 chore: bump version to 1.2.2 and update platform dependencies
+20a13792 fix: Discord desktop presence is cleared and the connection closed when the app quits
+9adaec47 Merge remote-tracking branch 'origin/main'
+6c27df8c fix: activity cards fade in only the first time they are shown so scrolling up no longer flickers
+a1037b1c fix: trailers play HLS from the iOS client through the local proxy in every quality
+7a7659c7 feat: custom download amount and bulk select in the episode and chapter list
+1adc5ee9 fix: retry streams that answer 403 over HTTP/1.1 through an HTTP/2 proxy
+32739fdd fix: AniList sync counts every aliased mutation against the rate limit
+72fb3dea fix: double tap zoom in the webtoon and continuous reader no longer cancelled by the settle animation
+aade7386 chore: bump nix channels.json
+dc621c10 chore: pub upgrade [build.all] [ping]
+65ce7b2c fix: animated SVG layer only on Android, iOS and macOS and loads by URL, desktop keeps scrolling
+3857d9b3 fix: MangaBaka recommendations read data or results, skip entries without an id, flag adult ratings, accept string covers, add mapper tests
+a06bdbd4 feat: animated SVGs play in a web view layer so SMIL, CSS animations and external images work
+f6933146 feat(mangabaka): add recommended section to home layout (#193)
+48d3995e chore: pub upgrade [build.all] [ping]
+66ac9e3f fix: player shortcuts read the real subtitle and audio track, Backspace restores the previous speed, one short on-screen hint
+d234a7a4 fix: AniList planned rows follow the account's list sort and title language
+3bae1f9d fix: AniList planned rows sorted by last updated
+9e8a9275 feat: Simkl home rows split into anime and movies & series, restore the Trakt strings lost in the merge
+0007e172 fix: audio is picked from the embedded and stream audio lists combined
+52979bc3 fix: auto rotation follows the sensor in all four directions and landscape flips both sides on Android
+905b8b93 feat: own sign-in channel replaces flutter_web_auth_2 (Android Custom Tab with a callback activity, ASWebAuthenticationSession on iOS and macOS, sturdier desktop loopback)
+89c93af7 feat: Simkl list shows anime, shows and movies with type chips
+9e1f387b Merge remote-tracking branch 'origin/main'
+19ee021b Translated using Weblate (Assamese) (#190)
+e958e625 ci: update actions/checkout and actions/github-script to supported runner versions
+20496962 Translated using Weblate (Turkish) (#189)
+f3d1f9f8 chore: did all the translations
+b333c6e5 weblate changes
+a95dfe79 chore: bump nix channels.json
+ec78b995 ci: fix commit range between builds with artifact search and release tag fallback [build.all]
+28cdb5ac ci: support direct per-architecture APK download links in Discord
+a9460134 fix: thin line at the bottom of image cards while scrolling, fades now overshoot the clip edge and no bright base sits under card images
+65f9cc89 feat: custom Trakt client ID in settings with the redirect URIs to register
+3319aa0e fix: player side panel no longer crashes when the window is narrower than 280 px
+c5cc1cf8 fix: desktop sign-in listens on both IPv4 and IPv6 loopback so Comick's 127.0.0.1 redirect connects
+0cdab17c chore: bump nix channels.json
+a9bd4747 chore: pub upgrade [build.all] [ping]
+56017a0a feat: Web Video Cast option in the player's cast sheet and the stream menu
+5b8bdd40 fix: trailer controls auto-hide, trailers play up to 1080p, trailer quality setting
+3c9efde4 fix: reader page bar spaced like the layout preview
+47e71d36 feat: tap the episode title in the player to open its description, date, runtime and rating
+d30c95ac ci: mark alpha releases as latest instead of prerelease
+578179cd chore: bump nix channels.json
+372f6423 [build.all]
+50ae4279 ci: streamline alpha pipeline to direct release without Google Drive
+99947ca2 ci: add workflow_call inputs to update-nix-channels.yml
+dd9db1cb ci: add v2 streamlined pipeline option with dry-run support to dart.yml
+2f316eeb chore: bump nix channels.json
+32dd720c chore: pub upgrade [build.all] [ping]
+1cd93b31 chore: privacy policy and Trakt notice
+cc26f935 feat: Discord settings in plain M3 sections, preview small image clipped to a circle
+07c59075 fix: carousel slide paints its last rows in the fade colour so no banner strip shows
+952c2c09 fix: hidden media sections no longer multiply on the AniList home
+cfbb7e5c fix: reader resume and progress stay on the page, double pages meet in the middle, double-tap zoom on width/height and webtoon pages, free orientation defers to the OS
+7d62e0e3 chore: bump nix channels.json
+0fc30625 chore: pub upgrade [build.all] [ping]
+9cc1f7f3 fix: faster online subtitle search, subtitles in saved screenshots, Discord gateway and linked fixes
+c5888087 fix: reader keeps its place while pages load, auto scroll pauses on touch, manhwa opens as webtoon
+6dd65f66 chore: bump nix channels.json
+4d73c591 fix: allow activity names for connected Discord apps [build.all]
+3f0e2d75 chore: bump nix channels.json
+09982ab7 fix: clarify Discord connected app activity names [build.all]
+6d7cea2a fix: enable Android cast multicast discovery
+290e9551 chore: bump nix channels.json
+a9e3143a chore: pub upgrade [build.all] [ping]
+386288e6 feat: watch order from chiaki.site on anime detail pages
+0dc0e028 fix: tap-to-pick filter fields, visible chips and a one-row tag list
+68e5bc45 feat: stories switch in the AniList home sections sheet
+a9e46f1a feat: tag sources as anime, movies and series or 18+ to rank them on each title
+3bcc17fe fix: trailer controls looked up fullscreen on a deactivated context
+606da6d4 fix: cast discovery no longer throws when multicast sends are refused
+c352188c fix: stop player audio at once when leaving the player
+9b5944a0 chore: strings for source tags, stories toggle and watch order
+6cf1b1f5 feat: Mutual and Not mutual filters on follower and following lists
+815df40c feat: reorder and hide media services from General settings
+8fa7f5b5 feat: sync anime between Trakt and Simkl
+27493c1f feat: per-service sync switches in the main service picker
+0e6fde72 fix: Comick tabs the right way round with the carousel first, Trakt with a single carousel
+7edf00d3 chore: bump nix channels.json
+ebb94ae7 [build.all] [ping]
+65428e42 chore: pub upgrade [build.all] [ping]
+6ba89ca9 feat: Trakt lists and followers, Comick profile and stats, shared request helpers for both services
+4e5a7d4a chore: keep only the app's languages in Android library resources
+df3d020f feat: swipe the home avatar up or down to switch service
+0f5c2cdb fix: Comick and Trakt compile against the current service API and match the live responses
+e187e052 feat(services): add Trakt tracker integration with PKCE auth (#184)
+de057abd feat: add Comick media service and tracker (#183)
+3a3450ed fix: Android keeps the .env asset so update checks find their hash, the tray icon is round, and streams group by hoster when titles carry it [build.apk]
+80641a78 chore: bump nix channels.json
+c50b6e33 fix: the Android build resolves the bridge whose video plugin holds MediaKitAndroidHelper [build.all] [ping]
+14e787a2 feat: Discord connect opens the Discord app and the activity name follows the account route [build.all] [ping]
+7e849fef fix: the Android build resolves the bridge version whose video plugin no longer needs media_kit [build.apk]
+55e11e52 feat: desktop PiP stays bound to the player page, tray shortcuts, and the player starts under non-C locales [build.all] [ping]
+84228445 feat: the player engine is downloaded on first use, plus a detached PiP window, hide to tray and gamepad navigation
+5d841fb4 chore: bump nix channels.json
+7b69f122 chore: drop the wasd fork override, wasd 0.6.2 has the analyzer fix [build.all] [ping]
+8a01b801 fix: Anime-Planet detail keeps your list status and progress [build.all] [ping]
+9b40ab8e feat: gist sync shows its stored counts in the status card and explains what it syncs before sign-in
+41f05016 feat: Discord settings show one connection card with every way of sending presence, and panels follow glass mode and d-pad focus
+22e4fcec fix: PiP hover bar uses a directional alignment
+fdd642d8 refactor: Discord connect uses the shared PKCE helpers
+18dc186e docs: Flutter 3.50, state engine, sync, desktop PiP and wasd override
+c4dc1264 chore: Nix package keeps only the libraries the app needs to run, and gdk-pixbuf for the new window plugin
+f3442887 feat: desktop picture in picture opens its own always-on-top window, placed by Hyprland when it tiles
+e8ad6dc7 chore: Android enables hybrid composition plus plus
+e4b05a5e fix: splash screen scales down instead of overflowing in the first tiny window
+02d160a3 fix: small images decode at their size, setState-free widgets use Live, and animations follow the animation speed
+eeb047aa feat: faster state engine with computed values, grouped DI, refresh signals that never build controllers, and a lighter startup
+cf0ebf7d feat: cloud sync covers local lists and continue order, and only scans and stamps once per pass
+a34eb0a6 chore: dependencies for Flutter 3.50, window_manager 0.7 and a local precached_network_image
+07d3a447 chore: CI builds with Flutter 3.50.0
+20784812 chore: strings for the new messages, PiP strings removed, cloud sync docs
+9c7eb15b fix: notifications open for every service, mutual follows are labelled, and sync rows highlight the score difference
+600e0b1b fix: DASH downloads say why they cannot keep a folder or are protected, and download badges and local units share one task lookup
+5e8c98bd chore: Profile, Group, Notifications and Detail screens share FloatingNavLayout
+3adccac6 chore: confirmation dialogs use AlertDialogBuilder.confirm
+7289ab80 chore: MangaBaka, MangaUpdates and Anime-Planet default layouts derive from their section lists
+b23e9781 feat: local lists and the continue order sync through the settings gist, and the Aniyomi, Kotatsu and iReader desktop managers share their phone lists
+9be02927 fix: picture in picture offers only rewind, play and forward and no longer pauses on entry; track selection moves into PlayerEngine
+d852967f chore: drop the unused introduction_screen and blurbox dependencies
+321ab091 fix: the Android log reader stops its logcat process on detach and the Windows second instance raises the real window
+e96033d6 chore: delete the unused web target, scripts/latest.txt and the empty extension issue workflow
+e379ac1f fix: a backup restore no longer re-enqueues the values it just wrote and reloads player and reader prefs once
+7b1b3f77 fix: profile tabs show the fresh result after a cached profile was painted
+4899cb40 refactor: the News, Community lists, Groups, Group members and Stacks pagers share one PagedList
+ec1d5587 refactor: six identical home views become one QueriesHomeView
+6164f3f9 refactor: one titledSection helper and one Hidden Media title constant for every service
+d8a771da docs: bring CLAUDE.md in line with the code
+88a47ffd fix: macOS release can use the file picker
+a955811d fix: the commit log output no longer goes through shell interpolation
+7f5457b9 fix: the sync list highlights a score-only difference
+c5b7da53 fix: file extension lists no longer register .ogg as video and know ogv, m2ts, mka and ac3
+39e23205 chore: remove Pref.remove, which re-persisted the default
+984132a0 fix: reader reset asks first and the theme picker and search filters use translated labels
+5aaaa03d fix: each service's notification kinds get their own header
+27c96c9c fix: a failed list save restores the entry it had applied
+a6e01bbf fix: detail pages use the service they were opened for and ignore a superseded load
+e733996d chore: remove the unused NavBarProvider, the feed types already decide the shell tabs
+841aa59e refactor: keyboard mode lives in its own file so widgets no longer import screens through AppShortcuts
+4b2e49df refactor: drop the doubled ScrollConfig wrappers
+91a3a2d2 chore: remove unused methods, classes and helpers
+3fbc2d5f fix: Android opens Anime-Planet and MangaUpdates links
+dab3d12b fix: snackbars no longer remove a newer one early, card shelves recover from a failed load more and the status chip shows in every locale
+920a9f8e fix: activity and member lists honour a reset while a page is loading
+8f5fb110 fix: notifications only get an AniList link on AniList
+acbdf655 fix: the reader keys chapters like the watch tab
+b0e533be fix: the watch tab keeps a range you picked and a hand-picked title does not fall back to another source
+a12afed0 feat: episode metadata is merged from every provider as each one answers
+23e257e7 fix: comments escape html and only link http urls
+59072a8e fix: a backup restore reloads source subscriptions and local lists, offline edits keep custom lists and card style follows synced prefs
+45246e9e fix: settings sliders follow external changes, sync skips unresolved pairs and proxy passwords are encoded
+50da780c fix: search, source browse and the extension lists ignore stale responses and count sources correctly
+30c5b2a9 fix: downloads no longer start a second run on pause and resume, share one retry path and keep records when the storage root changes
+9c3d2054 fix: failover does not overwrite the chosen stream, per-title off updates the live settings and setting changes repaint the player
+05c97c99 fix: sheets clear the navigation bar and the player sheets start at half height and expand when scrolled
+43f52a9a fix: Together asks before joining a room link, only accepts public stream urls and stops retrying on server errors
+b88c2f41 fix: the app lock only submits at the PIN length so wrong guesses count toward the lockout
+d28c697f refactor: services share the list overlay and PKCE helpers and drop the unused getUserData and refreshUser
+81fffce2 fix: Kitsu and MAL build their social view once so feed cursors and boards are kept
+2252a13f fix: pull to refresh on Home reloads the stories row
+fdc9bf00 refactor: feed section layouts are an enum and every poster grid shares one delegate
+452400e6 feat: connect Discord as an authorized app (#182)
+d895a5b7 chore: bump nix channels.json
+d6d068c9 [build.all]
+c92cc3fe chore: pub upgrade [build.all]
+2dc0ec1b fix: Anime-Planet sync no longer sends progress on planned titles, caps progress at the total and falls back to reading for releasing titles
+31f12be1 fix: MangaUpdates sync writes batches of 25 and only rates changed scores, and calls its dropped list Unfinished
+68fb14df feat: native Android picture in picture with playback buttons, rebuilt track selector, shortcut fixes and MainActivity split into channels
+61df902d fix: Simkl list dates and episode totals, and sync deletes only titles that are provably not in the main list
+69d58f93 fix: show Simkl community score and airing dot on list items (#180)
+68497ac0 chore: bump nix channels.json
+3ff233ad chore: pub upgrade [build.all]
+a62b0515 fix: no Cloudflare snackbar for ordinary 403 and 503 answers
+8a7ba73d chore: pub upgrade [build.all]
+ef6e005a feat: sync delete category and per-service switch, metadata-only downloads, cookie and Cloudflare fixes
+4d80f76b fix: consistency pass for directional layout and theme text styles
+fd7845f5 chore: bump nix channels.json
+92a6c1a6 chore: pub upgrade [build.all]
+a15c5203 chore: ignore .zed
+96865309 Merge remote-tracking branch 'origin/main'
+ffe2ab25 feat: reader and novel layouts get a progress bar with button zones above it
+c7759503 fix: comment ids resolve from the local table first, layout editor hint no longer duplicates a key
+fc609a4b feat: local files source, offline reading from downloads, sticky player toggle
+01c2d17c feat: shared community list card for stacks and custom lists, simkl lists
+80c76e16 feat: sync can delete what the main service lacks, simkl keeps movies and completed entries right and follows title language
+3769a38f chore: bump nix channels.json
+19baf8f3 chore: pub upgrade [build.all]
+6b4a5e2e fix: sync pairs remembered ids, simkl completes entries and keeps english titles, mal reads adult entries
+f163b547 fix: extension language filter ignores case so novel sources show and count
+5e3c091f fix: guests can read comments, id lookup retries and times out instead of loading forever
+55197194 feat: inline trailer player, list sync and service fixes, tts chunking
+f9f2fa8c fix: skip saved window restore on tiling compositors
+d3bc690b chore: bump nix channels.json
+fa6ff11b Update changelog for version v1.2.1
+211f4e22 fix: android compiles notification plugins against sdk 37 and keeps androidx core on 1.18 elsewhere [build.apk]
+2320a4f5 fix: cargokit plugins stay on compile sdk 36 so their build script can read it [build.apk]
+2aadb0b5 chore: pub upgrade [build.all]
+b73e2139 fix: android plugins compile against sdk 37 for androidx core 1.19
+0411d542 chore: version bump
+b8486cb3 chore: update dependencies
+994f8d22 chore: update the extension bridge
+90184d5b fix: the lock screen fits landscape and every scroll view uses the shared scroll config
+4ac32da0 feat: editable keyboard shortcuts for the app, player and reader with a settings screen and per group switches
+f458235c fix: the scroll to top button hides while idle and glass page transitions are shorter
+b94f8c68 chore: bump nix channels.json
+b4e1b4c9 chore: build all [build.all]
+6bfd7d4e chore: update the extension bridge
+c038c380 fix: blur and page transitions are lighter, the top bar only blurs once collapsed and settings pages skip their entrance animation
+6dde0fd2 fix: the reply buttons wrap instead of being cut off in deep comment threads
+af39c564 fix: instant sync only looks up ids a target is missing and logs why a push was skipped
+dc2adcd0 fix: reader pages blocked by Cloudflare retry after clearing, streams that won't open skip to the next one and the source in use is the only one that opens the challenge page
+643029e4 fix: the Windows web view keeps keyboard focus, the Anime-Planet read-only note only shows when signed out and Kotatsu repositories can import a jar file
+d2338b4b chore: bump nix channels.json
+24eabb8e chore: build all [build.all]
+c61445d9 fix: circular clips use the best edge smoothing
+d3b123e3 fix: home stat buttons are smaller and quieter and the banner header leaves less empty space
+81fda763 fix: detail followers labels are sentence case, empty scores are hidden and TV formats keep their case
+3a1b906b fix: primary and secondary containers lean toward the theme primary
+8f3208d4 fix: navbar d-pad focus is a pill sized like the selected item
+6159fc06 fix: drop colour glows and the hue gradient, lower heavy weights, snap radii to the 4px grid, trim exclamation copy
+316e0bd6 fix: Saikou secondary colours are purple and the selected navbar item follows the theme primary
+6ce6f8c8 fix: auto sync runs when the app resumes and instant sync updates the sync plan
+462c1dfe fix: default audio and subtitle tracks are selected explicitly and shown as active
+b6087ec2 fix: AniList requests queue and retry on rate limits, split mode stacks two rows per request, hidden tabs reload only when shown
+d0ca6edf chore: bump nix channels.json
+a49bb11d chore: build all [build.all]
+5a876663 chore: build all [build.all]
+3579c803 fix: resolve CodeFactor issues and move custom list filters into tabs
+51b1a2d7 feat: community lists, disable skips, hoster grouping, Simkl movies & series mode
+33d2763a chore: bump nix channels.json
+8ad97712 chore: build all [build.all]
+8588adae chore: update dependencies
+5d387f41 feat: add Anime-Planet service, private-aware list sync and prequel/sequel cards
+ea0040a4 chore: build all [build.all]
+6e94bd72 chore: remove the chosen-folder storage and keep all-files access
+21273ec7 chore: build all [build.all]
+5a5a3731 feat: finished videos move into the chosen folder and play through a file descriptor
+00421b14 feat: ask for a folder whenever something needs saving and no storage permission or folder is set
+0ece8840 chore: bridge with latest plugins [build.all]
+1399d0fa fix: chosen-folder storage logs every step and falls back to app storage when the folder is unreachable
+6ef84d60 feat: pick a storage folder with the system picker instead of all-files access, finished downloads, backups and screenshots are copied there; content:// files open
+838db4ef fix: local files stay out of Resume
+cefeab3a fix: player falls back to the first sub/audio track, studio and author open from Details, notification toggles refresh, novel images follow the book's sizing, no disk demuxer cache on mobile
+2427b891 chore: bridge with streamed video links
+3cffd5c7 feat: stream links reach the player, watch and download pickers as providers find them
+03aeb4c6 fix: AniList stale-data flag lives on AnilistMedia instead of the shared Media
+4d6961be feat: offline fallback for AniList via static media index CDN (#175)
+b291549a chore: bridge with the iOS embedded jar fix
+c99c8730 chore: bridge with faster CloudStream link loading
+dfd3d7fd feat: external players get the stream's subtitles and audio tracks
+3901c95e fix: synopsis divider, manga chapter count, copy on long press for title and synonyms
+e909a9bb fix: start year filter applies to manga and novel searches
+9eb07e6d fix: search filter chips fade at the edge instead of clipping
+d07d1117 feat: player keyboard shortcuts follow the mouse, player or page
+70b07c76 fix: novel translation no longer throws a RangeError when pages are rebuilt
+3400a06a chore: bump nix channels.json
+bb20cdde chore: build all [build.all]
+4fef4381 chore: bridge with DASH downloads
+d97fd820 feat: DASH streams download with quality and audio choice instead of failing as HLS
+d6b294f0 chore: bump nix channels.json
+7f6164ed feat: add frostnova721's contributor banner
+54b2ebf8 ci: build every Android ABI on alpha again
+0c86bb6f ci: keep a warm Android compile across lockfile changes
+7580a534 chore: build all [build.all]
+19869c72 chore: bridge with iOS classpath fix, Windows trust store, wider converter stamp and month-name dates
+385a8e59 feat: app version and build in the log header
+11154c17 fix: sources without a website no longer open or probe a NONE address
+7efe4707 fix: a preference write that collides with another Isar write is retried instead of lost
+83a5a993 fix: extension feeds never open the Cloudflare challenge page on their own
+da3580b1 chore: bump nix channels.json
+c839c406 chore: build all [build.all]
+f83a2c9b chore: bridge with CloudStream conversion fixes and dynamic iOS runtime jar
+7c5607b2 fix: share card shows the app logo and placeholder sources are hidden from the source lists
+24dfea5a fix: media lists remember their sort order and direction
+f2811aa5 feat: subtitle outline width setting and a live subtitle preview in player settings
+bf7662af feat: option to hide 18+ sources from the extension feeds and source picker
+0f756cb6 fix: shelves use PosterCard.item and skip the card entrance animation when built mid-scroll
+33a0ad0d fix: every media card is built from the same shelf item through PosterCard.item
+5ca3ab9d fix: saved frames, share cards, list exports and backups go to the default storage folder instead of asking for a path
+c51eac40 chore: bump nix channels.json
+6e4089fe ci: keep Android Flutter cache and prune stale Actions caches
+6c6504b8 chore: bump nix channels.json
+402f7ba3 chore: build with multi-audio downloads and the window_manager 0.6 port [build.all]
+ab9e2d92 chore: update the extension bridge for multi-audio HLS downloads
+47dff820 feat: download several subtitles and audio tracks per episode
+861ddccb feat: select several downloads and delete them together
+731a380c fix: search cards use the same item mapping as the shelves
+c7733b15 fix: selected navbar item follows the theme's primary colour
+79015c18 fix: build the home feed a screen and a half ahead to avoid the first-scroll hitch
+d1b85ee0 feat: ask for the app language in onboarding, preselecting the device language
+7c3eaa19 feat: not-in-list search filter for AniList and chapter counts on search cards
+ecfbe93f chore: add strings for the not-in-list filter and the onboarding language step
+acfd3e22 fix: port window handling to window_manager 0.6, keep fl_pip on 3.x and give the dev shell libXi and a hook-visible pkg-config
+59a26ca3 fix: make the banner carousel fade fully opaque before its bottom edge
+f2d24e9c fix: a failing search term falls through to the next term when matching a source
+6e38cb68 fix: a reader page that cannot be decoded shows the failure card instead of the error screen
+92df5660 chore: bump nix channels.json
+9e2d80dc chore: build with the CloudStream plugin change stream [build.all]
+394da76d chore: use the bridge that streams CloudStream plugin changes
+c351332c feat: placeholder rows for extensions that are still converting
+ef0ff3aa chore: bump nix channels.json
+62354fc3 chore: use the bridge that fetches Aniyomi pages through the extension's own client [build.all]
+5f0739de fix: the picture sheet scrolls in landscape and the preferred audio track is picked once late-listed tracks appear
+18dad2b6 chore: bump nix channels.json
+ee70177f chore: use the bridge with Flutter-backed source WebViews [build.all]
+2908e19d fix: reader load sheet error state no longer overflows
+ac6e5616 fix: Discord preview uses the app name without an account and the member row matches Discord
+c5d5db96 fix: call the Android 16 promoted-notification builder methods by reflection so CI's SDK compiles
+c371aa22 chore: use the pushed bridge with the toolkit and downloads libraries [build.all]
+ee77f493 chore: document the Discord overhaul, bridge downloads and card badge editor in CLAUDE.md
+800c783a feat: drag the score badge, airing dot and unread counter onto separate poster corners
+f8b9a1c7 feat: Discord settings overhaul with live preview, account sign-in on desktop, status control, text/image/button options and synced token
+7edde87a refactor: move download transport and title/HLS/source-test helpers to the extension bridge
+56fe3a94 feat: Android 16 Live Update progress notification for downloads
+3cc17a7f feat: fade the main screen in on app open
+65fcbec9 perf: story backgrounds use the cached pre-blurred bitmap instead of live blur
+857fc05c feat: comment cards use the episode entrance animation
+4703649a feat: tidier What to sync panel with grouped changed settings, colour swatches and a show-all toggle
+4cd8fbc2 Merge remote-tracking branch 'origin/main'
+09ce3c20 perf: cheaper download cover and latest-unit lookup
+d84d5b9d perf: read only the MediaQuery aspect each widget needs
+5830b23f perf: compile regexes once instead of on every call
+45e7ff83 chore: Flutter 3.47 and Dart 3.13 minimums
+f626ab41 refactor: group list entries by status in one shared helper
+c3de800b refactor: share one reverse image search sheet between trace.moe and SauceNAO
+05b61a6a fix: contributors skeleton shows bones for avatar and text instead of one block
+7b0f037c feat: move gist sync from General to Account settings
+d0ae4a7b feat: resume shelf shows the episode thumbnail, falling back to the cover, with a live player frame on close
+f95d7781 perf: build long lists lazily in downloads, notifications, sheets and settings
+01b44448 feat: unread counter only on continue shelves, status corner setting and calendar button on every browse tab
+59aa319d perf: comment thread is a sliver so the detail page and player scroll without lag
+daeeef03 fix: make the glass theme cheap — blur only on floating surfaces, one-widget cards, native background decode
+28e05cd3 chore: bump nix channels.json
+e4fdfc53 chore: remove the test folder and build all [build.all]
+8ea9223f docs: update CLAUDE.md for the card counter, subtitle matching and media-kit
+a3e7f577 chore: use Predidit's media-kit
+ccd1bc0f feat: UPI pay link on the donate sheet
+0ccc564f fix: report an unreachable plugin index and silence Windows noise warnings
+d641ae1c feat: auto subtitle selection with language matching and a visible selection
+2943f03d feat: resume thumbnails fall back to the cover and sync their urls
+eebdea99 feat: per-device sync switches for subtitle look, picture colours and theme colours
+4694b8ff feat: open the site in the web view from failed manga pages and chapters
+8f81fea2 feat: unread counter in the card style and the last retrieved chapter count
+d268eae3 feat: add unread/unwatched counter badges and manga release calendar (#173)
+273600f1 ci: use gh download URLs for release Discord links
+e21781cb chore: bump nix channels.json
+fc36c7d5 Update changelog for version v1.2.0
+d2946f9f Merge remote-tracking branch 'origin/main'
+d290fcf0 chore: version bump
+4bb3cfb8 chore: bump nix channels.json
+4c8e09b5 chore: pub upgrade [build.all] [ping]
+42f03e33 chore: bridge without the repeated Java probe and plugin index fetches
+0026df32 fix: dispose dialog text controllers after the close animation, not when the dialog is popped
+18a7e57c chore: bridge with the JVM addon and thin desktop plugins
+b47c79f8 feat: installing an extension manager lists the Java runtime, core and manager as steps, and the runtime is an addon
+42a5db17 nix: license the expressions as MIT (#172)
+6edc4161 chore: bump nix channels.json
+4f9da0f4 [build.all] [ping]
+3dd5f424 fix: a slow stream no longer switches the player to software rendering for good, so shaders keep working
+5333f288 feat: the image sheet shows the file size of the page or image
+1f65345d Merge remote-tracking branch 'origin/main'
+d319bf24 chore: bump nix channels.json
+8554063c feat: a clearance is only sent with the user agent that earned it, the source settings sheet shows why a Cloudflare check failed, and the extension installer sheet shows progress, errors and cancel like the app update
+2fb2cda6 fix: the chapter loading popup says Chapter instead of Episode
+7bdc0610 feat: settings, watch progress and (with a passphrase) accounts sync through a private GitHub Gist; player and reader settings move to their own groups; protected backups require a password
+12d2a8b0 feat: a long title in the details page app bar scrolls instead of being cut off
+223a5f9f nix: add a NUR entry point (#170)
+f090481c chore: pub upgrade [build.all] [ping]
+849e44c1 chore: dart_discord_presence from pub.dev
+685d60c8 chore: layout editor and donate sheet follow the consistency rules (start/end geometry, animation speed, Clickable)
+f22bea4a fix: pages underneath the current screen are no longer painted, which made screen changes lag in glass mode
+a0cd4760 fix: glass blurs the content behind floating bars again and the background texture is smooth instead of blocky
+15a08474 feat: layout editor edits a live mock of the real screen with drag highlight, insertion marker and mouse drag
+b38ca447 feat: settings restructure with collapsible sections, bar layout editor, PDF reading, external player hand-off
+fd591347 feat: handle mihon://add-repo links
+50051cd3 fix: new chapter alerts keep working for ongoing series whose list entry is Completed
+02975cb9 fix: zoomed manga pages can no longer be panned past their top and bottom edges into the black padding
+50b7f896 feat: remember the desktop window size, position and maximized state between launches
+f32e587f chore: bump nix channels.json
+c4cd89b1 fix: race condition
+b94d4f67 chore: pub upgrade [build.all]
+4e56b144 fix: AniList bio SVG cards render again: nested SVG images, embedded WOFF2 fonts decoded in Dart, filters dropped
+4214bfc5 Hopefully last (#169)
+12824cbb fix: the calendar shortcut follows the current service and says when it has none, and shortcuts and links wait for the service's account refresh
+7bf2c39d docs: keep the original README header, move Why you'll like it and the screenshots to the bottom, no emojis
+8d47319b docs: rewrite README for everyday users with screenshots, bring back the visitor counter, CodeFactor and DeepWiki
+8ef33dcb chore: pub upgrade [build.all]
+fd5d99f6 feat: casting follows the TV from the player, with episodes, quality, subtitles, volume and speed in the cast sheet
+944e4a70 feat: source browse page gets web view and source settings buttons
+7bb4aa73 fix: novel chapters from Extension-service sources open the novel reader instead of failing with 'no pages'
+959281cd fix: auto subtitle and audio selection matches languages with regex, so labels like 'English - [Group]' are found, and waits for embedded subtitle tracks
+5869e1ce fix: leaving fullscreen on a tablet no longer rotates and re-enters fullscreen
+2ec8cf10 fix: the player keeps keyboard focus so space no longer opens the service switcher, and its tools split into two rows with fewer in fullscreen
+0f242e74 fix: shaders say when software rendering blocks them, and software rendering can be switched off in Player settings
+c9d665bf feat: novel reader gets contents, search, highlights, a stable reading position and page turning
+1d95771a feat: Support the developer opens a sheet with the UPI id next to Buy me a coffee
+3bcb5b20 Merge remote-tracking branch 'origin/main'
+2b4d971c ci: package a Linux AppImage on release
+26ec80da feat: redesigned update sheet with progress, speed and cancel, and a second tap no longer starts another download
+dd7484e2 fix: the passcode pad takes number keys and keeps keyboard focus on desktop
+4b390d70 fix: a failed profile refresh is logged instead of opening the crash screen when launching offline
+23044917 feat: offline mode fails every non-local request at once instead of trying the network
+86ab3fcd fix: a progress write queued offline is really sent when the connection returns
+dcfb7f13 chore: bump nix channels.json
+feb054b5 fix: casting advertises the interface that reaches the TV, only uses the default media receiver, waits for DLNA renderers before playing and repeats discovery
+30352093 chore: remove the test suite
+42d52cbc chore: pub upgrade [build.all]
+75e1684c feat: the large Android widget scrolls through every resume entry and the next releases, and each entry opens its own title
+b696207a chore: pub upgrade
+47edefe9 feat: MangaBaka stacks, rising, news, library sync, a private switch and separate manga and novel sections, plus a news page for any service
+39a0cf39 fix: updatable extensions stay in the normal installed list and installed ones no longer show as available
+003e7c4e feat: Auto reading mode picks webtoon or right to left from the series type
+a35484c3 feat: Resume has a big view with every entry and never shows private or hidden titles
+45dcaa98 fix: Home no longer scrolls back to the top when the app regains focus
+ffdab7a6 fix: source subscriptions work for services that only report the chapters released so far
+eb7b9c51 feat: AniList Missing Sequel rail, released episode count on the detail page and pull to refresh forces it, plus the feed no longer pages on upward scrolls
+fdea2898 Merge remote-tracking branch 'origin/main'
+22f452c9 feat: better shortcut icons
+7d9f76b8 chore: bump nix channels.json
+cb382b43 chore: pub upgrade [build.all]
+25774f14 chore: format
+24fb14d8 feat: lock when idle setting, biometric prompt opens on launch, long press the title to copy it and a button to delete log files
+1d6d390d fix: extension titles restored from the local list resolve their installed source again, and a link arriving through several listeners opens once
+011899c2 [build.all] [ping]
+cf47e5e4 chore: pub upgrade [build.all]
+12fca720 feat: saved per-source search filters with a filter button in the wrong title dialog, used by title matching and extension search
+93158abe fix: extension text settings accept new lines so several addon urls can be entered
+52719dce chore: pub upgrade [build.all]
+084d84e8 feat: Android home-screen widget with a Material You continue card and upcoming releases
+13525a8d chore: pub upgrade [build.all]
+6cf3c886 fix: add-repo links ask first, pinch zoom keeps webtoon page tracking, only the host controls a Together room, Chromecast waits for the receiver, DST-safe dates, stable notification ids and smaller crash fixes
+c9de785b feat: extension calendar of subscription releases, share Together invites, and a download storage view with free up space
+f6de57ec feat: Android app shortcuts for continue, search, downloads and calendar, and Together invite links open the app on Android
+145928e6 feat: Linux media keys and playerctl control the player through an MPRIS D-Bus service
+dc8738cb feat: pinch zoom works in every reader mode, can zoom out and snaps back when let go
+87b5d8da fix: casting detects HLS streams without an m3u8 url, serves bare media playlists and audio renditions through the proxy and sends the real content type
+e48e80ca chore: bump nix channels.json
+4193a6ad chore: pub upgrade [build.all]
+fcb259e6 feat: extension Update all with an updates card and a reinstall prompt, and open epub books from the files in the novel reader
+609b95e0 fix: source subscriptions start their own extension manager even when it is not the default
+f2db2d15 fix: reader images wait and retry on 429 and slow down per host
+7aa6089f chore: pub upgrade [build.all] [ping]
+ef6809ea feat: Simkl series progress, seasons count on from the one before and the source picker shows a spinner while extensions load
+1624b4b2 fix: downloads detect HLS streams without an m3u8 url and merge their separate audio playlist
+005db139 chore: pub upgrade [build.all] [ping]
+4f1f1631 feat: subscribe to a title's source to get notified about new episodes and chapters
+4fde6970 fix: story double tap likes only in the middle, side taps only skip
+52d8fb9a fix: profile settings icon matches the menu icon color
+8e72cc89 fix: the collapsed details header keeps only back and title, the rest moves into the menu
+583370cc feat: save the current frame from the picture sheet, original or with shaders and colors
+4b41ecdd feat: cast to chromecast, dlna and roku from the player
+737dd139 feat: the extension service can choose what its first tab shows and its home rail follows both tabs
+78cecc8f feat: extension runtimes show an update button and auto update is a setting that is off by default
+4a679235 feat: clear the whole download queue at once and a clearer move to top icon
+a54f7b35 fix: the save progress prompt offers one option when the service isn't signed in
+0af63b28 fix: the list editor only shows private and hide from status lists for services that support them
+dce9e7b9 fix: simkl no longer sends a made-up app version when the real one can't be read
+25ca8cd7 fix: follow cover theme lets go the moment you leave a details page instead of after the animation and a delay
+6585fb60 chore: strings for casting, extension tabs and runtime updates, the track prompt and clearing the download queue
+7d9ba36b feat: one id mapper for sync, comments, metadata and lookups, auto sync keeps going past long waits and instant sync covers manga
+9cd68767 fix: glass renders the blurred background once and reuses it instead of a live backdrop blur
+8c04c119 feat: follow cover can be limited to media pages
+71d25928 fix: player subtitles get a real outline instead of blurred shadows
+51773774 feat: reader settings group translation and text to speech under novel
+71dc1432 fix: mangaupdates library entries without a series id no longer crash the home feed
+23aa8928 fix: android player draws into the display cutout so the notch no longer shows black bars
+11df2ca5 chore: bump nix channels.json
+14a8c6bd chore: pub upgrade [build.all] [ping]
+f93837c7 fix: player applies the default audio and subtitle track explicitly
+d7441e22 fix: aniskip accepts a 201 on submit and the lookup resolves the mal id
+6222a2f4 feat: editable aniskip times, pause when the window loses focus and working keyboard volume
+954dd25e feat: separate seasons by scanlator, source picker tabs per service and grouped streams
+fbd7571a feat: biometric unlock and an animated pin pad with auto submit
+9bd230b1 feat: discord presence for reading manga and novels, android image save goes to downloads without storage permission
+b6dbcaf5 fix: svg images with a prologue or doctype no longer show invalid svg data
+63922cf1 fix: simkl requests send the real app version
+48682f65 fix: strip characters above the basic plane from anilist posts, replies and notes
+7f73acbd chore: add strings for app lock biometrics, stream groups and source picker
+dd46090e feat: rework glass theme with real glass surfaces, translucent tonal colours and a cpu-blurred background
+eae5d91f fix: hidden media keeps its paging and fullscreen on windows restores the maximized window
+66cd690e fix: player and reader rebuild only the parts that change
+1359d4c3 fix: picture sheet opens instantly and the shader preview uses a half-size source on android
+ffb3f2f1 fix: tab selection indicator follows the swipe animation
+17f890e8 fix: reading the latest chapter of an ongoing series no longer marks it completed
+b7e15a5f feat: manrope replaces poppins as the default font
+af909dea fix: settings version shows the git hash instead of the build number
+539815ad fix: simkl posts wait 1.1 s after the previous one finishes
+e849d568 fix: simkl library sync checks activities first and only does a full sync without a stored timestamp
+9f3b8ab2 Merge pull request #163 from itsmechinmoy/MU
+5d65387d Merge pull request #168 from itsmechinmoy/mapper
+a075c4fd fix: mangaupdates service builds against the current api and uses the real endpoints
+44d26db6 fix: manga id index is optional for sync, single cache map and formatting
+cdb7b3b4 feat(sync): add manga and novel cross-service mapping index integration
+c6825261 Merge branch 'aayush2622:main' into MU
+e44b7d1a Arrang the langs in alphabetical order
+9715ae0c feat: add MangaUpdates service and update README
+7e81f80f chore: bump nix channels.json
+3428624a fix: crash on hidden media
+d9513338 fix: (windows)  fullscreen not working properly
+55142157 fix: (android) shader preview [build.android]
+5b79e3cb Update changelog for version v1.1.1
+537958a0 chore: bump nix channels.json
+f5246197 chore: bump version to 1.1.1
+d79521a3 fix: simkl trending movies row goes last
+694fdd06 chore: pub upgrade [build.all] [ping]
+623cdbb1 chore: consistency pass with shared spinner, chips and sheet padding, and remove dead code
+f2c0c3b8 fix: detect blank android frame captures by size so the shader preview gets a real frame
+9283ada0 fix: start the app when libmpv can't load on old android and disable only the player
+67cb6e8a fix: remove invisible characters from fastlane paths
+905936a4 feat: long press a manga page to save, share or copy it, with a reader setting to turn it off
+3c49eacd fix: simkl country and mini-series rows built from trending files
+cda0bc90 fix: detail title fits 3-4 lines within the cover height
+6882f8c8 fix: match display refresh rate to the video and idle the hidden player controls
+0bfccdda fix: seek pill no longer flashes +0s while fading out
+08c68690 feat: submit skip times to AniSkip from the player
+f71aed92 chore: bump nix channels.json
+4bc556d5 chore: trigger build [build.all] [ping]
+dbef9b35 fix: bottom sheets focus the drag handle first for keyboard navigation
+a26a737a chore: pub upgrade [build.all] [ping]
+d536a504 fix: save progress choice can only be remembered per series
+04c5ae06 fix: shader and seek previews use the same android video output setup as the player
+0b246244 fix: dns resolver never throws so the app no longer aborts without internet
+729cab20 fix: remove button backgrounds from the manga reader controls
+74e70d8c fix: crop border listener removed twice from a disposed image stream
+30b71504 feat: remember the save progress choice for a single series
+bf439535 feat: compact playback speed sheet and remember the last used speed
+9e171057 fix: resume opens the saved episode and shows the main series name
+b183d4ca fix: skip stream recovery when playback is still alive after an error log
+9aefc177 chore: pub upgrade [build.all] [ping]
+7b4bc5ab chore: trigger build [build.all] [ping]
+2b636653 feat: discord presence shows real playback position and a paused state in the player
+65edba27 fix: reload the detail page from the api after editing the list instead of using the cache
+1bd242c9 fix: clear the list entry on the series after it is removed from MAL, Kitsu, Simkl, MangaBaka and local lists
+0d1695df chore: trigger build [build.all] [ping]
+0c847124 chore: regenerate localizations for the reader filter strings
+0cfeeee5 fix: novel reader rendered at zero size, drop icon backgrounds in its bars
+343cfd5e feat: progress bar thumb with press feedback
+25abba51 fix: delay and shrink cover colour extraction so opening a series does not lag
+1cd697f2 feat: build seek previews from the buffered video and drop the live screenshots
+5b6cb2d0 fix: reopen the stream at the last position when playback errors after a long pause
+78f5560d chore: bump nix channels.json
+afc91cd4 fix: send a plain Accept header when gradle downloads the libmpv jars [build.all] [ping]
+e102bd5d chore: trigger build [build.all] [ping]
+ffa12b56 feat(reader): port Rust image processing (vips-rs & SIMD) & add selectable image filter quality (#159)
+8940c952 chore: use precompiled cargokit binaries [build.all]
+41d3cbb2 fix: record native crashes and previous exit reasons, flush logcat promptly and drop its noise
+77abd9c0 feat: send desktop analytics to GA4 so Linux and Windows users show up
+ffbd3246 fix: finish mobile OAuth logins from the deep link when the browser session is dropped
+000d6a14 feat: optional app passcode lock with a one-minute grace period
+fdc9d5b0 fix: let long reply code blocks scroll without trapping the page
+a14d32f4 feat: include extension bridge settings in backups
+8ba869a4 fix: report APK install failures and cancellation instead of crashing
+c0c6dcc1 fix: smoother scrolling and no replayed entrance animation in the continue watching shelf
+a867544f fix: lift bottom sheets above the keyboard
+e385a423 feat: open player fullscreen and pause when the app loses focus, fold player settings sections
+768e05d8 feat: player tracks sheet tabs for subtitle settings
+370617db fix: only show libass subtitles for ass tracks, swap gesture indicators and ignore top-edge swipes
+fda461e6 feat: add strings for app lock, player options and updater messages, translate them
+e648b757 player fix ig again [build.all] [ping]
+5bdd18fc player fix ig [build.all] [ping]
+011a2e1c [build.all] [ping]
+7d81ab6f chore: bump nix channels.json
+b009ac2b Close the pending stream sheet through its own route
+5d8e6970 Pad short detail pages so the header can fully collapse
+eaca67fa Treat a cancelled APK install as a normal outcome
+5daa268d Add a quality tag to the player top bar and move PiP to the bottom right
+a5b09615 Remove the global stream reconnect options that stalled playback [build.all]
+ecb1cfbe Show local folders in the offline list
+685460e4 Keep animation durations at 1ms minimum so controllers work with animations off
+3c270627 Make hold to speed multiply the current speed
+439a4846 Ignore unknown platform routes instead of crashing
+b27068a7 Capture a copy-decoded frame for the shader preview on Android
+3dd929e0 Reconnect dropped streams and resume from saved position on stream switch [build.all]
+fcda2582 Drop ASS drawings and isolate subtitle repaints to reduce lag
+410d17f8 [build.all] [ping]
+5f553471 Collapse extra line breaks in synopsis and guard invalid SVGs
+83607137 Render subtitle tags as styles and shrink the default subtitle size
+32c0db68 Pick the audio track by language and fall back to the first one
+2134dd87 Update changelog for version v1.1.0
+d91a8cdc chore: bump nix channels.json
+cf066f6f version bump
+ee76ef08 [build.all] [ping]
+e1d49e98 fix: a log file or storage folder that cannot be written no longer stops startup
+a3b6fe50 fix: use start and end instead of left and right across the ui
+65fc39e8 chore: consistency check script, rtl rule, and the fixes it found
+7a7e2555 feat: connected button pair for the service switcher, shared with the source bar
+1da41404 fix(discord): send the real device platform for mobile rich presence
+9bf8b293 feat(reader): page loading shows a download progress bar
+418c3ae4 feat(reader): chapter progress is a progress bar
+f793cfc8 fix(reader): keep the page on screen when pages above it change height
+4ac9ec02 fix: one scroll to top button, also on nested scroll views
+cafd8643 feat(simkl): drama rows and chips on the movies and series tab, four of each shown by default
+36f86220 [build.all] [ping]
+a230247d chore: bump nix channels.json
+29685d9a  [build.all] [ping]
+6c63331f fix(player): clear the seek preview when a drag is cancelled
+88cbd06b feat: favourite button on media detail with anilist and kitsu mutations
+29a7fa80 revert: mangabaka id bridge for manga sync, too many requests
+76184cc1 feat(sync): use mangabaka as an id bridge for manga so every service can match through it
+98b7131a fix(sync): resolve mangabaka targets by anilist id when there is no mal id
+45d506f1 feat: account options on the profile, mangabaka profile view, id resolver uses ani.zip and mangabaka
+689db22f good night [build.all] [ping]
+21bba029 fix(player): space only pauses, chat scrolls with the player, swap swipe sides setting, long press copies repo url
+cf9582d2 fix: discord login [build.all] [ping]
+9c272422 fix: resolve introdb ids through the existing media id resolver and ani.zip
+2daaeca7 [build.all] [ping]
+ead944c7 fix: don't fail the alpha Discord embed on bracketed GitHub logins
+85e0740e [build.all] [ping]
+100172e8 fix: use directional insets and alignment in the watch together room for RTL locales
+e69e70f5 feat: reorganize settings, add anilist exclude list, predict next manga chapter and drop mangaupdates card
+c6d2be6d fix: use echo application id for mobile discord presence
+a6e0d8f6 fix: drop duplicate =1 plural branches in hr, ru and uk
+4288e233 fix: swap brightness and volume swipe sides, handle rejected discord token, add discord logging
+1cf6a4e6 chore: bump nix channels.json
+1438c72d fix: watch together room lifecycle, shared links opening the player, released episode count on cards, iOS decoder default
+05078c44 Translated using Weblate (Sanskrit) (#153)
+a30123a4 feat: translate all locales with casual native wording (#152)
+f4367324 feat: link-based Syncplay watch together with live chat and room view
+1b60389d fix: open the stream sheet with a progress bar before loading streams
+849fe9d4 fix: reader tap zones follow scroll direction and unloaded pages fill the screen
+7d802d26 feat: optional Kitsu GraphQL detail page and bilingual novel translation
+bfd47b6a feat: source browser filters and hero transition for character and staff pages
+3b10ec47 chore: stop building rewrite-re, update nix channels on main
+d4eb3677 chore: update pubspec.lock [build.all]
+72e51c61 feat: frame cache seek preview, novel audio bar, tts fixes [build.all]
+1b99967d chore: update pubspec.lock [build.all]
+e31b27c5 feat: share cards for profile, entity, episode and activity, scroll to top button, player and source bar tweaks [build.all]
+4c58efbd chore: network bridge rework, storage and webview tweaks, pubspec updates [build.all]
+1e54a2a7 fix: keep detail info items alive so scrolling up does not jitter
+d5d4167a chore: log widget details with framework errors [build]
+19496679 fix: lazy sliver detail page and episode lists, tighter header, M3 source bar, tags button and calmer cards
+191e8916 fix: list filter sheet aligned left with readable labels
+cdc6f271 fix: media card entrance scales in from either side while scrolling
+8ad9399c feat: MAL hide NSFW setting and compact collapsible opening and ending lists
+2c16b792 feat: mark episodes watched on next or close at a set percentage and split big settings into sub-screens
+a14a5acf chore: describe the app as a list manager
+b212b8f9 feat: barcode and sauce search, AnimeThemes, MangaUpdates, charts and share cards
+b8ddb75e fix: sheet scrolling, animation speed, navbar, episode tiles, player insets and hero corners
+b99ec1fe feat: read novels and synopses aloud and translate novel chapters
+aa392b03 chore: upgrade firebase and archive packages
+b852a1bc feat: render svg icons for extension managers and services
+f586b5d7 fix: use themed glass surfaces for the detail header, stats, source bar and unit tiles
+990dd5ec fix: do not preload neighbouring chapters whose downloaded state differs in continuous mode
+361bac09 fix: pop the dialog before running the OK action
+19d7bf8f feat: enhance install script with additional icons and improved error handling
+80eb8a1a chore: lock the extension bridge to the rewritten history [build.all] [ping]
+0812d6cb ci: change ping variable to alpha updates
+f3233a93 chore: trigger the all-platform build [build.all] [ping]
+dfc10741 chore: update the extension bridge to the Aidoku backend
+1249237f fix: stop logging an error when a web view cookie is not stored yet
+bd73f694 fix: limit the brightness and volume swipe zones to a quarter of the player each and keep the mouse wheel for scrolling
+b7e0c726 fix: hide the back button focus highlight unless the keyboard or D-pad is in use
+cacee8d3 fix: add spacing around the detail header and shrink long titles
+431c6ec2 fix: reload the JSON theme when the file is replaced by a rename
+9a1b1002 fix: open AniList notifications with the right title and as anime or manga
+bbc11a52 fix: send page headers and run page processors when reading and downloading manga
+d8342842 fix: keep the source bar visible and try the next source before falling back to offline
+661b1412 fix: keep Cloudflare cookies read from the web view across restarts
+d3944a58 feat: show wrong-title results as a list
+d7e2dd96 feat: add a switch to remove the frame around shelves
+7c17aa15 feat: remember the last opened tab for each title
+858a6edd fix: register file associations with a leading dot and keep the log header from crashing on missing device info
+5fe9b73a feat: choose an audio rendition when downloading HLS streams
+cdc8172a fix: regenerate the key value schema for isar_community 3.4.1 and update packages
+91dd287d chore: drop the storage root log line
+c1d451d0 fix: make the player brightness follow the system slider on Android [build.apk]
+a26ce193 chore: lock the extension bridge to the Swift Package Manager runtime [build.all] [ping]
+b25215f9 chore: drop the iOS runtime prepare step and reset embedded frameworks that claim a newer minimum iOS
+0a90f3e1 chore: move the macOS project to Swift Package Manager
+5c44c803 chore: move the iOS project to Swift Package Manager
+2d33b411 chore: round app icons for macOS, Windows and the web
+2db8816a fix: use a small round launch logo on iOS instead of the 5000 px image
+5ab06220 fix: choosing an extension service that cannot start now shows why instead of failing silently
+61043ba9 fix: extension settings switches, sliders and inputs refresh as soon as they change
+87584cfa chore: lock the extension bridge to the CloudStream context fix [build.all] [ping]
+2a942006 fix: show the startup stage and error instead of a stuck splash on iOS
+e3096d18 fix: sync list rows are tall enough for the date line
+656c113f fix: notification avatars open the profile and the notification and activity chip rows scroll sideways
+97091c84 fix: clip the segmented chip tap highlight to its animated shape
+e2558019 fix: subtitle bottom padding of 0 now sits at the very bottom of the player
+506b8aaf fix: let the backup picker show every file and read uncompressed Aniyomi and Tachiyomi backups
+2a3c0f9a feat: search, random pick, sort and filters in the anime and manga list screen
+ee3c3bc3 feat: log in to Discord through a web view and save the token instead of pasting it
+cba57677 chore: add strings for the list menu and Discord login
+bbf856f3 ci: split the build workflows into reusable per-platform files with shared setup actions and keep the current CI fixes
+42efdbc6 fix: segmented settings keep the label beside the chips and wrap them under it when they do not fit
+c6e13fc4 fix: offline detail page lists only downloaded episodes and chapters and hides the source bar and comments
+d9c633ab fix: drop the offline and back online snackbars on connection changes and re-check the connection before saving a write offline
+871d1d69 fix: initialise local notifications on Windows and skip Crashlytics there so startup stops throwing
+8c5616b0 feat: hide the add repository button in the manager sheet until the manager icon is long pressed
+2357a6b6 feat: add a permissions page to the Android onboarding for notifications, storage, installs and battery
+02fdccd5 feat: download the external audio tracks of a stream, ask which one to keep and play it with the offline episode
+0dde412e fix: run downloads in a native foreground service so the plugin's second Flutter engine can no longer crash the app on launch
+8db2d45c fix: use a fresh rhttp cancel token for every download request so parallel segments and pages no longer abort the app
+f0c9dfcd chore: add strings for the permissions page and audio downloads
+4d380d28 fix: search filter sheet reads the cached genres and tags, waits for them, and gets tag search, counts and two-column dropdowns [build.all] [Ping]
+2a9a3fb5 feat: genre and tag chips on a title open search with that filter and the trending sort
+af53ae68 fix: anilist media search returned nothing when adult content was on because isAdult was sent as null
+bc1ca710 fix: restore the original following avatars inside the shelf card
+cffbe406 chore: cap the rotating log file at 1 MB
+3fc7fe42 fix: detail shelves keep the card wrap instead of rendering flat
+474e4bd5 feat: resume and followers shelves are card shelves
+998e9828 fix: search history rows are plain text without the leading icon
+e02d05ff fix: tighten the vertical gap in card shelves and under the home header
+430e558a ci: take the extension bridge from git instead of cloning it next to the repo [build.all]
+b910b2ae addons: download through a no-timeout client and report install failures instead of leaving them uncaught
+20022da3 ui: transparent status and navigation bars on android and ios
+80762d86 player: stop doubling the status bar inset in the compact stage and scale the failure message to fit
+ff233082 ui: glass sliver bar collapses onto a themed container
+176024a5 ui: edge-to-edge screens, headers draw behind the status bar and sheets clear the navigation bar
+76fb5362 watch: skip empty scanlators in the episode meta line and hide the progress bar stop dot
+7d8f5863 cards: cozy is the default style and shelf and grid heights are measured from the real text
+e0355de1 android: compile against sdk 37
+f123d10a stories: no hero tag on loading placeholders, they all shared story-0
+9c9497e9 onboarding: round the focus ring to match the stadium button
+a9ac7553 auth: anilist uses the dantotsu scheme with the reused client id, callback activity claims the mal, simkl and mangabaka hosts
+04654d8a discord: desktop rich presence on dart_discord_presence, forked to build against win32 6
+600ed64c ci: full build to confirm every platform [build.all]
+fb30c367 android: skip the Crashlytics mapping upload, its Gradle task needs groovy-xml which Gradle 9 dropped [build.apk]
+703114d2 android: replace annotation extraction with empty outputs, it crashes the lint worker on CI [build.apk]
+b1e58352 ci: pass the downloader dispatch values through env and jq so commit messages can't break the shell
+dbda44f0 android: skip lint and annotation extraction in release builds, give Gradle more metaspace [build.apk]
+91343632 ci: retry the Windows build after a network failure [build.windows]
+21366083 ci: Windows installer name keeps the build number [build.apk] [build.windows]
+162533e9 ci: silence the coroutine deprecation error on Windows, skip lintVital on Android [build.android] [build.windows]
+e4372827 ci: build every platform [build.all]
+ab9ff447 ci: iOS build with the jni.h search path [build.ios]
+74705769 ci: install the iOS Rust target before building to avoid a rustup download race [build.ios]
+8d3ba3d0 ci: patch fl_pip for Flutter 3.47's non-optional FlutterEngine [build.ios]
+ebd2c0af ci: back to Swift Package Manager for iOS, the bridge target is split now [build.ios]
+575cb5f5 ci: build iOS with CocoaPods instead of Swift Package Manager [build.ios]
+10966c89 ci: iOS build with the new TorrServerKit source [build.ios]
+ff263fcd ci: rerun the iOS build with the re-pinned runtime checksum [build.ios]
+dfb3123a ci: build every platform again [build.all]
+e5ae1645 ci: drop the verify job, install unzip for the Linux build, prepare the iOS runtimes before building [build.linux] [build.ios]
+1ba8e691 docs: point the Nix install instructions at main [build.all]
+bfba7e22 Merge the rewrite into main
+eecfeaca chore: version 1.0.1 in pubspec.yaml as the only place a version is written
+ab77fd7f refactor: drop cupertino imports and the unused RefreshManager
+fcf0db47 fix: brightness gestures on desktop, double tap likes a story
+4c529e69 feat: high refresh rate setting and a splash screen on every platform
+49f3ccba feat: save, share and copy images from the cover, banner and profile picture sheet, selectable text in bios, reviews and descriptions
+4c2ab771 ci: build with Flutter 3.47.4 and fetch the extension bridge path dependency in every job
+ef96fe68 chore: bump version to 0.0.5
+fd1feaa6 ci: analyze and test job; test: regression tests for backups, grouped radius, library search and Simkl browse; docs: application audit
+1ce74a52 feat: search filters for MyAnimeList, Kitsu, MangaBaka and Simkl, character and user search, local library search for on my list
+4a3db1be fix: open myanimelist, kitsu, simkl and mangabaka links on Android
+19e59088 fix: error screen can leave, login from the app no longer stacks a second main screen, retry states for search and notifications, pages for unsupported views have a back button
+c36b46b1 fix: verify HTTPS certificates by default, keep internal keys out of backups, reload stores after a restore, harden updater and alert startup
+877d9295 fix: sheets and pages put focus on their first item even without keyboard navigation
+6ea73b6a feat: extension manager and repositories sheets on the shared sheet tiles, skeleton while a repo loads
+72e1a76a fix: Android build with current plugins (JVM 17 for Kotlin, SDK 37 for permission_handler, newer flutter_qjs and archive)
+1ddf1290 docs: rework README and update CLAUDE.md
+26d7aff1 fix: sliver app bar uses the surface colour when collapsed
+19f89387 feat: instant sync option in sync settings, removed from the list editor
+e014437b feat: four-page onboarding with palette picker
+843d4923 feat: Pill, Bar and Count options on cards
+337d1544 feat: extension test screen with copyable failure logs
+a48a4928 feat: player scrolls with comments, longer network timeout
+27033a8e feat: auto-switch to the next working source, save-progress dialog and matching episode skeleton
+457cfeb9 feat: download queue controls, archives, HLS resume and torrent file picker
+58ac0f1e chore: strings for downloads, extension tester, onboarding and sync
+0e452160 feat: downloads, offline mode and a quality picker for HLS streams
+ec73f331 refactor: move player, reader, watch, media, comments, sync and backup out of Core into their features
+575706cc feat: picture in picture through fl_pip on Android and iOS
+39329e7c feat: picture in picture (Android native, desktop mini window), screen_brightness from the aayush2622 fork
+7a9eb53e feat: next episode countdown, per-title auto skip memory, preferred subtitle and audio language order, reader bookmarks, Linux brightness through logind, metadata source picker in the player
+9ccf5ac9 feat: remember desktop player volume, novel auto scroll continues into the next chapter, select all in the Dantotsu importer
+de9b982a feat: import Dantotsu settings backups (.ani and password-protected .sani)
+86ffbe80 feat: scrolling player with episode list header, gesture pills, media session notification, seek preview on torrents, own colour picker, reader crop borders / volume keys / auto scroll, novel reader options, progress tracking prompt, resume shelf toggle, wakelock and cookie fixes
+ecaaf801 feat: logger helpers and logged catches across the app, colour picker localizations, watch tab and settings updates
+cab8b74f feat: resume shelf with thumbnails, local progress and headless unit loading
+69884c94 feat: manga and novel reader with seamless chapter loading, cached page loading and reload on failure
+92fb43aa feat: player with mpv engine, picture colours and shaders, subtitle and audio delay, online subtitles, app font picker, hardware to software render fallback
+aa39c0b0 feat: watch/read tab on the detail page with source matching, episode metadata providers and per-title media settings, comments and watch as detail sections with kept-alive tabs, Simkl keyless id lookup, scroll reveal animations
+12b57151 fix: cap unbounded caches (Simkl catalog, Kitsu reactions and votes), reset Kitsu feed cursors, dispose comment poll and session listeners, sweep old notification images
+de8a50cd feat: Kitsu reaction voting and posting, group page nav bar, skeletons for profile and stats loading
+dba24980 feat: every animation follows the animation speed setting, AppSwitcher/AppSize and stagger helpers, entrance and switch animations on notifications, comments, groups, reviews, reactions and profile
+432e8e01 feat: Kitsu media reactions on the detail page, alerts poll at launch in parallel, shared in-flight user refresh, parallel comment session and id lookup, Dimens spacing on the new screens
+2fc4897a feat: comments on every service through the AniList mapper, Kitsu groups and MAL forum, trace.moe image search, notifications page with service tabs, kinds, settings and rich alerts, profile nav bar
+fb737e3d feat: nix module for NixOS and Home Manager, overlay, flake checks, dev shell and channel docs
+457df502 feat: two-way sync (whichever is ahead), review before syncing, skip/retry per item, lookup cache, adaptive backoff; run sync planning, plan storage and list parsing in isolates
+218c82d6 feat: list sync between services with resumable rate-limited queue, per-service sync and sync-on-edit
+899ba6fa feat: TV focus pop on cards, focus backgrounds on icons, shelf header is one focus target and only the arrow opens the list
+43f1a965 feat: MangaBaka novels tab with its own browse rows
+c65f4f71 fix: empty feeds finish loading, local entries no longer break Home, feed load errors are logged
+fe49add4 refactor: route debugPrint through logger and hook debugPrint into the log file
+cbed93c6 feat: Kitsu and MangaBaka services, Kitsu/Simkl social, local list on Home, capability-based UI, carousel skeleton
+e636235f docs: document D-pad layers, localization and the UI/State screen split
+f6afdc38 refactor: split every app screen and widget into a UI file and a ScreenState file
+0d6c0518 refactor: split every service screen and view into UI and state, localize service strings
+f28d4b5a feat: layered D-pad navigation with focus visuals across shell, pages and overlays
+c0df032d feat: localize hard-coded English strings, section titles and relative times
+f36d7fe2 chore: switch flutter_web_auth_2 to the patch_webview_all fork branch
+7fecf115 chore: track nixos-unstable instead of a pinned nixpkgs commit
+c9a00598 feat: deeper MAL and Simkl detail pages, per-service list editors, richer browse feeds, split service screen files, fix in-flight request deadlock in Tenrai and Simkl clients
+6db590e0 feat: replace flutter_inappwebview with webview_all, move Linux packaging from WPE to WebKitGTK 4.1
+38262382 refactor: shared LibraryCache, incremental Simkl sync with one-POST writes, concurrent Tenrai client, progressive MAL detail and streamed calendars, two-tab Simkl layout
+a0de7b43 feat: Simkl service on AUTH V2 (trending, calendar, library sync, list writes, View on Simkl), Tenrai-based MAL browse/entity pages, drop Simkl secret from env and CI
+8d4ab332 feat: MyAnimeList service on the MAL API and Tenrai (browse, search, lists, details, reviews, calendar, entity pages), review page with votes and tappable reviewers, reviews from the details query
+860ae74e feat: airing schedule calendar and media reviews (shelf below tags, full list, review page, user score format)
+12724939 feat: anonymous analytics and hard-crash reporting with opt-out, logger prints to terminal, drop unused packages and the English-only material delegate
+2892249d feat: state engine tests, unique page per shelf load, SettingsGroup rename, onboarding/discord/link strings moved to arb
+0c4d4c6b refactor: own state engine (Live/Watch/locator in Core/State), no setState, state logs, onboarding layout + theme mode, memory caps and cheaper cards
+db34f89a feat: deep links for services, extension repos and files on every platform, link-handling prompts, stories cache, slimmer home header
+a4d49ab3 feat: full-page ShelfScreen from every titled shelf, BaseScreen-owned Discord presence
+0b3f820d feat: Discord Rich Presence data class, pause/resume, look settings in Account sub-screen, retry fix
+0c895654 feat: incognito badge and edit blocking, profile cache, inbox, notification polling, exact float text wrap, slim NotificationManager
+e177e9cd feat: stacked profile query, shared ProfileCard and UserAvatar heroes, bio float/spoiler fixes and incognito mode
+aae28c2a feat: bridge extension settings entry points, app-wide scroll behavior, bio alignment, markdown links and SVG images
+1a4d715c feat: import and export lists from Aniyomi, Mihon and Kotatsu into the extension service
+8c4afbd2 feat: user profiles, activity feed, replies, stories, stats charts and AniList rich text
+e82bf807 feat: studio page as a third entity kind, collapsing entity header with HTML descriptions
+d0dcbdee fix: click cursor on every tappable, shared Clickable and AppSheet
+d2d03350 feat: collapsing, snapping header on character and staff pages and working spoiler taps
+086e821e perf: drop per-card backdrop blur in lists and decode images at display size
+5923f7e7 feat: character and staff pages, hidden media section and feed polish
+e04f5356 feat: AniList account options, live score format and hide-from-status-lists in the list editor
+65cff10d chore: donate sheet chance 45 percent
+feb5718e chore: always show the donate sheet for now
+0192976f feat: show a donate sheet on about one in four settings opens
+202d29a5 refactor: remove time-of-day greeting from the home header
+e96e783b fix: hide feed header service switcher and settings on desktop, nav bar settings opens the account sheet
+cd9cb94f fix: carousel loading skeleton for trending chips
+817ecde3 feat: per-source extension settings page in the shared settings UI
+b11ed544 feat: share or copy the log file from about settings
+24ba39c6 feat: service-driven trending chips, scroll-to-top, service switcher and settings in feed header
+5b2b85da docs: main branch parity checklist
+92fa1aa3 feat: show list editor immediately with skeleton while details load
+e0b363ac docs: drop removed Media.settings from CLAUDE.md
+ef14292b fix: wrap followers shelf in scroll config
+04a1290f refactor: remove unused Isar collections and Media.settings, keep KeyValue
+8b9d5989 refactor: move quick list editor entry point next to the list editor, keep search history in cache
+b3def6b1 refactor: split tab widgets from app bars, extract home header banner
+0e4200d7 refactor: move follow-cover logic out of ThemeController
+7c76c4df feat: interactive backup and restore sheet, network settings under general
+3f2c09a5 refactor: keep app caches in a CACHE preference location excluded from backups, drop dead auto-update toggle
+0995b081 feat: show query size description and group AniList settings
+7c60f310 feat: extensions, addons and common settings, settings icon in nav bar opens settings
+a6b46816 feat: open anime and manga lists from home stat pills, long-press quick list editor, banner header and settings sheet
+1ac3b936 refactor: shared app bar, back button, tabs and empty state; fix tiles hidden by coloured containers
+c5efd145 feat: glass background from custom link or profile banner with fallback, follow-cover theme setting
+b249c029 chore: add prefs and strings for glass background, follow cover, extension, addon and storage settings
+933a2d0a feat: search types and filter sheet like main, anilist file layout, row tiles, deferred feed refresh, card theming fixes
+ec6a97b3 feat: ScreenWidget list editor and settings, section types (carousel/list/banner), AniList layout settings, novel tab, parallel split queries
+11bdf029 feat: DpadTap wrapper, one-per-name streamed extension sources, novel/manga reading tab toggle
+0b1b2315 feat: redesigned detail page with collapsing header, d-pad lanes and flat sections
+d878babf feat: extension query layer, default feed setting and browse page redesign
+ccd4ed4f perf: isolate section cache and batch feed rebuilds
+4aef8022 fix: card style pill, info line and score corner handling
+c3343cf5 refactor: typed ScreenWidget drives home, browse and detail with per-screen service files
+6684c2d2 style: dart format
+5a20c91b feat: continue order stores timestamps and sorts against live AniList data
+e4e36dc6 feat: service-provided card overlay replaces native source icon
+0a87108f refactor: split service settings body into its own component
+9d4850d7 chore: regenerate localizations for new strings
+4bee04da feat: About page contributors and forks list
+605e6441 feat: card list/banner layouts and shared CardShelf engine
+182d1955 feat: configurable AniList home sections and query load mode
+b0aee15b refactor: service-composed home/browse screens via ScreenWidget streams
+29185d18 refactor: extract login flow into LoginView
+46164078 feat: per-type extension source selection and per-service settings
+58ebac19 feat: guest-mode local lists, shared progress logic, continue order
+e0dcb648 refactor: Setting factory constructors
+48b448d3 fix: dpad navigation
+938f19a8 feat: DNS bootstrap IPs, provider presets, real user agent, proxy form
+cba89920 fix: stable D-pad focus on segmented settings rows
+a1f0f268 refactor: drop custom ThemeDropdown widget, use a normal settings row
+41851876 feat: native-feeling D-pad navigation + consistent primary icons in Settings
+e316610b style: generalize custom-theme-file wording away from matugen
+7438b6d7 refactor: theme preview grid shows each theme's real colors
+84b08f68 fix: Google Fonts download race condition and multi-word family name mismatch
+6092f65e feat: curated theme catalog, matugen custom theme, and animation speed setting
+26724c2e style: remove explanatory comments from nav helpers
+dcc1d227 refactor: M3 consistency pass on network settings, extensions, and dialogs
+e4c6c804 style: remove redundant doc comment
+848a0ca7 refactor: reuse CustomBottomDialog for language picker
+10c89774 refactor: simplify Google Fonts to save into local fonts folder
+7e0ad663 refactor: add navigateToPage/popPage wrapper and use it everywhere
+ce958c61 feat: add SheetTile for consistent M3 option-sheet rows
+dfa6edb3 style: use medium app bar on card style screen
+df7c1f14 feat: download Google Fonts and persist custom fonts across restarts
+c48b50bd feat: themed pill-shaped search field for settings
+84601b8d refactor: extract theme picker out of ThemedContainer into Settings
+16dbbc81 refactor: make CustomBottomDialog/AlertDialogBuilder generic and use them everywhere
+d4780679 fix: icon color consistency, theme label, and preview balance
+9c25a145 feat: use M3 large app bar with visible back button in settings
+77fea8b7 feat: add Rosé Pine, Catppuccin, and One Dark themes
+dab9a966 feat: add custom font picker and fix invisible surface containers
+d9c3a75a refactor: move single-screen widgets into their owning screen folders
+98e05006 fix: replace hardcoded colors with M3 scheme tokens in nav bar and shelf cards
+f8d5a85a feat: redesign theme picker preview and fix custom color selection
+babe4594 fix: redesign settings M3 styling and move widgets into Screen/Settings
+ce25c9c4 refactor: split settings screen into per-category files
+d9f8fb70 feat: redesign settings screen with M3 category grid cards
+f69c99ee fix: resolve MaterialLocalizations crash in custom color picker dialog
+299ed35b feat: replace language dropdown with searchable bottom sheet
+af7e90d7 feat: add theme picker bottom sheet with UI skeleton previews
+54345e06 feat: replace network text prompts with interactive proxy/dns/ua sheets
+5f16a5fc feat: add staggered fade-up animation to settings cards
+47015038 feat: add socks5 proxy support in NetworkManager
+104261e1 refactor: migrate all dpad imports to DpadNav wrapper
+8406e368 feat: add DpadNav wrapper for easy dpad plugin swapping
+65f5fd64 feat: detect installed nix channel/version in the updater and offer to upgrade
+4f8ba37f fix: register aniyomi/tachiyomi add-repo schemes and dantotsu callback on iOS/Windows to match Android
+a9ab316b chore: update ios platform files to current flutter template
+16dfc254 ci: auto-update nix channels.json on release
+f33a06bb fix: refuse to install on nix and point at the flake instead
+b3656fe9 feat: platform-aware self-update for the in-app updater
+3cfe49f5 feat: add update channel picker to settings
+749e2651 refactor: consolidate UpdateChannel enum into Preferences and rename PrefManager's live getter to watch
+c6014b33 feat: split release channels per upstream repo and fix GL driver path
+d0fbe7ac fix: install the app icon so the desktop entry resolves
+8e4e51dd feat: add nix flake with stable/alpha channels and update packages
+f01bf89f things
+b08c3051 fix: dedupe installed extensions by id before building the reorderable list
+b3525dbb fix: surface repo-add errors instead of swallowing them silently
+2c6e0e6e fix: harden WebView cookie sync against native cookie-store races
+c24ce7b8 feat: add Network settings screen for UA, DNS, proxy, cookies
+26164e5d feat: make User-Agent, DNS and proxy configurable, wire into BridgeNetwork
+17ce55c5 fix: track install/update progress per-row so loading UI actually reacts
+6f3e9fe8 feat(extensions): live install/update and repo-download progress UI
+1c79b7ed fix(cards): hairline ring on normal-mode posters
+c5a8a247 feat(shelf): per-card slide+scale entrance on the media rails
+8f9e4cd1 fix(shelf): card-style reactivity via ever()+setState, not an Obx wrap
+ccf0d2c9 docs: card style is live in feeds; people follow it
+282b1482 fix(cards): live style updates; people follow it; carousel mouse-drag
+ca436a9c docs: carousel is on the browse tabs, not home
+7b0358e0 fix(feed): carousel on the browse tabs, not home
+30438b26 docs: service-defined media-type tabs; hero namespacing
+8c53ebb9 refactor: HomeFeed -> Screen/Home/, BrowseFeed -> Screen/Feed/ (own files)
+699f3e32 feat(shell): service-defined media-type tabs
+1c34a406 fix(hero): namespace shared-element tags per feed
+edf6e99f docs: spotlight carousel, per-section load-more, detail hero, search filters
+05722b8d feat(search): service-driven filters — sort, format, status, source,
+f7d4ef70 feat(home): spotlight carousel on the home feed too
+edec7cab feat(feed): stacked spotlight carousel on the browse tabs
+495319d5 feat(feed): per-section pagination on the anime/manga browse tabs
+815d50fa polish: route settings / notifications / search grids through ScrollConfig
+66d66361 feat(detail): main-style hero top, shared-element cover, no double title
+60eff9fa polish: hide search action when the service has no searchView
+424b2a91 refactor: String.titleCase extension; manga status labels
+5da1b272 fix(onboarding): nav buttons double-wrapped in ThemedContainer
+f450213f fix(login): guest button was disabled for extension-only services
+a1acfe25 docs: TV focus effects toned down; guardedBack
+a4463924 fix(scroll): only touch drags scroll — clicks no longer lost to the scroller
+0a3e2731 fix(nav): guard back against re-entrancy (ESC / mouse-back spam)
+328c333e fix(tv): clicks eaten by drag-scroll; dial back focus effects
+df9de3d2 docs: MediaSectionsScreen no longer refetches on route re-entry
+1fc37b1d fix(feed): don't refetch the section list on every route pop
+3564b770 docs: per-screen data views + SettingsScreenView
+aaf3934f refactor(services): per-screen data views (not widgets)
+0f0e72ba chore: strip remaining UI comments; doc structure + expressive theme
+20f2b323 feat(theme): M3-expressive component themes; strip UI comments
+e9109466 refactor(structure): flatten Widgets/Shelf, colocate screen helpers
+81284e9b docs: services are data-only; Screen/ regrouped by feature
+f1a03c89 fix(anilist): surface the real error when media details fail
+a54567b4 refactor(screens): split screen components into Components/ subfolders
+c2a7cbef refactor(services): services expose data only, screens live in Screen/
+617260db fix(cards): symmetric top padding on a titleless media section
+2cf084fa fix(cards): guard the on-card pill, drop the pill for untracked titles
+25b5a63d fix(cards): keep the score badge clear of the progress pill/bar
+30880967 fix(cards): render the progress pill in in-card mode too
+f8e6ccde fix(cards): in-card mode — visible progress bar, cover scrim, seam score badge
+fd30682c docs: card modes / size / compact, AppControls
+fc56d96f refactor(cards): 3 card modes, size presets, compact; shared controls; drop "rail"
+9b9a0d3b docs: CardStyle system + card-style settings screen
+e7c7fe91 feat(cards): customisable card style with an interactive editor
+2c25ee8d docs: SectionCard / RailCard / Dimens design system
+9e530a74 refactor(ui): route search / settings / notifications / empty states through the shared card
+0fdd7c9b refactor(ui): one card wrapper + one rail card, shared dimensions
+5d2ae785 fix(detail): stat tile RenderFlex overflow (5px) — taller strip, tighter tile
+6dc083af feat(detail): read more / show less affordance on the synopsis
+2b1e34f7 fix(error): let action-button icons inherit the button foreground
+ea272a8a fix(dropdown): own the trailing-icon FocusNode, was leaked per rebuild
+6b9ca2cb perf(nav): shorten page-push transition to 380/300ms
+1fe434cf feat(ui): settings category icons, richer service switcher
+ca63b6f0 feat(ui): watch-progress bar on cards, empty state for the feed
+c9f8ba77 refactor(ui): home header hierarchy, drop page-transition blur
+96a6911f feat(ui): rebuild detail page, richer search / notifications, m3 polish
+4b2cb305 fix(settings): focus rings rise, no border
+2a07045c fix(sizer): feed Device from MediaQuery in the app builder, not a LayoutBuilder
+897bb7ca docs: sizer + responsive helpers
+34eab5b4 refactor(ui): sizer for native sizing, drop cardSize factor, m3 surfaces
+bb3d85c0 docs: settings sub-screens
+5c7f28fa feat(settings): split into category sub-screens
+bd0eb5b6 feat(settings): adaptor-driven screen with search
+019a89a6 docs: refresh system, glass theme, media-card details
+46d34460 refactor(theme): glass mode covers the whole surface stack
+e9f7ae42 feat(media-card + refresh): full poster details, app-wide reload
+5dacfd2f feat(tv): d-pad / keyboard navigation across the app
+4e8a679f perf(anilist): decode + parse the big list queries in an isolate
+5a2378ec feat(sections): stale-while-revalidate cache + skeleton rails
+df30519b fix(media): sections stuck on skeleton data; trim rail rebuild churn
+135361ed refactor(anilist): split Queries/Mutations into main-style part files
+35703258 refactor(services): get* naming — getHomeScreen / getHomeRails / getMediaDetails
+d7714a95 docs: CLAUDE.md + memory for the service abstraction
+df89d030 refactor(services): pluggable per-screen abstractions
+8b9ff97d feat(anilist): notifications feed + progress badges on media cards
+341447ab docs: CLAUDE.md — anilist service + feature screens
+a03adfa6 style: dart format (dart 3.44 formatter)
+d123e1dd feat(anilist): user list rails in anime/manga tabs + auth-aware reload
+946a1520 feat(search): debounced anilist search with paginated grid
+da5e608f feat(settings): appearance / account / updates / about screen
+e874f4a3 feat(detail): media detail screen + anilist list editor
+292c928d feat(home): dashboard tab with greeting header + account sheet
+5dbd1b31 feat(anilist): OAuth login + graphql client + home media rails
+ae04f2d9 chore: trim doc comments, dart format
+f1847e1b chore: last Get.find -> find helper; refresh CLAUDE.md for the refactor
+c0433c73 refactor(subsystems): crash reporting, updater, discord, extension screen
+38d8680a refactor(widgets,net): single-Obx BaseScreen, debounced cookies, net hygiene
+d4dbb6d6 refactor(core): reactive prefs, single theme registry, real DI
+6f25f382 i dont even remeber
+de3685b9 [build.apk] once more
+2cf58158 [build.android] potential blackscreen fix
+f178b76f chore: improve code quality of workflow files by splitting them [build.all] (#151)
+76521d14 Improved workflow cache system [build.all] (#150)
+d892a363 [build.all] [clean]
+ae83d065 [build.all] [clean]
+91e6b7a0 fix: managabaka
+965915d9 Feat: MangaBaka (#148) [build.all]
+1969595a fix(anilist): sync rewatch count without changing dates (#146)
+ffe3e272 Update changelog for version v1.0.0
+a12b8162 v1.0.0
+b5ba2c39 fix player [build.apk] [clean]
+399849d1 network config test [build.apk] [clean]
+e464446a feat: better plugin update detector [build.apk]
+93431c64 [build.apk]
+21767682 [build.all] [clean]
+a1fb219f fix: add uzip for linux
+0030941e [build.all] [clean]
+87119dbd fix(extension page): icon not changing
+d8b72ad0 fix: android seek bug
+2b59cd93 [build.all] [clean] hope nothing breaks
+5e6adcbf [build.apk] hopefully fix seek bug
+cfc1b357 [build.all] [clean]
+83444dd9 feat: player notification [build.all] [clean]
+bc2764a4 fix(torrent/windows): loading arm64 lib for x64 arch
+3441d679 [build.windows]
+a9fd066d fix(windows): wrong lib name
+99a4ed75 fix(windows): bridge not using utf8 encoding be default on windows [build.windows]
+a3466444 feat: more animations
+d459e4b3 fix(torrent): potential fix
+6b5e29f0 fix(simkl): home screen issue
+58ee3639 [build.apk] [clean] feat:Scanlators for anime too
+09f28f09 [build.all] [clean] feat: torrent support
+b6294603 [build.all] [clean]
+e10f0521 fix: cookies
+4d1399c7 feat(extension screen): better language selector
+042b510e fix: search opening selector dialog in anime and manga page
+923613c1 fix: too long snackbar
+a6e3c116 [build.macos]
+57901adc feat(snack bar): revamped the snack bar. now it will show on top of bottom sheets too
+10201204 fix(extension screen): use rx instead of setstate
+6e33d5c5 fix(snackbar): scaffold error
+222751cc fix(BaseScreen): fix background not being reactive
+482bd4b5 feat(extension page): add blur to tabs and search bar
+71304e0f lets start working on rewrite branch again
+8a730eff feat(info page): reduce gapes between widgets [build.all] [clean]
+586f0a9d chore: a little more blur in info screen
+8ee5af34 feat: more glass ui stuff
+ff4b5aef feat(extension page): better navigation tabs
+1d590055 fix: service manager icon not changing on swipe
+b3688ab1 [build.all] [clean] last try for today
+9de9369b [build.all] [clean] build never works on the first try
+8c26dadd [build.all] [clean] revamp extension page
+fc5a5041 [build.all] [clean]
+96c10638 [build.all] fix
+59587aaa fix: concurrent workflows running
+2a03b57e [build.all] [clean] cloudstream
+6795b0bf fix windows
+8c3a6a76 fix ext icon for windows
+5dba0985 [build.linux] [clean]
+4738e462 [build.linux] fix: black screen webview
+5133afb0 [build.apk] fix a crash
+af3a5495 [build.all]
+3b97e527 [build.ios] test
+2bd172fe fix(plugin-installer): remove install button after installing
+c7e3adb7 [build.apk] lets see again
+753622b8 [build.all] lets see
+cb2eb855 [build] last try
+e4076428 stuff
+3ea15049 [build.all] [clean] work bruh
+829b55b5 [build.all] fix: android build pt2
+58eaaee6 [build.all] fix: android build
+7a7c44aa fix: ios build
+0241fde3 [build.all] lets hope for the best
+dc930a4f feat(WrongTitle): better error handling
+2e041632 fixes
+fecbbf73 feat: restore inno_bundle Windows installer with self-signed certificate signing (#143)
+28f90377 feat: migrate Windows installer from Inno Setup to unsigned MSIX (#142)
+deaae64b [build.windows] chore: windows workflow fix
+e3719072 [build.linux] [build.apk]
+1a52d840 [build.all] ops
+750cefbe [build.all] hope it builds
+2b091977 Update CookieManager again
+4497a2bc Update CookieManager
+4fa50492 webview fix
+c2d32b50 more stuff
+ba7021dc stuff
+b9e0c42d chore: improved conditional running of steps
+a8aa7f8a [build.all]
+23b3d459 [build.linux]
+a17f9a59 chore: added webkit dependency and alow added workflows for pr
+3058ddb0 chore(workflow): fixed liunx build workflow (#141)
+42e3d678 chore: some webview stuff
+4dc28c78 chore: minor workflow change
+40d67c79 chore: update wokflow added new dependency (not tested)
+ff972cf0 feat: delete cookies
+1f90bec1 feat: webview and cookies
+cabd4594 Fastlane metadeta + workflow stuff (#140)
+c0cf851a chore: deps upgrade
+331c3137 feat: Analytics
+61d53c51 moved stuff here and there again
+026fbbc9 moved stuff here and there and
+56355703 optimize native logger
+cca8b017 fetch native android crashes, other stuff
+ecf1ba88 cookie manager
+2591eb5b use rust for http (now we have DOH too and proxy?)
+ca3ff27a ops
+95a89650 better discord rpc
+789c4b21 some random stuff not important
+9a579d34 optimize storage manager
+e2ad65a3 improved backup and restore
+3f2bce8c android deps upgrade and migrate to kts files
+d53387fb refactor: streamline release workflow and enhance environment setup
+cfb6eff1 fix: update release workflow to include GIT_HASH in .env and clean up comments
+e7a23253 ci stuff
+be6d161f dep upgrade
+3f29240e native android logger
+8ce7125f network manager, revamp update dialog ui
+195c13ec Update changelog for version v0.0.4
+7e445a3c chore: fix workflow for windows release
+b1f3ab87 chore: version bump
+a5bf095e [build.all]
+dbdee6f2 fix: wakelock
+e04d1131 most broken app commit yet pt2
+4740ef91 most broken app commit yet
+5eee650a broken app 101
+3785ea12 feat: some tv stuff and mediaAdapter rewrite
+ad98be0d Translaion update 
+99f1affe Enhance GitHub Actions with manual triggers and inputs (#132)
+4e9db06d chore: updated androind gdrive folder to github secrets
+e8cf35db ops forgot to build [build.all]
+fe4e4525 Feat: Backup n Restore, Fixes (#131)
+a2e39006 Feat: Backup n Restore, Fixes (#131)
+e8d43498 feat: added trigger to alpha workflow on external repo (#129) [build.all]
+4bad48a2 feat: added trigger to alpha workflow on external repo (#129) [build.all]
+4ba498a8 more settings (#130)
+85550055 more settings (#130)
+bc9a7bd1 [build.apk] md support and fix predictive back
+b9dc51bb [build.apk] md support and fix predictive back
+f9f5a95b [build.all] [clean] ugg
+b5cc0b0e [build.all] [clean] ugg
+a2a8905b [build.all] fixes
+c7d784ac [build.all] fixes
+3a4e065a [build.all] [clean] fixes
+87e0c78f [build.all] [clean] fixes
+e69779bd [build.all] lets see
+d6fba679 [build.all] lets see
+e71daba6 [build.apk] auto update test
+3c91cf98 [build.apk] auto update test
+513daef0 [build.apk]
+1c7e3fa5 [build.apk]
+2430f4be typo
+e0b50431 typo
+629f8155 [build.all] cleanup
+41ad2def [build.all] cleanup
+2342eaa5 chore: added hash to env in workflow [build.all] (#128)
+61d39922 chore: added hash to env in workflow [build.all] (#128)
+3559ab52 stuff
+7cb1ef10 stuff
+f2a98ca3 feat: app updater
+1608184c feat: app updater
+55deb42c chore:fix image of readme Obtanium
+005c6fd2 chore:fix image of readme Obtanium
+83493431 chore: add Obtainium badge readme (#127)
+912c1533 chore: add Obtainium badge readme (#127)
+91e3c2e4 chore: Workflow file refactor and improvement in install.sh script (#126) [build.all] [clean]
+0cd6d6b1 chore: Workflow file refactor and improvement in install.sh script (#126) [build.all] [clean]
+3a4a6530 test [build.apk]
+28294e44 test [build.apk]
+67f1d949 lets test pt3 [build.apk] [clean]
+722ca4f0 lets test pt3 [build.apk] [clean]
+c10e9ea1 lets test pt2 [build.apk]
+c163ce4e lets test pt2 [build.apk]
+d728c9c5 lets test again[build.all] [clean]
+4d3320e2 lets test again[build.all] [clean]
+aff8f827 lets test [build.all]
+0efc07a5 lets test [build.all]
+9a5fbde1 Local Anime Source (#125)
+efe38b74 Local Anime Source (#125)
+0f18423a ops
+5a7d8594 ops
+ee90e2d8 chore: deps upgrade
+62a0b44a chore: deps upgrade
+b434ff2c [build.apk] fix: auto Selecting not working
+357d6b05 [build.apk] fix: auto Selecting not working
+1e84650e [build.apk] feat: snackBar and alertDialog now follow blur
+52a47210 [build.apk] feat: snackBar and alertDialog now follow blur
+fef996ea [build.apk] fix(player): fix Orientation
+b9d723b3 [build.apk] fix(player): fix Orientation
+2f7bf5a8 fix: store lastSource per source per anime (#123)
+7d513748 fix: store lastSource per source per anime (#123)
+49b90b2f [build.apk] fix(player): dont pre load if autoSelect is off
+6504e65a [build.apk] fix(player): dont pre load if autoSelect is off
+775e03f5 [build.apk] chore: remove double listeners and other stuff
+74163d0e [build.apk] chore: remove double listeners and other stuff
+e3c8dc19 feat(player): preLoad servers for fast episode switching
+d5f0be8a feat(player): preLoad servers for fast episode switching
+4ad15d91 revamp auto server select
+f05e6913 revamp auto server select
+51d88a16 autoplay (#122)
+289b058d autoplay (#122)
+7e77d517 chore: Translation update
+480bfbab chore: Translation update
+b77e588f [build.linux] Remove authorization from contributors fetch
+3ebb585d [build.linux] Remove authorization from contributors fetch
+202dfcb3 chore: changed my color
+9d3afa51 chore: changed my color
+9ba87b6a [build.apk] feat(player): show episode name
+9b360383 [build.apk] feat(player): show episode name
+f05b5e6d [build.apk] feat(player): select folder to extract local videos from
+6765df4d [build.apk] feat(player): select folder to extract local videos from
+0fa776a2 [build.apk]
+8ae20365 [build.apk]
+d9648bf1 feat: select multiple local videos
+95ce1f58 feat: select multiple local videos
+96318d14 [build.apk] chore: intent stuff
+36dfd697 [build.apk] chore: intent stuff
+d4162f69 [build.all]
+c37570a5 [build.all]
+1cc8ed87 feat: video intent
+0bdccf6c feat: video intent
+22fe066d fix: player not showing subs
+9d744f11 fix: player not showing subs
+d78e82ea fix a dumb bug
+12bd0282 fix a dumb bug
+d5b9ffbe fix: reverse hardware and hardware plus (#119)
+367c9f9e fix: reverse hardware and hardware plus (#119)
+46960c19 feat: decoders + gpu-next (#118)
+4bb6f057 feat: decoders + gpu-next (#118)
+4885ccfc feat: frame-skip (with 1 bug)
+b6e04540 feat: frame-skip (with 1 bug)
+8427b4d5 chore: remove useless basePlayer class
+3165fbda chore: remove useless basePlayer class
+54d3bbf0 Video chapters + more (#117)
+bd9181a0 Video chapters + more (#117)
+7c95cb80 [build.apk] testing again
+caad0835 [build.apk] testing again
+c07ef09d feat: Improved player sections + added player chapter visual (#116)
+bc039038 feat: Improved player sections + added player chapter visual (#116)
+1a6d073a [build.apk] testing
+ce2f86ee [build.apk] testing
+c755018d Update REAMDE.md (#114)
+29dd1e65 Update REAMDE.md (#114)
+d6a75e38 [build.all] lets build
+b81e4e82 [build.all] lets build
+ddad8971 stuff (#113)
+42bc05e4 stuff (#113)
+8d961960 feat: Libass , fix: local file playback fix (#112)
+e0ee4044 feat: Libass , fix: local file playback fix (#112)
+9c39bc5e [build.windows]
+df0de855 [build.windows]
+8c951e3e [build.all]
+2a57b796 [build.all]
+e96685c3 [build.windows]
+75ca3c1b [build.windows]
+9349bcd3 [build.all] save extension settings
+bc6c9ea0 [build.all] save extension settings
+544761fd Translated using Weblate (Vietnamese) (#107) 
+dbbf89f7 Translated using Weblate (Vietnamese) (#107) 
+8185d798 Removed Dartotsu Telegram From Existence (#109)
+08c30668 Removed Dartotsu Telegram From Existence (#109)
+c8eaa70f [build.all]
+8589a498 [build.all]
+93c53bcf fix: workflow errors
+893ebf1f fix: workflow errors
+ade05654 [build.all] blur-ed bottom sheet and much more
+9f388904 [build.all] blur-ed bottom sheet and much more
+a2e74e56 chore: removed tg from workflow
+537ebf75 chore: removed tg from workflow
+9a429c65 [build.all]
+97679cd5 [build.all]
+e8749dcc Revise README for clarity and legal disclaimers (#108) [skip ci]
+240966b0 Revise README for clarity and legal disclaimers (#108) [skip ci]
+d200384f Translated using Weblate (Portuguese (Brazil)) (#106) 
+50324215 Translated using Weblate (Portuguese (Brazil)) (#106) 
+b57a567a [build.all] [clean]
+ff478f34 [build.all] [clean]
+bf59e36a chore: optimize ui code
+379e1b9d chore: optimize ui code
+5d921626 feat: preferences (no saving yet)
+d75f8198 feat: preferences (no saving yet)
+09bcb1a8 Translated using Weblate (Portuguese (Brazil)) (#101)
+ba042fe5 Translated using Weblate (Portuguese (Brazil)) (#101)
+53f36187 Hardcoded strings → localization files (#105)  [build.all]
+72899750 Hardcoded strings → localization files (#105)  [build.all]
+f90ad03f feat(player): add custom MPV config option and MpvConfig utils) (#104)  [build.apk]
+6ebd221a feat(player): add custom MPV config option and MpvConfig utils) (#104)  [build.apk]
+598c2c48 [build.apk] [clean]
+6039fb86 [build.apk] [clean]
+945de5ef [build.apk] [clean]
+b3b7080d [build.apk] [clean]
+142c1f6e [build.apk] list lag fix, padding fix
+691fedc8 [build.apk] list lag fix, padding fix
+738390f8 Hardcoded strings → localization files  (#102) [build.all]
+fd019e6e Hardcoded strings → localization files  (#102) [build.all]
+60386a07 Update changelog for version v0.0.3
+f66625dd Update changelog for version v0.0.3
+0d9de884 chore: fix release workflow
+b041cff6 chore: fix release workflow
+70301ace bump to 0.0.3
+71014888 bump to 0.0.3
+17476a6a Translated using Weblate (Assamese) (#83) [build.apk]
+13f79d9b Translated using Weblate (Assamese) (#83) [build.apk]
+8628d142 [clean] [build.apk] test
+7c1fb413 [clean] [build.apk] test
+725d6c19 [build.apk] lets see
+9a654de4 [build.apk] lets see
+f7127931 [build.apk] chore: stackTrace
+0a311219 [build.apk] chore: stackTrace
+3bfcf6d8 [build.all] fix: wrong title media click bug z
+b0cdf363 [build.all] fix: wrong title media click bug z
+eda4b4d9 [build.apk]
+ae58ae2c [build.apk]
+0743870d [build.all] feat: more glass stuff ig
+2d0ad220 [build.all] feat: more glass stuff ig
+3c797cb4 [build.all] fix
+6aee06a4 [build.all] fix
+7b468a2e [build.all]feat: more skeleton loading (~by aayush262)
+693b8293 [build.all]feat: more skeleton loading (~by aayush262)
+e4152125 fix: manga string (~by aayush262)
+5f1ccf41 fix: manga string (~by aayush262)
+b9e777de [build.all] stuff i dont remember
+bd0491f6 [build.all] stuff i dont remember
+7da05247 [build.all] now i am on break
+cf0a1dc2 [build.all] now i am on break
+457a236b Add condition to sendMessage for successful builds only (#99)
+4a19d6ca Add condition to sendMessage for successful builds only (#99)
+adc8b584 removed sha for tg (#98)
+94900cb1 removed sha for tg (#98)
+bdd13219 fix formatting for tg (#97)
+53dcade4 fix formatting for tg (#97)
+80d7de39 Update dart.yml (#96)
+793cabbe Update dart.yml (#96)
+ed9d1cdc updated docs [skip ci]
+eacc0322 updated docs [skip ci]
+8f08ee30 feat : added caching to workflow again (#95) [build.all] [clean] 
+77632de7 feat : added caching to workflow again (#95) [build.all] [clean] 
+26a7800b [build.apk] aniyomi deep link support
+e233a366 [build.apk] aniyomi deep link support
+9b48825a [build.linux] removed cache
+22be9f1b [build.linux] removed cache
+17340ab2 [build.linux] feat: linux deep link and circular pfp in navbar
+854fc037 [build.linux] feat: linux deep link and circular pfp in navbar
+d2a4c300 feat: added support for deeplink in linux
+c327f964 feat: added support for deeplink in linux
+60b2e60b [build.apk] fix: manga chapters number being -1
+657e4d9f [build.apk] fix: manga chapters number being -1
+a0cb0c58 [build.apk]
+f680f0d9 [build.apk]
+a979cfb4 feat: install,uninstall update aniyomi extensions from the app
+e5eb925e feat: install,uninstall update aniyomi extensions from the app
+15d15c69 [build.apk] fix server selector
+dd8a4bec [build.apk] fix server selector
+e5aa5532 [build.apk]
+b5af9813 [build.apk]
+7e8760a1 fix: saving mangayomi repos
+dd579900 fix: saving mangayomi repos
+4210b94e fix: manga total chap count
+60196919 fix: manga total chap count
+b6dd245e optimize imports
+cf624061 optimize imports
+c3e8cf07 [build.apk] optimize
+3df72392 [build.apk] optimize
+9851431e [build.apk] fix: manager selector
+b00c6184 [build.apk] fix: manager selector
+4851f4a6 [build.apk] feat get image headers
+a7255db6 [build.apk] feat get image headers
+518336cb [build.apk] fix image url
+0806397d [build.apk] fix image url
+78d17071 added Deepwiki (#92)
+36a2eb42 added Deepwiki (#92)
+49ec6819 [build.apk] fix build error
+238c53d3 [build.apk] fix build error
+ad8dd298 [build.apk] let's see
+2984c68d [build.apk] let's see
+10d39d1a let's see
+529dc808 let's see
+4d627694 [build.apk] fix: for crash while loading sources
+bff48fc0 [build.apk] fix: for crash while loading sources
+24d436da fix : doing fix for codefactor[skip ci]
+6e9a2fb9 fix : doing fix for codefactor[skip ci]
+8a732ae1 [build.apk] test: removed cache
+3665d9be [build.apk] test: removed cache
+67d9d4a4 [build.apk] undo
+db4d9988 [build.apk] undo
+05730620 [build.apk] test
+06513dc6 [build.apk] test
+86be0805 [build.apk] ops
+fd8ae744 [build.apk] ops
+487089db [build.android] test
+f399f7b8 [build.android] test
+5f0d3eaf [build.all] build now
+8d20d78c [build.all] build now
+60d992c1 fix
+7f04f9b0 fix
+44c2928b Merge branch 'dartotsu-revamp' into main
+31e2b387 Merge branch 'dartotsu-revamp' into main
+e275e41c [skip ci] Update latest.txt with new File ID
+3bdd493e [skip ci] Update latest.txt with new File ID
+2517a7ba [build.all] build sur
+6ae8896e [build.all] build sur
+64db2e54 feat switch to bridge
+1583925a feat switch to bridge
+5a67ea87 fix lag for Alert Dialog
+7ed93f00 fix lag for Alert Dialog
+bc9f501e remove useless files
+eb6c88f9 remove useless files
+36a64777 Update dart.yml (#93)
+fb75ff41 Update dart.yml (#93)
+6463b58e Auto-translate README and Wiki (#91)
+319f0b21 Auto-translate README and Wiki (#91)
+e329bb63 nothing
+8a30e613 nothing
+515f6b4e feat: navbar revamp for desktop
+5aa118bd feat: navbar revamp for desktop
+fc0e9cad [build.all] chore : installer language switched to english only
+c2a013c9 [build.all] chore : installer language switched to english only
+373731ea added languages to inno bundle
+efebd77d added languages to inno bundle
+54c7bc47 upgraded flutter version
+a2b3f076 upgraded flutter version
+2975e8cc chore: small changes to Linux script (#90)
+d45c57f3 chore: small changes to Linux script (#90)
+13fb9939 chore: some improvements to linux installation
+09878477 chore: some improvements to linux installation
+186386e7 chore: added shell alias setup for dartotsu-updater by Aayush (#89)
+8b7f645f chore: added shell alias setup for dartotsu-updater by Aayush (#89)
+934ae15f [skip ci] Update latest.txt with new File ID
+4fa06056 [skip ci] Update latest.txt with new File ID
+bc8f9499 fix: fixing some packages for linux install script WIP [build.all]
+b2e228c2 fix: fixing some packages for linux install script WIP [build.all]
+933b64d2 chore: Apply Dartotsu teal-cyan color scheme to script for linux (#88)
+d41a5609 chore: Apply Dartotsu teal-cyan color scheme to script for linux (#88)
+d3fc690a chore: added mpv to dependencies
+1509b2d6 chore: added mpv to dependencies
+8bfb6136 chore: added alpha to install script for linux (#86)
+eae854cc chore: added alpha to install script for linux (#86)
+b1c2051b chore: skipped notification for Telegram and discord if no build (#85)
+abb14e7e chore: skipped notification for Telegram and discord if no build (#85)
+ebb029c9 chore: send Telegram notification only if download links exist (#84)
+be56c6b6 chore: send Telegram notification only if download links exist (#84)
+0fe0df27 feat: rewrite preference manager
+e18be920 feat: rewrite preference manager
+7ea31387 chore: incognito icon
+36bd2697 chore: incognito icon
+da4c97c7 chore: dep upgrade
+59d73697 chore: dep upgrade
+7ea17703 [build.apk] lag test 2 and someOther stuff
+7927744e [build.apk] lag test 2 and someOther stuff
+fa93da90 [build.apk] lag test for android
+af676dc6 [build.apk] lag test for android
+8bb82900 [build.apk]
+0c69f2a6 [build.apk]
+10bea121 fix: somewhat fix discord login
+948ccb45 fix: somewhat fix discord login
+399e813c [skip ci] Update latest.txt with new File ID
+ab510caf [skip ci] Update latest.txt with new File ID
+7767a33f [build.linux] should just work now
+874bcc90 [build.linux] should just work now
+1e056cbc [skip ci] Update latest.txt with new File ID
+07321068 [skip ci] Update latest.txt with new File ID
+a078bd54 [build.linux] testing things can ignore
+e428e9f0 [build.linux] testing things can ignore
+1be532c7 [build.linux] chore:added file id file for extraction
+40d29ddb [build.linux] chore:added file id file for extraction
+b9705c66 [build.linux] chore: remove app image since not needed
+a3fe98b0 [build.linux] chore: remove app image since not needed
+1bdde3e0 [build.linux] temp linux video fix
+996de667 [build.linux] temp linux video fix
+ba32752b [skip ci] chore: dependency checking added to install script for linux
+32d0757d [skip ci] chore: dependency checking added to install script for linux
+a07a0a07 [skip ci] save state
+f4ab9424 [skip ci] save state
+23ed0eb1 chore: random stuff
+d60d3e46 chore: random stuff
+ab8f07a6 [skip ci] chore: changed the icon file url
+e34b0291 [skip ci] chore: changed the icon file url
+a8a6e5f3 [skip ci] chore: added install script here
+92fc62d3 [skip ci] chore: added install script here
+b02234cd some translations added [build.apk] 
+dc3fbb28 some translations added [build.apk] 
+16704597 fixed some issues
+84cbc1ca fixed some issues
+7d3f14ab Create handle_extension_issue.yml
+c2278209 Create handle_extension_issue.yml
+877ee6bb Update report_issue.yml
+4cb958c9 Update report_issue.yml
+131ab6b6 Update README.md
+12cf8d28 Update README.md
+7f424376 Update README.md
+40fadf75 Update README.md
+772d50e7 Update pull_request_template.md
+961362bb Update pull_request_template.md
+a967bdb8 Update README.md
+5167872c Update README.md
+1d175634 Update AnimeScreen.dart
+09ba8a9a Update AnimeScreen.dart
+c5977dee Update SettingsReaderScreen.dart
+5260082a Update SettingsReaderScreen.dart
+c3a74fac Update app_en.arb
+475fab66 Update app_en.arb
+07bff5e8 Update SettingsCommonScreen.dart
+fbed4601 Update SettingsCommonScreen.dart
+970c7f4b Update SettingsPlayerScreen.dart
+85c1d391 Update SettingsPlayerScreen.dart
+90d7cb02 Update SettingsAnimeScreen.dart
+0ff87fa6 Update SettingsAnimeScreen.dart
+783956a9 Update SettingsReaderScreen.dart
+103e83ec Update SettingsReaderScreen.dart
+d59e4c1e Update SettingsMangaScreen.dart
+c9091683 Update SettingsMangaScreen.dart
+4d0540de Update SettingsAboutScreen.dart
+68104158 Update SettingsAboutScreen.dart
+3dcaa553 Potential fix for code scanning alert no. 5: Workflow does not contain permissions
+4873d1a4 Potential fix for code scanning alert no. 5: Workflow does not contain permissions
+ff363191 Potential fix for code scanning alert no. 4: Workflow does not contain permissions
+b25b89a3 Potential fix for code scanning alert no. 4: Workflow does not contain permissions
+45ee1c61 Potential fix for code scanning alert no. 3: Workflow does not contain permissions
+0d259ae2 Potential fix for code scanning alert no. 3: Workflow does not contain permissions
+0fd5bf5b Potential fix for code scanning alert no. 2: Workflow does not contain permissions
+145ef27d Potential fix for code scanning alert no. 2: Workflow does not contain permissions
+deded432 Potential fix for code scanning alert no. 1: Workflow does not contain permissions
+961ddcf4 Potential fix for code scanning alert no. 1: Workflow does not contain permissions
+fdbec649 Merge branch 'aayush2622:main' into main
+a7a1df75 Merge branch 'aayush2622:main' into main
+a4514179 [skip ci] docs update
+b44773be [skip ci] docs update
+5d1389be Merge branch 'aayush2622:main' into main
+6e0b63e2 Merge branch 'aayush2622:main' into main
+ff03c153 [skip ci ] added release docs
+3f3a92de [skip ci ] added release docs
+5674dbd8 [skip ci] added beta docs
+42111825 [skip ci] added beta docs
+bc36e171 Update Developer.dart
+93fc63eb Update Developer.dart
+ca8c5445 Merge branch 'aayush2622:main' into main
+2903de73 Merge branch 'aayush2622:main' into main
+20ff210d [build.windows] for version 0.0.2 nothing new
+843cfb91 [build.windows] for version 0.0.2 nothing new
+10f11f8c [skip ci] chore : added android_universal to parser
+3c0f12ea [skip ci] chore : added android_universal to parser
+7b19d6b2 [skip ci] chore: fix for linux zip
+d12e1e69 [skip ci] chore: fix for linux zip
+78ca9007 Update changelog for version v0.0.2
+01ca0fc5 Update changelog for version v0.0.2
+12f28fd6 [skip ci ] try 1 to fix workflow
+9b07ef0e [skip ci ] try 1 to fix workflow
+f954fc14 [skip ci] chore: fixed linxu build for release workflow
+e6ebdbba [skip ci] chore: fixed linxu build for release workflow
+04489bfb feat: version bump
+4d36c24d feat: version bump
+70fe19d0 feat: devs/Helpers
+7c7fe5e6 feat: devs/Helpers
+ab212fa5 Update README.md
+6231fc9d Update README.md
+d68ace65 Update README.md
+a23a4bba Update README.md
+747109ef [skip ci] chore : removed caching to monitor time difference
+0e2b428b [skip ci] chore : removed caching to monitor time difference
+eab81190 [skip ci]  fix: icon for appimage
+01592a55 [skip ci]  fix: icon for appimage
+a1892420 [build.all] [Ping] fix: copy path of logs in linux
+65a92580 [build.all] [Ping] fix: copy path of logs in linux
+5b51f7f7 feat: reload on updateProgress
+a1c61883 feat: reload on updateProgress
+6d00d5ab [skip ci] chore: release pipeline updated
+b478067d [skip ci] chore: release pipeline updated
+f081f633 [skip ci] chore:fixed linux appimage workflow
+8ed4e5e4 [skip ci] chore:fixed linux appimage workflow
+4157bd6e Translated using Weblate (Ukrainian) (#77)
+aab357ae Translated using Weblate (Ukrainian) (#77)
+bb36371c [build.apk] fix android build
+8641b566 [build.apk] fix android build
+25efceb9 [build.all] feat: auto progress saver (WIP)
+bd9ca6e1 [build.all] feat: auto progress saver (WIP)
+122dc8c8 chore: update extractors
+f76d84fd chore: update extractors
+7fb071ea feat: delete media form list
+37c3b968 feat: delete media form list
+5aed57c4 chore: refracting
+0a6b67db chore: refracting
+048ee792 chore: upgraded to flutter 3.32.1
+c9021fa3 chore: upgraded to flutter 3.32.1
+9994be41 chore: l10n upgrade
+034b9bd9 chore: l10n upgrade
+b22cbb90 chore: dep fix
+a6ec1939 chore: dep fix
+8928cedd chore: dep upgrade
+b333e477 chore: dep upgrade
+f3408859 chore : dependencies upgrade (#80)
+b99f6945 chore : dependencies upgrade (#80)
+5bc2aded [build.all] fix: source response not saving
+0a422ee2 [build.all] fix: source response not saving
+d1798300 feat: full list editor
+388b64d4 feat: full list editor
+778d781c chore: switch to d4rt
+54253eb3 chore: switch to d4rt
+63fe1db9 fix : somewhat fix discord login for linux
+86f24c4b fix : somewhat fix discord login for linux
+f422cf63 fix : discord login
+c8c77e0b fix : discord login
+ed8c3917 [build.all] i'll be inactive for just a little while longer
+5fecc20c [build.all] i'll be inactive for just a little while longer
+e6aacce7 feat: compact list editor for anilist
+34a9ec88 feat: compact list editor for anilist
+d119d891 fix(extension): search for manga
+112967e4 fix(extension): search for manga
+6e022621 fix: reverse history list
+d617368c fix: reverse history list
+c36f4191 [build.all] more reader settings
+dbe96ea0 [build.all] more reader settings
+825c4602 [build.ios] test 2
+282d7f66 [build.ios] test 2
+3aefc881 [build.ios] test
+a81ef3a1 [build.ios] test
+409d5d99 [build.all] feat(manga reader): layout setting, progress bar
+7bb82362 [build.all] feat(manga reader): layout setting, progress bar
+30e107f0 [build.all]
+33f77c6f [build.all]
+7b42967a Translated using Weblate (Vietnamese) (#70)
+3a2e223b Translated using Weblate (Vietnamese) (#70)
+5f3db953 [build.ios] ios test
+e6b77006 [build.ios] ios test
+bdbe8c5c [build.ios]
+a3298403 [build.ios]
+40927abc commit name test
+a5ebf0f0 commit name test
+ab108b03 [build.apk] (WIP) more manga reader related stuff
+d4f61cc3 [build.apk] (WIP) more manga reader related stuff
+918765fe .
+e1848e1b .
+45e12e55 finally fix settings
+15c9473a finally fix settings
+4737873e fix: problems in macos build [build.macos]
+19b12a49 fix: problems in macos build [build.macos]
+575078dc [build.all] triggering the workflow
+a88e6981 [build.all] triggering the workflow
+2d564b6e chore : made the gogle drive folder ids dynamic (#76)
+fab65aeb chore : made the gogle drive folder ids dynamic (#76)
+d4e4cce8 [build.apk] a10 fix
+ae4c7a33 [build.apk] a10 fix
+5544f2eb chore: added universal apk build (#75) [build.apk]
+0dd2951e chore: added universal apk build (#75) [build.apk]
+2951d400 [build.apk] BUILD
+5d2fdf6f [build.apk] BUILD
+62f3cb14 [build.android] initial manga reader (WIP)
+4024cc7b [build.android] initial manga reader (WIP)
+f022a948 [build.android] lets see
+34e5517b [build.android] lets see
+4ef0d05b fix: wrong current page
+91dfe954 fix: wrong current page
+e12aa34e fix(manga page): two title bars
+b4131342 fix(manga page): two title bars
+78d3797e feat: zoom images
+8bba12a0 feat: zoom images
+9d655624 fix: reader crashing
+b8e211b7 fix: reader crashing
+d3029f6f feat: basic bottom controls
+ff034644 feat: basic bottom controls
+a49a0808 fix: manga image loading
+36d0b773 fix: manga image loading
+a5cb3109 feat: basic reader
+90126e07 feat: basic reader
+11eda767 feat: structure for manga reader
+5bc9e143 feat: structure for manga reader
+faeabc21 [build.all] chore os version fix for linux build
+10c46be1 [build.all] chore os version fix for linux build
+3ae76f58 [build.all] chore: running the build
+f8a83a1b [build.all] chore: running the build
+cb2d7f9a chore: removed empty sections for and prefix text in commit for Discord (#68)
+7f115fe0 chore: removed empty sections for and prefix text in commit for Discord (#68)
+a94cbe5e app name change in files (#74)
+6b4f40ee app name change in files (#74)
+682d71c0 fix: genre search
+e52e527b fix: genre search
+363161b6 chore: translation fix #72
+017776a2 chore: translation fix #72
+0b3b5502 [build.all] fix
+3de485fe [build.all] fix
+47c30bc6 chore: changed flutter version
+026d1bf8 chore: changed flutter version
+100a211a [build.all] feat: support flutter 3.29.0
+0de3aa37 [build.all] feat: support flutter 3.29.0
+b5b04b0b feat: some stuff
+7388bbe5 feat: some stuff
+9be74a05 fix(search): padding
+b3575f5f fix(search): padding
+aaf229bb fix(search): search chips not unselecting
+861c2670 fix(search): search chips not unselecting
+7b5797a6 feat: long press to skip
+c97c4328 feat: long press to skip
+fd9e54a6 chore: random stuff
+cdb89233 chore: random stuff
+0fd02c9c feat: long tap on search icon to search respected media directly
+eda8a635 feat: long tap on search icon to search respected media directly
+b7f9720e fix: other switches not toggling when they should
+ed55a0c5 fix: other switches not toggling when they should
+1b4bccb2 feat: error window when using aniyomi repo
+47418f0d feat: error window when using aniyomi repo
+069a0c94 Translated using Weblate (Ukrainian) (#59)
+ed3eb198 Translated using Weblate (Ukrainian) (#59)
+ec20ca65 chore: ran workflow for beta [build.all]
+94a53762 chore: ran workflow for beta [build.all]
+dba78042 chore :Update download links to use latest release (#65)
+2ccf44bb chore :Update download links to use latest release (#65)
+e6e24c12 Update changelog for version v0.0.1
+3e8d289e Update changelog for version v0.0.1
+a0862cac chore: rename stuff pt2
+4697d4ef chore: rename stuff pt2
+dbb4f5e7 chore: rename stuff
+3f51310b chore: rename stuff
+c3771d54 feat: different cache manager for images
+499ae3d0 feat: different cache manager for images
+5cca37cd chore: cleanup pref manager
+a4290954 chore: cleanup pref manager
+a40062f4 chore: changed the ping for discord
+14e0fc02 chore: changed the ping for discord
+63ceb4e3 chore: release workflow added now need to change the ping and add variables to secret (#64)
+3b7344e2 chore: release workflow added now need to change the ping and add variables to secret (#64)
+e8c1f14f feat : more updates to relese workflow some more fine tunning needed (#63)
+fa203df3 feat : more updates to relese workflow some more fine tunning needed (#63)
+128951e5 chore : some more changes added to release workflow  (#62)
+bee74894 chore : some more changes added to release workflow  (#62)
+5868f10f android fix
+51984557 android fix
+724568b1 feat: extensions search
+9f6c6918 feat: extensions search
+904f787d search for extension service
+5d3be29b search for extension service
+fe5e5056 chore: fixed release workflow (#61)
+851c65b6 chore: fixed release workflow (#61)
+4939c683 fix
+a8f7ebc6 fix
+8b83e6f2 Hardcoded strings → localization files 
+f63135e6 Hardcoded strings → localization files 
+4b6932ed [build.windows] temp fix for now huge increase in windows build time
+552529fe [build.windows] temp fix for now huge increase in windows build time
+0a20a7bc [build.all] feat: search after clicking genres
+77f002e2 [build.all] feat: search after clicking genres
+08527d5e [skip ci] revert :smirk:
+2c83ef7d [skip ci] revert :smirk:
+4758fa55 [build.windows]
+aff357a8 [build.windows]
+c7c0926b [build.all] fix: calender and list page lag
+57fd60ed [build.all] fix: calender and list page lag
+556ddb5c [build.all] fix: simkl movie page
+8b4b65b5 [build.all] fix: simkl movie page
+5313b6b0 fix: mal home list banners
+c40bd456 fix: mal home list banners
+69e486ec feat: simkl anime page widget toggles
+921db7c4 feat: simkl anime page widget toggles
+34d3ee06 feat: simkl anime page
+2f1dc63d feat: simkl anime page
+e4a69711 [build.apk]: more lag fixes
+39a7f77a [build.apk]: more lag fixes
+084dfed3 [build.all]: fix anilist home page lag
+d4c035e5 [build.all]: fix anilist home page lag
+944586fb [build.linux]: fix linux
+6883534b [build.linux]: fix linux
+5a53a7c6 [build.all] [ping]: added anilist search
+559b1ae3 [build.all] [ping]: added anilist search
+64a09db7 feat: little something
+b1724219 feat: little something
+f7c712ff feat: search filters in anime and manga page
+8ec6e488 feat: search filters in anime and manga page
+b6111e14 feat: search for users
+f8cef689 feat: search for users
+8a264077 feat: search for staff,studio,character
+010e5a23 feat: search for staff,studio,character
+e8f2d605 fix: fucker took 4 hours to fix
+9664fe7a fix: fucker took 4 hours to fix
+9ea3ba3d feat: anilist search for anime and manga
+1b7fbd31 feat: anilist search for anime and manga
+2220481a feat: better service switcher
+502f5513 feat: better service switcher
+160f79c1 Translation update 
+2afd37f6 Translation update 
+2dfecf8d Hardcoded strings → localization files  (#58) [skip ci]
+36b3ac2e Hardcoded strings → localization files  (#58) [skip ci]
+993a1b5e [build.macos]
+b549cf6e [build.macos]
+1e022cf6 [build.all]
+ca981786 [build.all]
+5030b452 feat: removed custom http client lets see if it breaks anything
+ac8d48e1 feat: removed custom http client lets see if it breaks anything
+d739fd20 [build.apk]
+bb945fa2 [build.apk]
+b5c39989 fix: crash if repo link is invalid
+5a3d9aeb fix: crash if repo link is invalid
+cdbc7e2f fix: deepLink again
+75b3f6e0 fix: deepLink again
+0ec4adee fix: deepLink
+9161aaf3 fix: deepLink
+3f544d33 feat: deepLink
+f67f6c4b feat: deepLink
+6f1a3ade feat: change repos in extensions settings
+7993f814 feat: change repos in extensions settings
+4b13ddba [build.all] fix: simkl scheme
+f98f357c [build.all] fix: simkl scheme
+f7d00a56 feat: "all" extension on top
+9e8df85d feat: "all" extension on top
+176b5c13 feat: removed repos 👍👍👍
+6393fa64 feat: removed repos 👍👍👍
+1d6c1a44 feat: navbar change inn details screen
+b8b82b36 feat: navbar change inn details screen
+5f52229f fix: swipe to change page in details screen
+b9c57070 fix: swipe to change page in details screen
+d0dda310 fix: swipe doesn't change navbar index in details page
+29116cda fix: swipe doesn't change navbar index in details page
+f744f7f9 optimize: pref,storage manager
+f81edd91 optimize: pref,storage manager
+e14d95f9 fix: not null navbar
+52247c7e fix: not null navbar
+39458a17 fix: AnilistLogin
+9e40d680 fix: AnilistLogin
+a8b106eb [build.all]
+89378153 [build.all]
+a485394e fix: small fix 👍
+532890c1 fix: small fix 👍
+82c370df [build.all] fix some more shit
+1dec8041 [build.all] fix some more shit
+a98268b6 fix: fix some shit
+afc2ddf0 fix: fix some shit
+180aa96b [build.all] some bug fixes
+a1236e67 [build.all] some bug fixes
+d59c7d60 Hardcoded strings → localization files  (#56) 
+9624528a Hardcoded strings → localization files  (#56) 
+4dad6239 [build.all] fix: extension screen
+fb2a617d [build.all] fix: extension screen
+a3c92f53 [build.apk] fix: something
+83ae62ee [build.apk] fix: something
+30328c44 [build.all] feat: source sorting
+5bd2418b [build.all] feat: source sorting
+317099c6 [build.all] bug fixes
+88e1234b [build.all] bug fixes
+77e68746 fix:network error macos [build.macos]
+194b5698 fix:network error macos [build.macos]
+47c1785a [skip ci] chore: temp updates to download links in readme
+fa76e032 [skip ci] chore: temp updates to download links in readme
+a87bc6bc chore:added macos to download
+4b130ea0 chore:added macos to download
+14ce7932 feat: added macos build to workflow (#55) [build.macos]
+150d1242 feat: added macos build to workflow (#55) [build.macos]
+6c0ad6e3 [build.all] ui and bug fixes
+cbb5feec [build.all] ui and bug fixes
+8dadf55a [skip ci] ehe
+652205df [skip ci] ehe
+47ffbb61 [build.apk]
+fe363ef8 [build.apk]
+3ac9a724 [build.ios] lets seee again
+9f6dd3e8 [build.ios] lets seee again
+b7bdf86a [build.ios] lets seee
+f4079b84 [build.ios] lets seee
+dddb16c1 [build.ios] try catch goes brr
+202cc717 [build.ios] try catch goes brr
+a5b9eec9 [build.ios] lets see
+cd390d13 [build.ios] lets see
+18dbfe52 [build.ios] bringing the crash back
+bf375d6e [build.ios] bringing the crash back
+36910062 [build.ios] ops
+f6c227ce [build.ios] ops
+be9cadfa [build.ios] lets see
+35cbb30f [build.ios] lets see
+32df3e83 [skip ci]
+db9b9a7a [skip ci]
+124b077a [skip ci]
+03ffd4f2 [skip ci]
+b16ae613 Dartotsu thumbnail (#54) [skip ci]
+4c2af8ff Dartotsu thumbnail (#54) [skip ci]
+beb47754 chore:more translations [build.all]
+61abef06 chore:more translations [build.all]
+89546e48 Translations added
+87f3b71e Translations added
+52666777 [build.all] idr what i added in between
+cd5c15cc [build.all] idr what i added in between
+48348ae9 [build.ios] final last try
+336aacbc [build.ios] final last try
+f8ced0e0 Translation update (#51)
+37bdffd0 Translation update (#51)
+fde031e3 [build.ios] last try
+1cd894c2 [build.ios] last try
+258bf28d [build.windows] discord login fix?
+95899aad [build.windows] discord login fix?
+bdb86f2f [build.ios] ios testing
+892ecc36 [build.ios] ios testing
+268374ce [build.ios] test
+2e7dd331 [build.ios] test
+ad679a84 [build.ios] ios testing
+5fd402a0 [build.ios] ios testing
+0b84b160 Translation update [skip ci]
+0ac5fe01 Translation update [skip ci]
+1bd89452 [build.all] more subs
+221ee54d [build.all] more subs
+3ead4b38 [build.all] simkl fix yet again
+6f709175 [build.all] simkl fix yet again
+644f30ff [build.all] simkl fix and other things
+3b47d568 [build.all] simkl fix and other things
+5e8bdb0e [build.all] simkl fix, mal fix
+19de473b [build.all] simkl fix, mal fix
+515bf7c1 [build.all] simkl fix
+8369f2d0 [build.all] simkl fix
+6b903706 [build.ios] test2
+e96bf55d [build.ios] test2
+7db59a00 [build.ios] test
+211b54af [build.ios] test
+517292a9 [build.all] changes to simkl, bug fix
+8d82addc [build.all] changes to simkl, bug fix
+5c9b7571 [build.all] fuck you
+7d3be92a [build.all] fuck you
+3507074d [build.all] new pref system , linux login fix
+16334383 [build.all] new pref system , linux login fix
+dc4c6154 [build.all] chore:fixed env
+f5714c06 [build.all] chore:fixed env
+e1bec074 [build.linux]
+b7666ca9 [build.linux]
+34614571 [skip ci]
+9c319e1f [skip ci]
+b3dc9f68 [build.linux]
+300cfd3f [build.linux]
+c2c7ebab [build.apk] fix simkl android login pt2
+607fc255 [build.apk] fix simkl android login pt2
+1d3f3fa2 [build.apk] fix simkl android login
+81c2ed30 [build.apk] fix simkl android login
+ecda09d5 [build.all] initial simkl, broken storage manager for now
+8e3b9bc8 [build.all] initial simkl, broken storage manager for now
+b989f7e1 chore: added creation of .env not tested
+c6d305f3 chore: added creation of .env not tested
+6237852b [build.apk] android10 test again
+4948f01b [build.apk] android10 test again
+e2bddf1a [build.apk]
+c2aec9fd [build.apk]
+81b14ec9 potential android 10 fix [build.android]
+697b0e36 potential android 10 fix [build.android]
+c5a61086 [build.all] [Ping] linux might have some issues
+7e332dbe [build.all] [Ping] linux might have some issues
+b04888c6 [build.apk]
+4ef7985c [build.apk]
+6cafc884 [build.apk]
+494b5492 [build.apk]
+fb02444b [build.apk]
+bb2a2d5b [build.apk]
+c476eac1 [build.apk]
+eb5c29e5 [build.apk]
+0d26c7d5 [build.all] fix: android workflow
+a148b117 [build.all] fix: android workflow
+bcf535e6 [build.all]
+854cc9b4 [build.all]
+2a6d062c fix: android workflow
+56d542fe fix: android workflow
+52b52209 [build] [build.ios]
+a41069c0 [build] [build.ios]
+d2fd58ad WebView [broken for Linux] [build.all]
+12da4b20 WebView [broken for Linux] [build.all]
+2d4710f4 pref manager changes
+9b7cf02e pref manager changes
+13d63883 chore: Added nugget to windows [skip ci]
+0a2ceb3f chore: Added nugget to windows [skip ci]
+71e36731 [skip ci] chore: changed ping role
+9fe29bca [skip ci] chore: changed ping role
+bd5525b9 [build.ios] testing 2
+f877df72 [build.ios] testing 2
+ab100f8b [build.ios] testing
+48cccf7f [build.ios] testing
+66d235be [build.ios] potential ios fix who knows
+67d1caea [build.ios] potential ios fix who knows
+6bd16e24 [skip ci] added build.all
+0839da55 [skip ci] added build.all
+327583a3 fix:Linux build [build.linux] [Ping]
+744d04a9 fix:Linux build [build.linux] [Ping]
+99b311b2 Test again (#49)
+cccb759f Test again (#49)
+6631ad4e fix:looks like a final fix for embed[skip ci]
+ada1a5c7 fix:looks like a final fix for embed[skip ci]
+04e4c1e5 [build] [build.ios] [build.linux] [Ping]
+91377f51 [build] [build.ios] [build.linux] [Ping]
+34bfaffd Test (#48)
+b47ee1c8 Test (#48)
+096b1590 [skip ci] possible fix for embed
+87b04950 [skip ci] possible fix for embed
+96f5e853 Create batch_close_issues.yml (#44)
+f078e185 Create batch_close_issues.yml (#44)
+6bd9a1f9 [skip ci] more testing for embed
+9321f0b1 [skip ci] more testing for embed
+c8eb6960 another test for embed relax
+8077b5b9 another test for embed relax
+88666615 test for some embeds ignore
+3132a98c test for some embeds ignore
+13bae6b2 [build] softsubs from local media
+fb9b39b5 [build] softsubs from local media
+902fff75 [build] path fix pt6
+4863995d [build] path fix pt6
+f57d9476 [build] path fix pt5
+8c94f7fd [build] path fix pt5
+e6d691ad fix:android issue marked for review
+35bb58a6 fix:android issue marked for review
+ef8a3d6a [build] path nothing pt4
+faff2385 [build] path nothing pt4
+c6723d1b path fix pt3
+56e38bbb path fix pt3
+d167ea1d [build] path fix and custom path option
+df0c8e23 [build] path fix and custom path option
+82f155db [build] other service came back
+564b231a [build] other service came back
+bd8ee47a [skip ci] Hardcoded strings → localization files (#47)
+a8cb0f9c [skip ci] Hardcoded strings → localization files (#47)
+de1c687b [build.apk] more test pt2
+c470eb75 [build.apk] more test pt2
+3a9b6149 [build.apk] more test
+beaa42bc [build.apk] more test
+c83ada4c [build.apk] test
+1c429856 [build.apk] test
+561c2ff3 do not install
+c99baf23 do not install
+358a830a nothing
+86fc60a7 nothing
+cba3c09a [skip ci] fix: fixed the issue of no embed
+43272cb9 [skip ci] fix: fixed the issue of no embed
+92ea68d2 chore: made some changes to release and  dev workflow
+9234b3ec chore: made some changes to release and  dev workflow
+ae2fc839 [build] share log
+d4672010 [build] share log
+a9b58544 [build] player tap fix
+71ebbfcc [build] player tap fix
+2fa5b850 [build] [Ping] fix:player on android
+f8ffd598 [build] [Ping] fix:player on android
+9c05b4bd [build] Translations update (#45)
+40c19648 [build] Translations update (#45)
+44778775 [skip ci] strings fix pt1
+4a30f4da [skip ci] strings fix pt1
+638d881c strings changes pt2
+5400e388 strings changes pt2
+ffad79eb strings changes
+07e90cb5 strings changes
+0823de26 clean data if app crashes
+0293cf62 clean data if app crashes
+efdebb5f fix: black
+c284ece1 fix: black
+190cdf52 Added Reddit link (#41)
+43961c3a Added Reddit link (#41)
+11f045d1 Create FUNDING.yml (#40)[skip ci]
+69655e1d Create FUNDING.yml (#40)[skip ci]
+41ba6995 final Translations update(#38)
+980d9d03 final Translations update(#38)
+94379757 Update README.md (#39)[skip ci]
+7d207314 Update README.md (#39)[skip ci]
+d12eee48 [build] Hardcoded strings → localization files  (#36)
+8a5afa32 [build] Hardcoded strings → localization files  (#36)
+a7c5da9c fix: small player fixes
+42e3873f fix: small player fixes
+67422db5 [skip ci] Translations update (#35)
+f23b4016 [skip ci] Translations update (#35)
+c053cced [build] fix: rtl fuckery
+36f58053 [build] fix: rtl fuckery
+b285065f [build] Translations update
+2688fe55 [build] Translations update
+29c41514 [skip ci] Hardcoded strings → localization files  (#34)
+f57ec488 [skip ci] Hardcoded strings → localization files  (#34)
+d7a67499 [build] [build.ios] clean install recommended
+1b7bfb7f [build] [build.ios] clean install recommended
+180142ab [build] [build.ios]
+a34e1cd1 [build] [build.ios]
+fce0c03c feat: compact settings
+82459aa6 feat: compact settings
+7df5d24e feat(): fix stuff for timestamps
+202b1d3d feat(): fix stuff for timestamps
+72dcf355 feat(novel): novel extensions
+f4660bc9 feat(novel): novel extensions
+b32ee1e0 Merge branch 'main' of https://github.com/aayush2622/Dartotsu
+39c936b1 Merge branch 'main' of https://github.com/aayush2622/Dartotsu
+729c97c4 fix:some things
+99a35b8e fix:some things
+d32fc4e9 [build] feat(video): initial aniSkip
+1d3dc141 [build] feat(video): initial aniSkip
+92ba443e [skip ci] some changes made
+6239d8d0 [skip ci] some changes made
+634f7eb8 [skip ci] link added
+d8d5086d [skip ci] link added
+69fe6b27 chore:split apks to reduce size [build.apk]
+854ecb52 chore:split apks to reduce size [build.apk]
+f0d89758 [skip ci] chore:unused code
+5bcbbbb2 [skip ci] chore:unused code
+fe33b7cf [build] fix(home): fix empty list
+7a42bf87 [build] fix(home): fix empty list
+72f7d31a [build] fix(player): fucking hell its fixed
+998aa35c [build] fix(player): fucking hell its fixed
+c1ecb75d [skip ci] chore:update readme.md
+34dc7df3 [skip ci] chore:update readme.md
+042486ed fix: dunno
+2f7084bf fix: dunno
+a5a9cbd8 [build] okay
+b2888868 [build] okay
+77f29359 Translations update
+9388957c Translations update
+914d3ca0 [build] feat: temporary player PT 2
+aa827e76 [build] feat: temporary player PT 2
+bc9efd39 [build] feat: temporary player
+80c95b47 [build] feat: temporary player
+0672b1d1 [build.windows] [clean] let's do it
+53f9fb53 [build.windows] [clean] let's do it
+d379bdda [skip ci] fix:windows build
+1effce74 [skip ci] fix:windows build
+5720ccec don't worry this will work [build.windows] [clean]
+b8781003 don't worry this will work [build.windows] [clean]
+4f39112c I forgot it was pwsh not bash [clean] [build.windows]
+7611ca6f I forgot it was pwsh not bash [clean] [build.windows]
+d3b20e26 ignore for sometime teseting phase [build.windows] [clean]
+fb67b928 ignore for sometime teseting phase [build.windows] [clean]
+a6829147 [build]
+8d94c041 [build]
+95246830 Merge remote-tracking branch 'origin/main'
+e99f82c1 Merge remote-tracking branch 'origin/main'
+c080717b feat(manga): adaptors
+9d9999a6 feat(manga): adaptors
+24258430 [skip ci] chore: modified files for windwos installer
+5338e8d2 [skip ci] chore: modified files for windwos installer
+16e0267a feat(anime): continue episode card
+a0816ebf feat(anime): continue episode card
+2de81bb5 feat(player): save progress
+d9fe75a4 feat(player): save progress
+32b9f376 fix: app
+84ba1a4b fix: app
+14b0b47d Merge remote-tracking branch 'origin/main'
+806fd639 Merge remote-tracking branch 'origin/main'
+6f6549f7 app wont build for now
+161f8b2a app wont build for now
+263a27ea [skip ci] chore:Update README.md (#30)
+cabdc512 [skip ci] chore:Update README.md (#30)
+19b56c65 Improved Extension Related Issue Handling (#29)
+ab1f61ca Improved Extension Related Issue Handling (#29)
+d0c44138 Merge remote-tracking branch 'origin/main'
+541598f6 Merge remote-tracking branch 'origin/main'
+9f472359 [skip ci]
+1350979c [skip ci]
+9de01305 [skip ci]
+7dfe258e [skip ci]
+46d9af93 [skip ci]
+c4436370 [skip ci]
+fa629218 Merge branch 'main' of https://github.com/aayush2622/Dartotsu
+2e500301 Merge branch 'main' of https://github.com/aayush2622/Dartotsu
+58e7122a [skip ci]
+a0e61c82 [skip ci]
+b76cc84a feat: keybindings
+19162619 feat: keybindings
+6cd02db1 chore: Hardcoded strings → localization files 
+6a8d6cfe chore: Hardcoded strings → localization files 
+2bc0519a fix: something
+f93d8faf fix: something
+d3865929 [build] fix :added cursor hides after 3 seconds when in player 
+c3cec940 [build] fix :added cursor hides after 3 seconds when in player 
+af48048d [build] fix: sound and brightness
+f0670a00 [build] fix: sound and brightness
+c0cfa629 [build] fix: unfuck android
+b0af5d35 [build] fix: unfuck android
+cae4a0e9 [build] fix(player): resizeMode
+1e77283d [build] fix(player): resizeMode
+4281cda8 [build] feat(player): volume and brightness switcher
+2da86243 [build] feat(player): volume and brightness switcher
+15feb3eb [build] fix: something
+b0811597 [build] fix: something
+92a2b4a2 fix:android app [build]
+55b7f129 fix:android app [build]
+784735d9 fix: android maybe
+613f1e0a fix: android maybe
+db13bc83 [build] fix:upgraded flutter version for workflow
+605f3bb0 [build] fix:upgraded flutter version for workflow
+5b847544 [build] feat(Anime): initial player release (expect bugs)
+9381ac20 [build] feat(Anime): initial player release (expect bugs)
+fb7469ef Merge remote-tracking branch 'origin/main'
+9642ced2 Merge remote-tracking branch 'origin/main'
+37b047ed Update extension-issue-handling.yml (#21)
+6bbddd3e Update extension-issue-handling.yml (#21)
+cc50ed35 [skip ci ] fix:minor fix in workflow
+1a100c7b [skip ci ] fix:minor fix in workflow
+2dd6e4bf [build.ios] test build for ios package
+6f12fcab [build.ios] test build for ios package
+a92f0b95 Ios package building added [build.ios]
+1ef26f84 Ios package building added [build.ios]
+5e4d8f29 [skip ci] Automatically Close Issues Related to Extensions and Repo Availability (#18)
+2a5856c0 [skip ci] Automatically Close Issues Related to Extensions and Repo Availability (#18)
+3002a6a3 chore: update mangayomi stuff
+6be0a279 chore: update mangayomi stuff
+ae201d7d [build]
+9042ca60 [build]
+6f34c518 feat: hide private media
+1bc7b20f feat: hide private media
+8a835e33 feat: hidden media section
+acf9ac63 feat: hidden media section
+8e8ce76e [skip ci]fix: more settings
+f54f1e98 [skip ci]fix: more settings
+4c46d062 fix: service not switching
+9104e692 fix: service not switching
+9bfb1bf6 feat: increased settings hitbox
+03b08f5b feat: increased settings hitbox
+dc889399 [skip ci] chore: dependency update
+3e9bffff [skip ci] chore: dependency update
+190af5a4 feat: Update workflow to clear and regenerate changelog for each release (#15)
+3342fb43 feat: Update workflow to clear and regenerate changelog for each release (#15)
+d883ecd7 ignore [skip ci]
+56797093 ignore [skip ci]
+555eb193 disaster averted [build.linux]
+c4a4408a disaster averted [build.linux]
+522d6d22 let's see [build.linux]
+dc88ebde let's see [build.linux]
+d48f375e fix: macos build
+0da7544c fix: macos build
+39a24745 Merge branch 'main' of https://github.com/aayush2622/Dartotsu [noPing]
+029137f4 Merge branch 'main' of https://github.com/aayush2622/Dartotsu [noPing]
+3c9ca0f2 feat: app sign [noPing]
+788e35fc feat: app sign [noPing]
+907feac9 fix: Hardcoded strings → localization files (#14)
+b01ab2a2 fix: Hardcoded strings → localization files (#14)
+f52f66b3 [skip ci]
+0b25747e [skip ci]
+f7d17746 Merge remote-tracking branch 'origin/main'
+87bfc97f Merge remote-tracking branch 'origin/main'
+9dccdadb [skip ci] feat: l10n
+88dc2cdb [skip ci] feat: l10n
+6af08f67 [skip ci] Updated discord and tg links from all files (#12)
+8f7743c4 [skip ci] Updated discord and tg links from all files (#12)
+d849b143 [build.apk] build bitch
+c1c68247 [build.apk] build bitch
+f80f26c7 Merge remote-tracking branch 'origin/main'
+9da791e3 Merge remote-tracking branch 'origin/main'
+78320a6c [build.apk] icon fix
+686f49e1 [build.apk] icon fix
+59fe3bba [skip ci] Update latest release link (#10)
+577769ac [skip ci] Update latest release link (#10)
+a75d6dac [skip ci] fuck you codefactor
+6d0cfe7b [skip ci] fuck you codefactor
+cb23811e test everything now [noPing] [build] [build.linux]
+311fa4af test everything now [noPing] [build] [build.linux]
+8575d96b [build.linux] bear with me this is last eveything is fixed now hopefully
+6b7d8eb2 [build.linux] bear with me this is last eveything is fixed now hopefully
+b7946c04 added flutter cache for windows [noPing]
+65d7780d added flutter cache for windows [noPing]
+1a88cb31 fix: LInux build hopefully also testing if ping works sorry [build.linux]
+1c8174f4 fix: LInux build hopefully also testing if ping works sorry [build.linux]
+fb393daa [noPing] fix:something
+3cbd25fc [noPing] fix:something
+ac40a8d7 feat:Added build cached and custom build improved [noPing] [build] [build.linux]
+a8e0028f feat:Added build cached and custom build improved [noPing] [build] [build.linux]
+1145863b [noPing] [build.apk] fix: something
+4a50127b [noPing] [build.apk] fix: something
+7660d716 [noPing] [build.apk] fix: popup
+f6c8cd86 [noPing] [build.apk] fix: popup
+e64c2769 [noPing] [build.apk] feat: mal login (android not tested)
+28770848 [noPing] [build.apk] feat: mal login (android not tested)
+e58b5121 [noPing] here
+cc569c8a [noPing] here
+fefe6194 test for build times [build.apk]
+a05b94dd test for build times [build.apk]
+114f8bfc [skip CI] Added Assamese To Language.dart (#9)
+86cd6349 [skip CI] Added Assamese To Language.dart (#9)
+43eb648a [build.apk] [build.windows] [noPing] feat: calendar fix for anilist
+2bb2df40 [build.apk] [build.windows] [noPing] feat: calendar fix for anilist
+bc029b2d lag
+03aa1a66 lag
+f546b772 fix: null source
+b9704801 fix: null source
+867d9ccc [build.apk] [build.windows] feat: find the update
+728aa2e1 [build.apk] [build.windows] feat: find the update
+e4b77507 changed imports [noPing] [build.apk] [build.windows]
+33415f65 changed imports [noPing] [build.apk] [build.windows]
+40669a01 [noPing] [build.apk] [build.windows] just removed a file
+fa180715 [noPing] [build.apk] [build.windows] just removed a file
+d563513b Merge branch 'main' of https://github.com/aayush2622/dantotsu-pc
+bd27446b Merge branch 'main' of https://github.com/aayush2622/dantotsu-pc
+4e892de4 feat:added noping cutombuild [noPing] [build.apk] [build.windows]
+110ee120 feat:added noping cutombuild [noPing] [build.apk] [build.windows]
+4f816412 ok no new commit for long time now hehe
+2512bff6 ok no new commit for long time now hehe
+cd524ee1 Update report_issue.yml (#7)
+19538631 Update report_issue.yml (#7)
+ef6e03b1 feat: test
+d8a399d1 feat: test
+c041236c Merge remote-tracking branch 'origin/main'
+9aba7d80 Merge remote-tracking branch 'origin/main'
+183030be feat: some shit
+05f84d34 feat: some shit
+d11d7ad0 Update README.md (#6)
+2373b47e Update README.md (#6)
+5d0bff3d feat(readme): Added another template for question/queries and few readme changes (#5)
+f76968fa feat(readme): Added another template for question/queries and few readme changes (#5)
+40b6def4 Fix:Workflow added max commit count
+f203132f Fix:Workflow added max commit count
+f19ae1d6 Merge pull request #3 from itsmechinmoy/main
+1e8c89ba Merge pull request #3 from itsmechinmoy/main
+4bf59bd0 Update README.md
+7afc1b8e Update README.md
+793020ad Update README.md
+d4fd6f64 Update README.md
+ff5a6752 Update README.md
+68b38a03 Update README.md
+08c52c63 Update README.md
+45e6b4eb Update README.md
+167d594a Update README.md
+b7b2f6eb Update README.md
+6300824b Update README.md
+e7534c2e Update README.md
+94ba613d Update README.md
+d0438197 Update README.md
+ab38a698 Update README.md
+c89dd014 Update README.md
+bc6013a0 Update config.yml
+6a3a8ae1 Update config.yml
+e7195eb7 Update README.md
+66943cf9 Update README.md
+7e1a7c4e Update pr_greetings.yml
+8591ae54 Update pr_greetings.yml
+8e2b6722 Update feature_greetings.yml
+9575c7ef Update feature_greetings.yml
+619a4cfe Update bug_greetings.yml
+4d458a2d Update bug_greetings.yml
+8637da5b Update README.md
+fd8c56c5 Update README.md
+0b7b06dc Update pr_greetings.yml
+8f808c4d Update pr_greetings.yml
+498f9e02 Update bug_greetings.yml
+8998d1d4 Update bug_greetings.yml
+617aad4d Update feature_greetings.yml
+22b9dc6c Update feature_greetings.yml
+88b45996 Update feature_greetings.yml
+c13dc1ed Update feature_greetings.yml
+587334c3 Update feature_greetings.yml
+d6b4e216 Update feature_greetings.yml
+41cc1f06 Update bug_greetings.yml
+c06f00b9 Update bug_greetings.yml
+e3ade4f5 Update request_feature.yml
+43f2dc2e Update request_feature.yml
+3a4c004e Update report_issue.yml
+9276da22 Update report_issue.yml
+50bdf2ea Update bug_greetings.yml
+e27d6377 Update bug_greetings.yml
+652851c8 Create pr_greetings.yml
+a0e0cac6 Create pr_greetings.yml
+9780ab3f Create feature_greetings.yml
+e1291e7b Create feature_greetings.yml
+7a4c2fa9 Create bug_greetings.yml
+ac52003e Create bug_greetings.yml
+e27f2c63 Create request_feature.yml
+d9362838 Create request_feature.yml
+646fe486 Create report_issue.yml
+1519d4d8 Create report_issue.yml
+f856c714 Create config.yml
+f9a220cb Create config.yml
+01b4a108 Update README.md
+3b94fa0e Update README.md
+73247bbc feat: Dartotsu is real
+df9e55e7 feat: Dartotsu is real
+fe7987db feat: something
+8e1bb537 feat: something
+e311d9a7 feat: cache episodeList
+fa0da837 feat: cache episodeList
+3c8416f3 feat: progress bar in episode (without player cant use tho)
+d5a03d77 feat: progress bar in episode (without player cant use tho)
+6e90fa3e feat: progress bar in rpc
+caa8f88d feat: progress bar in rpc
+543e3d77 feat: get media id from different sources (idk where to use it for now)
+af64abe5 feat: get media id from different sources (idk where to use it for now)
+ff0738d3 feat: save media info is its already loaded
+1ff040e6 feat: save media info is its already loaded
+ed33d682 Merge pull request #2 from Dawn-used-yeet/patch-1
+ad744f6b Merge pull request #2 from Dawn-used-yeet/patch-1
+64f4550e Update README.md
+9f7b57f3 Update README.md
+29e25a97 Update README.md
+03a9e14d Update README.md
+af8c1806 fix:typo in import
+5a8f6883 fix:typo in import
+2295fc66 why we need 2 tabs file to do the same shit
+f21df8fd why we need 2 tabs file to do the same shit
+0b007e51 feat: other shit
+00ec5b68 feat: other shit
+f51b8abe feat: calendar yee
+12b813d6 feat: calendar yee
+77c1a44f changed the default color
+2d3bb326 changed the default color
+d276ed2e half baked code for calender
+141b065d half baked code for calender
+9f4e1f50 feat: calendar query
+1ee624c6 feat: calendar query
+a2675568 wip: episode adaptor
+b0a16d05 wip: episode adaptor
+94ad9222 wip: episode adaptor
+471467c3 wip: episode adaptor
+8e87a51f Merge remote-tracking branch 'origin/main'
+5853de14 Merge remote-tracking branch 'origin/main'
+4b874496 fix: scroll issue
+ccabe8b0 fix: scroll issue
+b70162d8 modified release workflow to post download link(only works when repo is public)
+c70365f7 modified release workflow to post download link(only works when repo is public)
+77fdbc65 Merge remote-tracking branch 'origin/main'
+ac3a392b Merge remote-tracking branch 'origin/main'
+7220659a here
+c1742010 here
+8aa36966 here
+4560cf28 here
+818998d6 test
+270cb651 test
+1e09c6ff Update README.md
+4f0cf335 Update README.md
+327b3069 small fixes
+25f77f77 small fixes
+e2ab15b1 more more stuff
+d4e8a0cd more more stuff
+ec2690ab more stuff
+0ec289e6 more stuff
+3a1630fc Merge remote-tracking branch 'origin/main'
+a6a8ca15 Merge remote-tracking branch 'origin/main'
+d2114cd3 stuff
+aadaa7fb stuff
+1ce42b5c let's see if it worked
+92c4ef0c let's see if it worked
+f2849a67 Okay as accepted
+443e16c0 Okay as accepted
+76bae689 let's see
+220a08f3 let's see
+c700c0cd last try for ios build
+3b7fa637 last try for ios build
+b9cfdf3a test 3 for windows zip
+8b61e27c test 3 for windows zip
+446dc8d5 test 2 for windows zip
+ffb2f9f2 test 2 for windows zip
+4fecee8f windows zip upload test
+50612da7 windows zip upload test
+39e6e2d4 and here it goes
+c698a4ab and here it goes
+03298fdd Just a normal thing to test on
+d4af1766 Just a normal thing to test on
+b1fae7ae Staff Screen was added did not added media widget as no data was there.
+8ec9c4f4 Staff Screen was added did not added media widget as no data was there.
+2e6e7092 optimized an already optimized code which was previously an optimized version of an already optimized code which was already an optimized version of an optimized code
+8a05eee4 optimized an already optimized code which was previously an optimized version of an already optimized code which was already an optimized version of an optimized code
+3541e081 paging support, extension settings
+5ea06eac paging support, extension settings
+ff80f849 time and tides waits for no man (adjust the styling according to needs)
+7f2c0d5c time and tides waits for no man (adjust the styling according to needs)
+50832d87 some changes later
+53d4ecd9 some changes later
+76bbea70 Description is null everywhere check if the query is fetching it or not
+d91b9b54 Description is null everywhere check if the query is fetching it or not
+5eb52776 Basic character Screen added
+06aac14f Basic character Screen added
+b2a75604 test loophole start igonore.
+ad623bbf test loophole start igonore.
+45ca7327 you know why I did it
+373f0396 you know why I did it
+453805c4 feat: fixed telegram Links
+a0d74474 feat: fixed telegram Links
+e0633715 something idr
+d5fc8b4c something idr
+fda22d5f setup windows upload
+43d6cdaf setup windows upload
+6b482b93 added java 17 to wrokflow
+e36dfa35 added java 17 to wrokflow
+73ea9c33 Merge remote-tracking branch 'origin/main'
+f5ff0a42 Merge remote-tracking branch 'origin/main'
+6c114e90 over to you
+3f7d2961 over to you
+6b1a0069 feat(android): storage permission
+9cdc596f feat(android): storage permission
+42e39f7f foreshadowing of AnimeList and MangaList
+29e64354 foreshadowing of AnimeList and MangaList
+bbdcf8f9 semi fix android build
+d6ef4ebc semi fix android build
+43871f3e semi fix android build
+326bb281 semi fix android build
+bd4591f4 Fix: Some Cosmetics
+43c8ef44 Fix: Some Cosmetics
+004faffd Feat: Refactored the code
+b0ecc800 Feat: Refactored the code
+26b3c8cd Feat: Following Users added
+dda2d897 Feat: Following Users added
+fcbe060e padding fix
+6f15bb76 padding fix
+5bd8afa1 Feat: Synonyms added
+0f0f1976 Feat: Synonyms added
+a874d56d Feat : added staff section poor code I Know
+5e9f1f5a Feat : added staff section poor code I Know
+fef0063b Fix : Fixed the theme Problem
+f0085060 Fix : Fixed the theme Problem
+ece58980 removed unused package
+7cd8b973 removed unused package
+0cf49440 added Characters now need to make characts screen
+4493842a added Characters now need to make characts screen
+e6d4162f rollback
+20f76390 rollback
+b5cf9367 Fix:move the widgets inside the column for theme
+942987c7 Fix:move the widgets inside the column for theme
+0a7b93b6 fix
+79fa92f7 fix
+65401cc6 Clicking on Relation and Recommended causing errors - I will build Character and Staff Now
+cbbb3b59 Clicking on Relation and Recommended causing errors - I will build Character and Staff Now
+200e11ab Faulty closed (#1)
+ac0c4be3 Faulty closed (#1)
+c2b3f358 here
+2ae6ac17 here
+7b675ae7 more
+5dc4d5f5 more
+e49a5c7c getting somewhere
+b76ff9cd getting somewhere
+b1c01ad6 Test
+90838b56 Test
+71ec1eeb test was sucessfull
+76527034 test was sucessfull
+b0ed50fe test1
+a0630260 test1
+f17e91a6 lol
+6e1db2a3 lol
+d20333fd let's see
+ec4bfb54 let's see
+8b308f55 lets'go
+9b306e4b lets'go
+e0bdc3dc hahahaha
+1182e4a8 hahahaha
+b62b207e lol
+a4db90db lol
+3e38a3be pray
+88c5140a pray
+164971f5 interesting
+8630f24c interesting
+f4fe158a last try for today
+be76446a last try for today
+7465ea97 justice
+233d3ed1 justice
+62eb0ecd trial
+a4cba7c0 trial
+78fdff33 man
+37d156ed man
+4dbaa2e1 hmm
+916241d4 hmm
+01510555 another testing
+b731aa27 another testing
+88009862 telegram testing
+0e9805be telegram testing
+7478a7c1 test
+b9145116 test
+8ee6e903 Merge branch 'main' of https://github.com/aayush2622/dantotsu-pc
+42f11a3a Merge branch 'main' of https://github.com/aayush2622/dantotsu-pc
+37e447e9 inveted comma
+f92496fb inveted comma
+04d50d4a Update dart.yml
+6ee7c0bf Update dart.yml
+ba3d06bb interesting
+39931ed4 interesting
+44b21a04 I think so the name one counts better
+ff8f0405 I think so the name one counts better
+52bd17f2 HMM
+8aec84bf HMM
+03608957 hmm
+6df651f6 hmm
+f7e41ee2 fuck you
+bb97cf30 fuck you
+0ea181fc haha found it
+575055c8 haha found it
+ae5056a2 silly
+6465cc00 silly
+3865c0f1 nah
+e8a56398 nah
+0168e80d oaky or not
+08df62d3 oaky or not
+3d3905b3 hmm
+ddb362a9 hmm
+bb342260 ahhaha
+77d2bc91 ahhaha
+4ca31444 another just
+474e6880 another just
+9fc9c6ef another one
+b18fe67b another one
+31bac90e hmm
+7f578391 hmm
+a860dee8 hahahahahaha
+3b3e76c5 hahahahahaha
+1dee5378 hah
+ca4a2188 hah
+51da9e4f somethig exciting I know it will fail
+6d11566c somethig exciting I know it will fail
+aca489bb this is the thing
+d8fddc02 this is the thing
+b6975943 .
+bbfa73a0 .
+c0beb0c7 push because why not (everything in complete rn don't touch anything)
+68dc0d98 push because why not (everything in complete rn don't touch anything)
+daf7720f now practicall fixed just nedd an macos user to check for ios and macos
+0e83320e now practicall fixed just nedd an macos user to check for ios and macos
+5db291c5 It should work
+e85f2486 It should work
+bb45ca50 Merge branch 'main' of https://github.com/aayush2622/dantotsu-pc
+00ce7d02 Merge branch 'main' of https://github.com/aayush2622/dantotsu-pc
+c8dda1ca pray 🙏
+c25c3892 pray 🙏
+b6bf32d6 Update README.md
+beeca2b4 Update README.md
+d1fdeb10 😭😒
+fc21d278 😭😒
+5a726a82 hopefully last hmm
+d0b8b29e hopefully last hmm
+e686b61c hmm
+dcef2129 hmm
+81ec051e testing
+35fb44ca testing
+6a13aecb just some changes
+4938c699 just some changes
+3e020594 0.001% confidence
+f7b8a9e5 0.001% confidence
+29d9ba24 0.1 % confidence
+b638aa4f 0.1 % confidence
+8f1ab01b 0 confidence
+53688b8b 0 confidence
+468b44b0 hmm
+24f94319 hmm
+d3c2d2bc Merge remote-tracking branch 'origin/main'
+2279705e Merge remote-tracking branch 'origin/main'
+e6e2a3e5 fixes here and there
+10810570 fixes here and there
+5972ca00 this is another test
+345ebf9d this is another test
+832aed33 agian this is anohter test
+1c4e4817 agian this is anohter test
+4e57db0b anime info page created and more changes done a extra widget added InfoWidget more changes will be done
+297bd4e3 anime info page created and more changes done a extra widget added InfoWidget more changes will be done
+e8739cd3 anime info page created and just added the bare minimum UI
+e2f43d4f anime info page created and just added the bare minimum UI
+74da6157 last test
+d40534d8 last test
+6db5e6cc test3
+c910bf97 test3
+b0c2e326 test2
+e648979b test2
+70641aeb test
+8f57b7d2 test
+e96a3e46 Fixed backend lets goo
+d0f9f4e8 Fixed backend lets goo
+e2dadb11 semi fixed backend
+47381ab1 semi fixed backend
+b7af0b08 Anime and Manga page pt2 (broken backend)
+c6e7198d Anime and Manga page pt2 (broken backend)
+e3151ab1 settings page
+110f7844 settings page
+8cdd7343 login added
+5e62b873 login added
+fb8dba44 comments
+eba0f0a9 comments
+85ab06e0 2nd push
+def5ce1d 2nd push
+1a3cc20f initial push
+264febb5 initial push
+c188c360 Initial commit
+3cc7ad03 Initial commit

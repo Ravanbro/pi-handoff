@@ -1,0 +1,69 @@
+=====ISSUE 7037: bug(YouTube): Bottom navigation bar fails to reappear on scroll up
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.7.0
+
+### Bug description
+
+**Subject: Bug(YouTube):** Bottom navigation bar fails to reappear on scroll up after 6–8 minutes of usage
+Hi Morphe Team,
+I am facing a persistent UI bug in YouTube Morphe related to the auto-hiding bottom navigation bar.
+Bug Description:
+After using the app normally for about 6 to 8 minutes, scrolling down hides the bottom navigation bar as expected, but scrolling back up does not bring it back. The navigation bar stays completely hidden until I force-close and restart the app.
+Steps to Reproduce:
+1. Open YouTube Morphe and browse or watch content normally for 6–8 minutes.
+2. Scroll down on the Home feed so the bottom navigation bar auto-hides.
+3. Scroll back up to bring the navigation bar back.
+Expected Behavior:
+The bottom navigation bar should smoothly reappear when scrolling up.
+Actual Behavior:
+The bottom navigation bar remains permanently hidden for the rest of the session, cutting off access to Subscriptions, Shorts, and Library tabs.
+Device & App Details:
+• YouTube Morphe Version: v21.35.448
+• Morphe Patches Version: v2.7
+• Device Model: iQOO 15
+• Android Version: Android 17
+• System Navigation Mode: 3-button navigation
+Thanks for your hard work on the project!
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2376" alt="Screenshot_20261225_002238" src="https://github.com/user-attachments/assets/d3208cdb-5a7b-4e73-8c52-f3d8ac4ee022" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: <!-- morphe-triage:version-close -->
+
+Please include the patches version as shown in YouTube > Settings > Morphe > About
+
+Once this is fixed, edit this issue with the new versions and it will be reopened automatically. Please do not open a new issue for this bug.
+---
+[0xrxL]: @Prakhar4826 Use this local source to patch the app: https://github.com/MorpheApp/morphe-patches/actions/runs/51663688166/artifacts/17800268212
+---
+[Prakhar4826]: @0xrxL I downloaded and tried your custom version(patch). And it only solves 65% of the problem. Now the wait time has increased from 6-8min to 25-30min, but after 25-30min this issue comes again—the navigation bar disappers and doesn't comes back until you restart the app.
+_(Note: Just wanted to confirm if that artifact link already included your second commit f557323, or if I should test a newer build?)_
+---
+[0xrxL]: > [@0xrxL](https://github.com/0xrxL) I downloaded and tried your custom version(patch). And it only solves 65% of the problem. Now the wait time has increased from 6-8min to 25-30min, but after 25-30min this issue comes again—the navigation bar disappers and doesn't comes back until you restart the app. _(Note: Just wanted to confirm if that artifact link already included your second commit [f557323](https://github.com/MorpheApp/morphe-patches/commit/f557323ec6128534eb678c748e1c90a3f09b5fd9), or if I should test a newer build?)_
+
+Post the logs exported after you reproduced the issue.

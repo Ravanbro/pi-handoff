@@ -1,0 +1,47 @@
+=====ISSUE 6990: bug(YouTube): Play Protect certification error on rooted install
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.7.0
+
+### Bug description
+
+For the first few hours of using Morphe on a rooted android vm (droidloom) with kitsune magisk to install it over an install of the regular youtube app, the app fails to work and shows this error. This error persists even after the device was manually registered and the play services data was cleared and so far the only way i noticed to fixed this is to backport the play protect hiding patch used in the gmscore version of Morphe
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="3147" height="2283" alt="image" src="https://github.com/user-attachments/assets/1551a523-0e3f-49c9-9041-d704bcc25362" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: This issue may be a duplicate of an existing issue:
+
+- #2932
+
+If it is, please close this issue and add a 👍 to the existing issue instead.
+---
+[github-actions]: <!-- morphe-triage:version-close -->
+
+You are using outdated patches
+
+Once this is fixed, edit this issue with the new versions and it will be reopened automatically. Please do not open a new issue for this bug.

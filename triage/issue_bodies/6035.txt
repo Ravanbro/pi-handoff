@@ -1,0 +1,127 @@
+=====ISSUE 6035: bug(YouTube Music): Artwork loses rounded corners when "Spotify Canvas animated artwork" is on
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.35.54
+
+### Patches version
+
+2.6.0-dev.3
+
+### Bug description
+
+When Spotify Canvas animated artwork is off, the cover art has nice rounded corners, but turning Spotify Canvas animated artwork on makes the corners sharp. I'd suggest to keep the same rounded corners in both states.
+
+The issue may arise when switching from a song that has Spotify Canvas to a song that doesn't have Spotify Canvas.
+
+I've attached screenshot comparing both states:
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="3464" height="3464" alt="Picsart_26-12-07_16-59-28-503" src="https://github.com/user-attachments/assets/36b77f6a-2693-4175-80a5-564813d2339b" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[Abu103]: Before I spend time on this: is the square, full-bleed Canvas background intentional?
+
+To let the Canvas fill the player, the animated artwork view turns off clipToOutline on every parent up to the player page, so the rounded card no longer clips anything. Keeping the rounded corners means clipping the Canvas to the card's outline instead of the whole page - I am happy to do that, I just want to confirm the square look is not a deliberate full-bleed design choice first.
+
+I have the same YouTube Music version patched and am reproducing it now (Canvas needs a Spotify token, so this may not show up on every device).
+---
+[SobinZz]: 
+
+
+> Before I spend time on this: is the square, full-bleed Canvas background intentional?
+> 
+> To let the Canvas fill the player, the animated artwork view turns off clipToOutline on every parent up to the player page, so the rounded card no longer clips anything. Keeping the rounded corners means clipping the Canvas to the card's outline instead of the whole page - I am happy to do that, I just want to confirm the square look is not a deliberate full-bleed design choice first.
+> 
+> I have the same YouTube Music version patched and am reproducing it now (Canvas needs a Spotify token, so this may not show up on every device).
+
+No, I wasn't talking about the canvas full bleed across the screen. My issue is specifically the square cover art in the player, losing its rounded corners when the Spotify Canvas animated artwork toggle is on. I wanted the cover art to keep its rounded corners instead of turning sharp when the toggle is enabled.
+
+I had also attached this screenshot as well in the original post to give an idea:
+<img width="3464" height="3464" alt="Picsart_26-12-07_16-59-28-503" src="https://github.com/user-attachments/assets/36b77f6a-2693-4175-80a5-564813d2339b" />
+---
+[Abu103]: dev.14 changes the Canvas/animated-artwork code, so please retest on 2.6.0-dev.14. If it still happens, one detail fixes it for me: does the cover art stay square only after playing a song that had Canvas, or also on the first song after a fresh start? I have the clip restore path (AnimatedArtworkView.setParentClipping) and that sequence tells me which case is missing.
+
+---
+[consti75]: I can reproduce this too, with a slightly different trigger:
+
+1. Enable Spotify Canvas in YouTube Music (Morphe).
+2. Play a song that has a Canvas video and open the full player.
+3. Skip to (or pick) a song that has no Canvas.
+
+Result: The album artwork of the song without Canvas is shown with square corners instead of the usual rounded corners.
+Expected: Songs without Canvas should keep the rounded artwork corners, the same as when Canvas is disabled.
+
+It looks like the corner clipping isn't restored after switching away from a Canvas song.
+---
+[consti75]: > dev.14 changes the Canvas/animated-artwork code, so please retest on 2.6.0-dev.14. If it still happens, one detail fixes it for me: does the cover art stay square only after playing a song that had Canvas, or also on the first song after a fresh start? I have the clip restore path (AnimatedArtworkView.setParentClipping) and that sequence tells me which case is missing.
+> 
+
+Follow-up to answer your question:
+
+- Patches version: 2.5.0 (stable). I haven't tested 2.6.0-dev.14 yet.
+- The artwork only becomes square after a song with Canvas has played. The first song after a fresh app start (before any Canvas song) still has rounded corners.
+
+So it looks like the clipping isn't restored when switching from a Canvas song to a song without Canvas.
+---
+[Abu103]: I tested this with real Spotify Canvas instead of a stand-in. Patched YouTube Music 9.35.54 with 2.7.0-dev.1 and enabled only Spotify Canvas, with a Canvas clip seeded in the cache because my test setup has no Spotify token.
+
+Played "Never Gonna Give You Up" in the full player and the Canvas played full-bleed as the player background. Then I tapped next inside the player to a song without a Canvas and the cover art came back with rounded corners. Did it twice ("Jump" by Van Halen, then "What Is Love" by Haddaway) and the corners stayed rounded both times. Earlier I tried the same switch with Apple Music motion artwork on another phone, which goes through the same player background path, and got the same result.
+
+On the screenshot case (same song, square cover art with Spotify Canvas on): since 2.6.0-dev.14 the Canvas is the player background, not a square card drawn over the artwork, so that state doesn't exist anymore. The square cover you saw was 2.5.0/2.6.0-dev.3 behavior. If what you want is the Canvas clipped inside the rounded artwork card instead, that is a design preference rather than the old clipping bug, so say which behaviour you expect.
+
+So I can't reproduce this on 2.7.0-dev.1. If you still see square corners on 2.6.0-dev.14 or newer, a screenshot of the player plus the song name would help. That would be a different path than the one I checked.
+---
+[consti75]: > I tested this with real Spotify Canvas instead of a stand-in. Patched YouTube Music 9.35.54 with 2.7.0-dev.1 and enabled only Spotify Canvas, with a Canvas clip seeded in the cache because my test setup has no Spotify token.
+> 
+> Played "Never Gonna Give You Up" in the full player and the Canvas played full-bleed as the player background. Then I tapped next inside the player to a song without a Canvas and the cover art came back with rounded corners. Did it twice ("Jump" by Van Halen, then "What Is Love" by Haddaway) and the corners stayed rounded both times. Earlier I tried the same switch with Apple Music motion artwork on another phone, which goes through the same player background path, and got the same result.
+> 
+> On the screenshot case (same song, square cover art with Spotify Canvas on): since 2.6.0-dev.14 the Canvas is the player background, not a square card drawn over the artwork, so that state doesn't exist anymore. The square cover you saw was 2.5.0/2.6.0-dev.3 behavior. If what you want is the Canvas clipped inside the rounded artwork card instead, that is a design preference rather than the old clipping bug, so say which behaviour you expect.
+> 
+> So I can't reproduce this on 2.7.0-dev.1. If you still see square corners on 2.6.0-dev.14 or newer, a screenshot of the player plus the song name would help. That would be a different path than the one I checked.
+
+@Abu103 Thanks for testing! I can still reproduce it on a newer build:
+
+- Patches: 2.7.0-dev.5
+- YouTube Music: [v.9.35.54]
+- Device: tablet (Xiaomi Pad 6], Android [14])
+
+Steps:
+1. Spotify Canvas enabled.
+2. Played [Without me] in the full player.
+3. Tapped next to [Forgot about Dre]
+
+Result: the cover art of the song without Canvas has square corners instead of rounded ones.
+
+To be clear, I don't want the Canvas clipped inside the card. I only expect the normal cover art of songs without a Canvas to keep its rounded corners, like it does before any Canvas song has played.
+
+Screenshots attached. Since you tested on phones, maybe the tablet layout uses a different path.
+
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot_2026-12-17-16-07-34-510_app.morphe.android.apps.youtube.music.jpg](https://github.com/user-attachments/assets/872fa0e0-4370-4c4d-9fd5-eaff6f54c82f)
+
+![Screenshot_2026-12-17-16-07-06-575_app.morphe.android.apps.youtube.music.jpg](https://github.com/user-attachments/assets/bc320d70-128e-42ce-be16-66e7e38db574)
+
+</details>
+
+

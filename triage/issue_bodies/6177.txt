@@ -1,0 +1,134 @@
+=====ISSUE 6177: bug(YouTube): AiSList reporting fails on all videos
+BODY:
+### App
+
+YouTube
+
+### App version
+
+21.35.448
+
+### Patches version
+
+2.6.0-dev.7
+
+### Bug description
+
+I can play these videos but not for reporting
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="858" alt="Screenshot_20261210-014744" src="https://github.com/user-attachments/assets/bfbd4070-8de2-40c5-bea5-a760a85b8b4c" />
+
+</details>
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="1629" alt="Screenshot_20261210-081447" src="https://github.com/user-attachments/assets/938371b9-d4fc-4d4c-8302-e6fcd4191481" />
+
+</details>
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[github-actions]: This issue may be a duplicate of an existing issue:
+
+- #3018
+
+If it is, please close this issue and add a 👍 to the existing issue instead.
+---
+[github-actions]: <!-- morphe-triage:version-close -->
+
+The patches version 2.10.2 does not exist. Please include the patches version as shown in YouTube > Settings > Morphe > About
+
+Once this is fixed, edit this issue with the new versions and it will be reopened automatically. Please do not open a new issue for this bug.
+---
+[LisoUseInAIKyrios]: Please post the debug logs.
+
+The AiSList servers may be down and this is a temporary issue.
+---
+[MarcaDian]: This user left a comment on my PR, so I asked them to open a separate issue. I think the problem is that these videos are music videos.
+---
+[AdityaMH]: Not music videos
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="948" alt="Screenshot_20261211-015832" src="https://github.com/user-attachments/assets/52178bb9-c059-42fd-afe2-07aa06f4ee0e" />
+
+</details>
+---
+[MarcaDian]: Error 
+
+```
+AiSListRequester: AiSList fetch took 424ms url: https://raw.githubusercontent.com/Override92/AiSList/main/AiSList/aislist_blocklist.txt
+AiSListRequester: AiSList fetch took 254ms url: https://raw.githubusercontent.com/Override92/AiSList/main/AiSList/aislist_warnlist.txt
+AiSListStatsPreferenceCategory: refresh [x2]
+AiSListRequester: AiSList fetch stored blocklist=1367372B warnlist=24665B
+AiSListStatsPreferenceCategory: refresh [x2]
+AiSListSubmitRequest: submit failed for channel: @Lancarjayadrama
+Exception: failed to connect to api.aisloplist.com/87.106.83.212 (port 443) from /192.168.1.100 (port 53054) after 10000ms
+```
+---
+[AdityaMH]: Patch 2.16.0-dev.13
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="1551" alt="Screenshot_20261214-090816" src="https://github.com/user-attachments/assets/71559654-8c1d-4422-af43-7bc26eef7b23" />
+
+</details>
+---
+[MarcaDian]: The bug isn't on our end.
+
+The server is up, but it’s not accessible to everyone. According to check-host.net, it responds from Germany, France, the USA, and India. Connections from Iran, Brazil, Sweden, and some nodes in Poland and Ukraine result in a timeout.
+---
+[MarcaDian]: @Override92 Hi! Could you take a look at this? `api.aisloplist.com` (87.106.83.212) is unreachable from some networks: the TCP connection on port 443 times out, so the report never gets to the API.
+
+The server itself is up. Checks from check-host.net on Dec 14:
+- OK: Germany, France, Switzerland, Spain, Netherlands, Turkey, India, USA, Canada
+- Timeout: Iran, Brazil, Sweden
+- Mixed, depending on the node: Poland, Ukraine
+
+From an affected network, traceroute stops inside the hosting provider's network (last hop 212.227.117.205), so it looks like a firewall, a geo/IP blocklist or DDoS protection on the server or hosting side.
+
+Could you check the firewall rules (including the hosting panel) and anything like fail2ban? If nothing there explains it, putting the API behind a CDN might help.
+---
+[SkibbleBip]: wanted to chime in, had this Issue: https://github.com/MorpheApp/morphe-patches/issues/5300 with a similar error. Was supposedly fixed with an MR but still has the same issue on my end even after updated to latest releases. Location is VPN Finland and local USA.
+---
+[Override92]: > [@Override92](https://github.com/Override92) Hi! Could you take a look at this? `api.aisloplist.com` (87.106.83.212) is unreachable from some networks: the TCP connection on port 443 times out, so the report never gets to the API.
+> 
+> The server itself is up. Checks from check-host.net on Dec 14:
+> 
+>     * OK: Germany, France, Switzerland, Spain, Netherlands, Turkey, India, USA, Canada
+> 
+>     * Timeout: Iran, Brazil, Sweden
+> 
+>     * Mixed, depending on the node: Poland, Ukraine
+> 
+> 
+> From an affected network, traceroute stops inside the hosting provider's network (last hop 212.227.117.205), so it looks like a firewall, a geo/IP blocklist or DDoS protection on the server or hosting side.
+> 
+> Could you check the firewall rules (including the hosting panel) and anything like fail2ban? If nothing there explains it, putting the API behind a CDN might help.
+
+This has already been reported to me.
+It seems to be some kind of IP range blocking from local providers.
+
+Retrieving the list is not affected since it is being fetched from github.
+One proposal was, to use i.e. cloudflare as a proxy. Not sure yet.
+
+---
+[Macro-The-Proto]: Might be a different issue, but my submissions result in it saying that it couldn't find the channel after ChannelIDRequest fetches the video and (presumably) fails
+
+Log:
+```AiSListSubmitRequest: No channel id for video: [insert video id]```
+---
+[0xrxL]: @Macro-The-Proto Try this: https://github.com/MorpheApp/morphe-patches/actions/runs/51602120881/artifacts/17773958758

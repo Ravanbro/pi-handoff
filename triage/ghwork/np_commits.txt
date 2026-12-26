@@ -1,0 +1,3044 @@
+61bb5c2c Fix garbled Cyrillic subtitles without temporary files (#2205)
+58c47df2 Use square artwork for release playback controls (#2238)
+4e772195 Add audio and subtitle selection to direct Cast (#2237)
+f6e060b3 Load local videos faster at launch and when opening folders (#2236)
+1b16516e Add direct Chromecast playback and persistent playback controls (#2206)
+af2dad2f Fix subtitle freezes after timing changes (#2234)
+27f84f87 Update Nextlib to 0.21.0 (#2233)
+91adf955 Publish nightlies and fully automate stable releases (#2196)
+93dde174 Chore(Translations): Update from Hosted Weblate (#2185)
+2959509b Chore(translate): From weblate (Polish)
+96fd44fd Chore(translate): From weblate (Greek)
+2197f4af Chore(translate): From weblate (Chinese (Simplified Han script))
+470538c7 Chore(translate): From weblate (French)
+62625ba9 Chore(translate): From weblate (Czech)
+daaf0606 Chore(translate): From weblate (Bulgarian)
+6f575360 Chore(translate): From weblate (Bulgarian)
+fbbb2774 Chore(translate): From weblate (Polish)
+7a3279ab Chore(translate): From weblate (Russian)
+5ceda079 Chore(translate): From weblate (Chinese (Simplified Han script))
+73da31d0 Chore(translate): From weblate (Greek)
+211c4877 Chore(translate): From weblate (German)
+58d405c5 Chore(translate): From weblate (Chinese (Traditional Han script))
+265b9a8b Chore(translate): From weblate (Estonian)
+48d35b45 Chore(translate): From weblate (Greek)
+355c65f4 Chore(translate): From weblate (Chinese (Simplified Han script))
+7553caf1 Chore(translate): From weblate (Czech)
+ad50f304 Chore(translate): From weblate (Portuguese (Brazil))
+42f124a4 Chore(translate): From weblate (Chinese (Simplified Han script))
+f0e1fffa Chore(translate): From weblate (Polish)
+a8de547c Chore(translate): From weblate (Estonian)
+7ed30cad Chore(translate): From weblate (Greek)
+9d694afb Chore(translate): From weblate (Chinese (Simplified Han script))
+c1fce256 Chore(translate): From weblate (Chinese (Simplified Han script))
+05cdd4ba Chore(translate): From weblate (Russian)
+895fa1a9 Chore(translate): From weblate (Chinese (Simplified Han script))
+e0caad30 Adjust playback speed by swiping during a long press (#2230)
+71df4b9f Close the PiP player when opening another video (#2229)
+93a4c1b7 Fix video deletion on Android 10 (#2228)
+4c2964b9 Fix F-Droid APK reproducibility for Kotlin Flow (#2207)
+a586c1b5 Skip unreadable auto-discovered subtitles (#2222)
+7be602f6 Add fast seeking to player settings (#2219)
+70ce54fb Fix multilingual video filename wrapping (#2217)
+ce32d984 Convert Dolby Vision Profile 7 and 8.1 to HDR10+ (#2198)
+0ab20efa Fix missing HDR10+ playback badges (#2194)
+9b668ab2 Keep M3U entries with spaces in their URLs (#2203)
+0d520527 Fix playback queue order in Tree view (#2197)
+5197261f Prepare release 0.22.0 (#2193)
+bce222d9 Avoid duplicate decoder startup when changing the media reader (#2191)
+8a04f3b5 Fix playback and metadata for legacy video containers (#2147)
+6e8fc0a9 Use Embedded styles for advanced subtitle rendering (#2146)
+9c02f81b Fix guest SMB connections and validate the Host field (#2190)
+17354e91 Chore(Translations): Update from Hosted Weblate (#2156)
+1a0bcfa2 Chore(translate): From weblate (Estonian)
+4745fc1b Chore(translate): From weblate (French)
+1d655fa0 Chore(translate): From weblate (Portuguese (Brazil))
+2022abf3 Chore(translate): From weblate (Slovenian)
+2798e8e6 Chore(translate): From weblate (Estonian)
+8fac5c83 Chore(translate): From weblate (Chinese (Traditional Han script))
+6aca3c73 Chore(translate): From weblate (Arabic)
+9da197b5 Chore(translate): From weblate (Ukrainian)
+e10e8314 Chore(translate): From weblate (Czech)
+89fb9b40 Chore(translate): From weblate (Polish)
+d12bf019 Chore(translate): From weblate (Chinese (Simplified Han script))
+8419499c Chore(translate): From weblate (Greek)
+19878716 Chore(translate): From weblate (Chinese (Traditional Han script))
+d712e647 Chore(translate): From weblate (Polish)
+fdea2d8c Chore(translate): From weblate (Greek)
+e7ed98e6 Chore(translate): From weblate (Czech)
+35a39e4e Chore(translate): From weblate (Chinese (Traditional Han script))
+15b1c4d1 Chore(translate): From weblate (Arabic)
+d248d22b Chore(translate): From weblate (French)
+8584ea34 Chore(translate): From weblate (Portuguese (Brazil))
+09098ad0 Chore(translate): From weblate (Estonian)
+4fde916b Chore(translate): From weblate (Polish)
+2c1be7db Chore(translate): From weblate (Greek)
+30e7e52f Chore(translate): From weblate (Chinese (Simplified Han script))
+e17a9362 Chore(translate): From weblate (Spanish)
+81ed2f65 Chore(translate): From weblate (Chinese (Traditional Han script))
+593d9321 Fit 100% zoom video inside picture-in-picture (#2176)
+5250e04f Show and control HDR playback (#2171)
+995f2355 Add multi-select actions to search results (#2172)
+6f8484bf Allow removing selected videos from history (#2173)
+6eb36d56 Keep playback loaded when changing zoom with subtitles (#2169)
+5b70a59f Show live playback stats in the player Info panel (#2168)
+d67da22c Allow paused videos to enter picture-in-picture (#2166) (#2167)
+f0a8d72c Reduce unnecessary UI work during video playback (#2161)
+50d9feae Add an adaptive More menu to the video player (#2150)
+4b6d08b1 Merge remote-tracking branch 'origin/main' into feat/adaptive-player-overflow-menu
+55ac9e52 Preserve repeated entries in M3U playlists (#2155)
+440e98c5 Fix player title wrapping and Robolectric CI downloads
+a0e56416 Merge remote-tracking branch 'origin/main' into feat/adaptive-player-overflow-menu
+540855aa Keep navigation drawing stable as slides settle (#2152)
+6e59ba23 Hide the buffering spinner during seeks (#2151)
+1aa8b0c3 Remove redundant player overlay code
+81d1b618 Chore(Translations): Update from Hosted Weblate (#2122)
+ac4d6b99 Revert "Enlarge speed text in bottom controls"
+2e8f4ba4 Enlarge speed text in bottom controls
+b8f7403d Match compact speed and rotate to bottom controls
+376fd8ef Align partial overflow rows to the first column
+fc2a8226 Balance player overflow rows across the overlay
+313e751d Tighten spacing in player overflow rows
+bb5e6610 Restore round buttons in player overflow
+c3ba61d1 Redesign player overflow with expressive action tiles
+aaee8cea Show only overflowing track controls in the player More sheet
+2ba198c7 Chore(translate): From weblate (Slovenian)
+04aa1294 Chore(translate): From weblate (French)
+6a624ec2 Chore(translate): From weblate (Czech)
+3533811a Chore(translate): From weblate (Slovenian)
+300a12a7 Chore(translation): Add from weblate (Slovenian)
+a84357ba Chore(translate): From weblate (Japanese)
+b0abedb3 Chore(translate): From weblate (Polish)
+37313c42 Chore(translate): From weblate (Estonian)
+f2e759ab Chore(translate): From weblate (Greek)
+f9994893 Chore(translate): From weblate (Chinese (Simplified Han script))
+e9b393a9 Chore(translate): From weblate (Chinese (Simplified Han script))
+ec5d6435 Chore(translate): From weblate (Spanish)
+f40cbb8b Chore(translate): From weblate (Portuguese (Brazil))
+614d910d Chore(translate): From weblate (Russian)
+986b3b18 Chore(translate): From weblate (Russian)
+3084b6e9 Chore(translate): From weblate (Ukrainian)
+724013c5 Show the active Dolby audio decoder under HW (#2137)
+2108b245 Enable HEVC fallback for compatible Dolby Vision Profile 7 (#2138)
+a8695805 Slide media information into the player More sheet
+7105ec60 Show media information from the player overflow menu
+e5b5baac Add Rename to the player overflow menu
+5f01b029 Add Share to the persistent player overflow menu
+12f4019e Tighten player overflow menu spacing
+1eae1acd Use standard Material icon buttons in player overflow
+c1712dca Move overflowing player top actions into a More overlay
+431d34cd Align video decoder fallback with MX Player (#2136)
+a1d22aed Respect Material You controls for volume and brightness (#2135)
+85ae39e6 Recover missing video thumbnails and metadata (#2127)
+9958ea01 Add HW+ playback and group system codecs (#2126)
+08845f88 Prepare release 0.21.0 (#2121)
+5350b718 Add Next Player release skill (#2120)
+0514c5c5 Chore(Translations): Update from Hosted Weblate (#2098)
+ee6a4749 Keep chapters readable on narrow players (#2116)
+460dd2ff Chore(translate): From weblate (Estonian)
+4bead640 Chore(translate): From weblate (German)
+2f595620 Chore(translate): From weblate (Czech)
+09b64039 Chore(translate): From weblate (Hindi)
+ffaf07e0 Chore(translate): From weblate (French)
+078554ec Chore(translate): From weblate (Spanish)
+023a96c1 Raise Gradle heap to fix instrumentation CI OOMs (#2117)
+b2b9cca8 Fix recycled media-session artwork crash (#2101)
+bf5a4f0c Run Google ATD instrumentation tests on every PR (#2102)
+326c1125 Run Google ATD tests on every pull request
+89c68077 Make instrumentation tests isolated and portable
+34650b89 Fix recycled media-session artwork crash
+9120e5ed fix(deps): update dependency com.squareup.okhttp3:mockwebserver to v5 (#2092)
+049004d2 Add FFmpeg subtitles and preserve authored ASS placement (#2083)
+93515519 Fix zoom gesture test after subtitle eligibility change
+880b16f5 Merge remote-tracking branch 'origin/main' into codex/ffmpeg-subtitles
+5c2103ca Remove committed subtitle verification artifacts
+c50b3e18 Fix player ignoring dynamic color preference (#2095)
+a62cb2d5 Fix pinch zoom after changing video scale (#2094)
+7d280ef8 Fix player ignoring dynamic color preference
+a9d2ae32 Fix pinch zoom after changing video scale
+0441d24c Chore(Translations): Update from Hosted Weblate (#2070)
+a251f7c9 Chore(translate): From weblate (Italian)
+83c4e766 Chore(translate): From weblate (Chinese (Simplified Han script))
+84e0bf01 Wait for subtitle UI readiness before gesture checks
+deb7f877 Chore(translate): From weblate (Chinese (Simplified Han script))
+6b867ffd Chore(translate): From weblate (Chinese (Simplified Han script))
+ce35e469 Chore(translate): From weblate (Polish)
+51495672 Chore(translate): From weblate (Greek)
+2ca33cf8 Chore(translate): From weblate (Chinese (Simplified Han script))
+6fda582b Chore(translate): From weblate (Polish)
+16795c53 Chore(translate): From weblate (Spanish)
+60de8c38 Chore(translate): From weblate (Czech)
+0b52643d Chore(translate): From weblate (Japanese)
+4ac33392 Chore(translate): From weblate (Russian)
+dffc16e7 Chore(translate): From weblate (Czech)
+9ad89371 Update dependency com.google.devtools.ksp to v2.3.13 (#2063)
+78f2da98 Update dependency com.squareup.okhttp3:mockwebserver to v5
+af3fe788 Update Gradle to v9.9.0 (#2085)
+a114096a Update dependency org.mockito:mockito-core to v5.24.0 (#2084)
+7bfb1cf4 Fix landscape navigation rail overlap (#2090)
+527ff900 Update Gradle to v9.9.0
+505ac1f7 Update dependency com.google.devtools.ksp to v2.3.13
+326e8cca Update dependency org.mockito:mockito-core to v5.24.0
+a5e07dd2 Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.12.0 (#2082)
+22ed1a7b Update dependency androidx.datastore:datastore to v1.3.0 (#2081)
+68da7947 feat(settings): add settings export and import backup (#2062)
+c10593c2 Verify authored subtitle gestures across Android versions
+ffa65378 Integrate FFmpeg subtitles and preserve authored placement
+58958583 Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.12.0
+f32cf014 Update dependency androidx.datastore:datastore to v1.3.0
+fcf6306c Update aboutlibraries to v15.3.0 (#2079)
+50fa74a6 Update androidxNavigation3 to v1.2.1 (#2080)
+54bac649 feat(player): drag subtitles to reposition them (#2067)
+59f28419 Align settings backup dialog text
+f699a0a2 Use system document picker for settings export
+a77103d1 Fix settings backup endpoint matching and checkbox spacing
+281abb14 Update androidxNavigation3 to v1.2.1
+c0eed508 Update dependency io.insert-koin.compiler.plugin to v1.2.3 (#2078)
+f0514ae1 Update aboutlibraries to v15.3.0
+4373d542 Update androidGradlePlugin to v9.5.1 (#2074)
+dfb0fb45 fix(player): hand URI read grants to the service so seeking works after the activity is gone (#2069)
+f3b01a8e Fix URI grant retention for the full foreground queue
+b67033c3 Improve screen transitions with scrim and display corners (#2076)
+19537f32 R8 optimize (#2077)
+5b1e417d Update dependency io.insert-koin.compiler.plugin to v1.2.3
+1defe551 fix(deps): update dependency com.squareup.okhttp3:mockwebserver to v4.12.1 (#2064)
+b4086928 Preserve media dates during file moves (#2065)
+282b1334 update agents.md to use android skills
+abc467aa Merge branch 'main' into improved-navigation-trasistion
+f43b5ca3 chore(deps): update androidgradleplugin to v9.5.1
+06b3994b Configure engineering agent skills (#2073)
+8aed0452 Configure engineering agent skills
+4781be16 Preserve media identity and dates during moves
+1eff7e0f fix(player): hand URI read grants to the service so seeking works after the activity is gone
+d3174cdf Exclude Bouncy Castle Picnic data from APK
+c9c65e12 Narrow SMBJ and Bouncy Castle keep rules
+21bc09d7 Fix batch media scan completion on older Android
+eba767db Request write access before legacy Android moves
+0a66fcf8 Fix file moves sending originals to trash
+864cfc66 Match system screen transition with scrim and display corners
+1cf4c4ac Increment versionCode from 76 to 77
+d92c53d2 fix(deps): update dependency com.squareup.okhttp3:mockwebserver to v4.12.1
+3f2320a0 Update nextlib version to 1.11.1-0.17.0
+eba4f357 fix(deps): update dependency com.hierynomus:sshj to v0.41.2 (#1957)
+319ed176 fix(deps): update dependency org.slf4j:slf4j-simple to v2.0.20 (#2056)
+b6b8aef4 fix ruby download fail
+c6bfa36a Bump version code to 76 and version name to 0.20.0
+16a2307f Chore(Translations): Update from Hosted Weblate (#2001)
+ea8d5492 Chore(translate): From weblate (Chinese (Simplified Han script))
+e36d61a9 Chore(translate): From weblate (Spanish)
+fa7f99b8 Chore(translate): From weblate (Ukrainian)
+426534c9 Chore(translate): From weblate (Polish)
+53b74718 Chore(translate): From weblate (Estonian)
+b80aa009 Chore(translate): From weblate (Greek)
+6a50a575 Chore(translate): From weblate (German)
+d8c2e5a2 Chore(translate): From weblate (Japanese)
+8784b172 Chore(translate): From weblate (Arabic)
+a64467bc Chore(translate): From weblate (Arabic)
+633a0ea5 Chore(translate): From weblate (Russian)
+02d525f3 Chore(translate): From weblate (Czech)
+1f482727 Chore(translate): From weblate (Ukrainian)
+c1f1b2b2 Chore(translate): From weblate (Chinese (Simplified Han script))
+62e4ad6c Chore(translate): From weblate (Estonian)
+88f215b9 Chore(translate): From weblate (Polish)
+234c8fe9 Chore(translate): From weblate (Greek)
+3acf0dee Chore(translate): From weblate (Chinese (Simplified Han script))
+4661bc68 Chore(translate): From weblate (Spanish)
+43ce5626 Chore(translate): From weblate (Czech)
+b491d224 Chore(translate): From weblate (French)
+9e5757f1 Chore(translate): From weblate (Czech)
+769a3b97 Chore(translate): From weblate (Japanese)
+de878c9d Chore(translate): From weblate (Italian)
+6bfa185a Chore(translate): From weblate (German)
+0e6f09fa Fix WebDAV connection checks for directories that reject HEAD (#2043)
+03528c2f Fix folder picker lifecycle and repeated window setup (#2060)
+3cf07b3d Prevent seeking crashes with unknown media duration (#2059)
+a6e51213 Avoid blocking player teardown and fatal error handling (#2058)
+fb3c56c8 feat(settings): add settings export and import backup
+e37fc67c Merge main and preserve service test fixtures
+4d7a9aed Avoid repeating edge-to-edge setup for theme changes
+8908470d Fix folder picker activity lifecycle ownership
+7f51ee06 Fix seeking with unknown media duration
+a61883c2 Let Android handle fatal errors directly
+43ce0f9b Fix blocking player service teardown
+d5b433dd fix(media): validate WebDAV directories only when saving
+b273033f test(media): reproduce WebDAV playback without root listing
+82d1cd6a feat(settings): add GitHub Sponsors as first donation option (#2055)
+2311db9c Update dependency org.slf4j:slf4j-simple to v2.0.20
+e78141cc Update dependency org.jetbrains.kotlin.plugin.serialization to v2.4.21 (#2052)
+2742299b Support MX Player intents with speed and background launch options (#2018)
+80cd74ba Add GitHub Sponsors as first donation option
+58cb7def Document the player intent API
+345ad78a Dismiss Android fullscreen guidance in player API tests
+0c929373 Align device fixtures with explicit player queues
+2e47be76 Retain external media read grants for background playback
+de09fa92 Cancel obsolete player queue requests before handoff
+af61fb20 Handle API DPAD options on phones
+3eeaa7c6 Fix explicit playback for selected videos
+1926ef48 Verify API speed and background launches on Android
+32f48a10 Add API playback speed and direct background launches
+4ca666dd Merge main into player intent API branch
+99684ff8 Fix system brightness control in picture-in-picture (#2026)
+3cd206e1 Update dependency org.jetbrains.kotlin.plugin.serialization to v2.4.21
+d08dfc72 Fix player gesture conflicts with system edge swipes (#2027)
+b5995781 Update dependency com.github.albfernandez:juniversalchardet to v2.5.2 (#2037)
+03d5d513 Update dependency com.hierynomus:sshj to v0.41.2
+2b4b89de Test WebDAV connection saving against a server that rejects HEAD
+1cef1bc5 Fix WebDAV directory connection checks with PROPFIND
+9f0d6031 fix(player): preserve PiP entry during layout changes
+f49dd1b9 test(player): cover layout updates during PiP entry
+c5f70a24 Update dependency com.github.albfernandez:juniversalchardet to v2.5.2
+d26e7005 Update dependency androidx.core:core-ktx to v1.19.1 (#2036)
+d2b7b04d Merge main and format PiP brightness fix
+970d5222 Merge main and format player gesture changes
+8c482b98 fix(player): clear video surface before controller release (#2035)
+7b963cd6 Merge main and format background playback regression test
+8e0fdba7 Update dependency androidx.core:core-ktx to v1.19.1
+c129d67c Update ktlint and enforce consistent Kotlin call formatting (#2029)
+eeca7149 Enforce multiline call arguments with a ktlint rule
+a2e171b6 Improve Kotlin formatting and name Kotlin call arguments
+a217b605 Fix background playback surface cleanup
+4f42398d test: Reproduce retained video surface after controller release
+8e944cd7 Update ktlint and apply Android Studio formatting
+e1f406f5 Keep playback speed for the player session (#2016)
+30b58445 Add home screen shortcuts for saved playlists (#2003)
+b01b8549 Fix player gesture conflicts with system edge swipes
+5257a795 Fix system brightness control in picture-in-picture
+9edfbd69 Preserve per-item API titles and MIME types
+6d9a3ec1 Support MX player intent options and request headers
+2ff82c57 Fix MX player intent parsing and playback results
+acf3dd11 Keep playback speed for the player session
+b4397fc0 Fix explicit playlist repeat modes with autoplay off (#1994)
+97a0a107 Fix stuck playback after interrupted seek gestures (#2000)
+9760c480 Add layout and sort quick settings to the vault (#1999)
+8e654243 Add layout and sort quick settings to the vault
+2bac6bfa Separate network folders and videos with counted section headers
+ca8b07d7 Match network browse grid to media picker layout
+24b5f280 Format seeking regression test imports
+23e96557 Fix playback suppression after interrupted seeking
+a545711e Add home screen shortcuts for saved playlists
+65db4592 Add network browser quick settings for layout and sorting
+a45e0df5 Launch playlist tests without waiting for UI idle
+2a9dff72 Honor explicit playlists when autoplay is disabled
+ec2cf060 Test explicit playlist completion with autoplay off
+896154b5 Fix R8 missing RMI warning (#1991)
+f62d632c Fix R8 missing RMI warning
+ae00d01c Bump versionCode to 75 and versionName to 0.19.0
+d38a72b0 Chore(Translations): Update from Hosted Weblate (#1989)
+b4cc5363 Chore(translate): From weblate (Estonian)
+53dc1070 Chore(translate): From weblate (Polish)
+c9e67881 Chore(translate): From weblate (Greek)
+59d24dcc Chore(translate): From weblate (Russian)
+14f9f953 Chore(translate): From weblate (Chinese (Simplified Han script))
+9a254a36 Chore(translate): From weblate (Spanish)
+9b05326c Chore(translate): From weblate (Ukrainian)
+dc43b9d2 Add tunneled playback preference to player settings (#1984)
+4bfbaa57 Allow controller timeout from Off to ten minutes (#1983)
+bf266fed Fix PiP playback progress persistence (#1982)
+aa69fd61 Add watch history settings and exclude vault playback (#1967)
+a8a7ae94 remove screenshots
+28858fd4 Fix trash video thumbnails and display names (#1987)
+fa1005f7 Accept / as the SMB server root (#1986)
+5c738147 Fix(player): Restore picture-in-picture controls on older Android versions (#1985)
+afa861b8 Keep native thumbnail decoding available for trashed videos
+52321efe Use MediaStore display names for video labels
+e1b409e8 Fix picture-in-picture controls on older Android versions
+5b77dcf1 Add tunneled playback settings screenshots
+5f5fc5f9 Add tunneled playback preference
+0d835b6e Allow disabling controller timeout and extend it to ten minutes
+c7d43660 Fix SMB server root browsing (#1974)
+a987a571 test: Reproduce SMB server root rejection (#1974)
+ebb6b0f4 fix(player): Save playback progress before stopping PiP sessions
+65b3d977 test(player): Reproduce lost progress when stopping PiP playback
+fea7805d Show watch history empty states on More screen
+766363c4 Confirm watch history changes and show empty states
+9e01073d Merge main into history settings
+f50a5d5f Chore(Translations): Update from Hosted Weblate (#1970)
+5310bf91 Chore(translate): From weblate (Czech)
+f7af7edf Chore(translate): From weblate (Chinese (Traditional Han script))
+627fbd01 Chore(translate): From weblate (Arabic)
+0f04b2bf Chore(translate): From weblate (German)
+d1ec07f9 Chore(translate): From weblate (Estonian)
+f1c6c4b9 Chore(translate): From weblate (Spanish)
+0ccf236d Chore(translate): From weblate (Ukrainian)
+eb3db6a9 Chore(translate): From weblate (Polish)
+ac43ce4d Chore(translate): From weblate (Greek)
+1c5be56f Chore(translate): From weblate (Chinese (Simplified Han script))
+f4057ee4 Chore(translate): From weblate (Czech)
+32dd8c84 Fix SMB local network permission on Android 17 (#1976)
+84ee1b77 Fix local network permission on Android 17
+e217bf9d feat: add NEW tag on videos and count badge on folders (#1922)
+0589d768 improve new video badges calculation
+2ee584b0 revert string changes
+330b9b7a Merge branch 'main' into feature/new-video-badges
+e7e0fc7c revert media repository changes
+a0fdefd0 Fix next episode after resuming playback (#1973)
+e9e667d4 Fix next episode after resuming playback
+c3e4559b Clarify watch history controls
+77b2d6f5 Add watch history settings and exclude vault playback
+ab6ddc34 Merge main into history settings work
+d21eb006 Chore(Translations): Update from Hosted Weblate (#1941)
+672856b1 Chore(translate): From weblate (Chinese (Traditional Han script))
+63d4a455 Chore(translate): From weblate (Arabic)
+11fb83bb Chore(translate): From weblate (Ukrainian)
+eb5fbb32 Chore(translate): From weblate (Estonian)
+c177b7ab Chore(translate): From weblate (Russian)
+947aa090 Chore(translate): From weblate (Chinese (Simplified Han script))
+7378dddd Chore(translate): From weblate (Polish)
+9db2176f Chore(translate): From weblate (Greek)
+29ed0423 Chore(translate): From weblate (Chinese (Simplified Han script))
+126bbfd3 Chore(translate): From weblate (Spanish)
+a917a6d8 Chore(translate): From weblate (Polish)
+e5ba5370 Chore(translate): From weblate (Greek)
+ed8fa45b Chore(translate): From weblate (Ukrainian)
+4093e4ab Chore(translate): From weblate (Estonian)
+a22aa50f Chore(translate): From weblate (Indonesian)
+9511a154 Chore(translate): From weblate (Chinese (Simplified Han script))
+00a6ae7f Fix replay after background playback completion (#1963)
+b75aebc3 Merge remote-tracking branch 'origin/main' into codex/fix-background-playback-completion
+a4beef63 Fix media observation crash when storage volume disappears (#1964)
+806ed568 Refactor player screen (#1966)
+10f9d2a2 Fix media grid crash at narrow widths (#1965)
+5a485580 Separate player content, controls, and feedback
+dfb4d125 Route player state and actions through the view model
+9ff05393 Own media controller connection through Compose lifecycle
+71549840 Encapsulate playback buttons and rotation behavior
+9b055f88 Fix media grid crash at narrow widths
+3ce380b6 Fix media observation crash when storage volume disappears
+9564eb01 Fix replay after background playback completion
+71bb372b Fix resume FAB automatic playlist creation (#1962)
+f8667595 Fix resume FAB automatic playlist creation
+d3e1596b Fix mixed CJK filename line breaks (#1961)
+79391f33 Add player control previews
+effebde7 Remember player time display preference
+d5516d2b Refine player and history focus navigation
+263790c4 Preserve precise playback progress for seeking and chapters
+b9ccc52c Encapsulate player control focus and button activation
+0d9775e8 Extract player controls and chapter state
+8d31855d Refactor player state observers and fix playlist removal
+bac439f2 improve player controls design
+0601c308 fix(videopicker): align new videos badge flush to top end of folder icon
+02781b2d fix(videopicker): address review feedback for new video badges
+e41b5163 Merge remote-tracking branch 'upstream/main' into feature/new-video-badges
+2de833da Merge remote-tracking branch 'origin/main' into feature/new-video-badges
+6483fdaa Add local audio selection for videos (#1936)
+baa8d185 Merge main and preserve local audio playback
+1082107a Fix F-Droid vector resource reproducibility (#1947)
+89168c37 Migrate dependency injection to Koin annotations (#1952)
+cecabff2 Add video chapter navigation and seek-bar haptics (#1937)
+982ad972 Consolidate chapters in media presentation state
+113e8aef Merge main and preserve Koin wiring for network playback
+1730271b Update coil to v3.6.3 (#1954)
+d7515066 Add playback history and queues to network folders (#1940)
+b008fe92 fix padding of player control buttons
+0991eb42 update time and chapter pill ui
+1bd109a2 Update coil to v3.6.3
+b95d7f78 Update androidGradlePlugin to v9.4.1 (#1953)
+a2ed4755 Update androidGradlePlugin to v9.4.1
+a703a75d Centralize Koin qualifier names
+ff6a7d7f Migrate dependency injection to Koin annotations
+33077200 Fix F-Droid vector resource reproducibility
+9e48835b Preserve concurrent media state updates
+65565d97 Add pause history to the history overflow menu
+bbcd273c Collect network browser state in init
+71c73aa8 Add playback history and queues to network folders
+ff662257 Place compact chapter pill beside playback time
+f06e9eea Add haptic ticks when scrubbing across chapters
+bd626251 Read video chapters from Media3 track metadata
+7e08ffbd Add chapter navigation and segmented player seek bars
+f1d0508c Load embedded chapters for the current video
+70f77531 Increment versionCode from 73 to 74
+0fb8c379 Delete docs/superpowers directory
+31bc6993 Preserve decoder choices when adding local subtitles (#1933)
+f62a0b6b Fix interrupted landscape folder navigation (#1934)
+274dcccb Remove QA artifacts and restrict fastlane changes
+0c2353b5 Store decoder choices in media item metadata
+0a665b01 Remove temporary navigation regression fixtures
+c5d3c1d0 Restore shared navigation controls during transitions
+9201ff53 Reload sources when adding local subtitles
+31f72439 Fix interrupted landscape folder navigation
+71c065f9 Update nextlib to 1.11.1-0.16.0
+76c4b82e Update dependency androidx.compose:compose-bom to v2026.09.00 (#1931)
+2395fc7e Record codec selector emulator verification
+5f6aef14 Preserve decoder choices when adding local subtitles
+77b4938b Add local audio selection to video playback
+e1b93339 Persist external audio attachments for videos
+6938cc54 Bump versionCode to 73 and versionName to 0.18.0
+3cab1e90 Chore(Translations): Update from Hosted Weblate (#1930)
+ef203f83 Update dependency androidx.compose:compose-bom to v2026.09.00
+0f690057 Update translation files
+ced13c54 Chore(translate): From weblate (Czech)
+11f84a57 Update dependency com.google.devtools.ksp to v2.3.12 (#1923)
+1515a6aa Update room to v2.8.5 (#1929)
+3b86f79d Fix vault setup and missing history metadata (#1927)
+0fab8547 Update androidxMedia3 to v1.11.1 (#1928)
+3222768e Update room to v2.8.5
+f2cd4723 Update androidxMedia3 to v1.11.1
+bff81c73 Update dependency androidx.appcompat:appcompat to v1.8.0 (#1876)
+adde7a2e Update aboutlibraries to v15.2.0 (#1886)
+a7a5e313 Update androidGradlePlugin to v9.4.0 (#1885)
+bd971ac8 Chore(Translations): Update from Hosted Weblate (#1926)
+760c3d1f Chore(translate): From weblate (Korean)
+7fbc0469 Hide unavailable video metadata in history
+a9f6ec0d Remove vault access instructions dialog
+8d95d34f Improve TV focus navigation and text input (#1924)
+85c283f4 Merge main into TV focus navigation
+790354f6 Standardize view models on MVI (#1925)
+5c0b4d28 Chore(Translations): Update from Hosted Weblate (#1917)
+ef4c09e9 Stop recomputing TV detection and reduce focus-restore recomposition
+8b0d44fb Remove TV focus review assets from store metadata
+68874412 Fix More screen focus entry and history navigation
+0bbeb350 Add TV focus verification screenshots
+7ce1ca43 Add view models for About and Libraries
+6aeda564 Navigate directly through view-model outputs
+d197dcb4 Restore player module before MVI migration
+8e1dcfb2 Fix TV FAB navigation across content screens
+1f88f320 Convert screen data states inside collect
+52db7ffd Use normal collect for view-model state flows
+75b19cce Fix Network FAB focus and highlight TV FABs
+f1e1d460 Collect screen state flows independently while subscribed
+7a7067d2 Require D-pad activation for TV text input
+682b5ad8 Restore view-model screen entry points
+2caa376e Standardize MVI state and route contracts across the app
+1f7b7b4c Standardize settings routes and state actions
+9dd57c74 Restore TV focus after playback and preserve action entry
+be31ea42 Refactor TV focus into reusable content regions
+4c835a31 Migrate remaining view models to MVI
+691fee29 Migrate settings and video picker view models to MVI
+9dcdd854 Chore(translate): From weblate (Chinese (Traditional Han script))
+a8c2c9fd Chore(translate): From weblate (Polish)
+7416213c Chore(translate): From weblate (Arabic)
+462d6bc6 Chore(translate): From weblate (Russian)
+eceaab1e Chore(translate): From weblate (Chinese (Simplified Han script))
+50b18b19 Chore(translate): From weblate (Spanish)
+3507edfd Chore(translate): From weblate (Greek)
+40dc917c Update translation files
+dc727aab Chore(translate): From weblate (Czech)
+37178032 Chore(translate): From weblate (Polish)
+530c7a64 Chore(translate): From weblate (Dutch)
+553abad3 Chore(translate): From weblate (Arabic)
+bba0ce38 Chore(translate): From weblate (French)
+7f6c1144 Chore(translate): From weblate (Greek)
+008b96b0 Chore(translate): From weblate (Russian)
+b39b790d Chore(translate): From weblate (Chinese (Simplified Han script))
+36a2a109 Revert compose versions (#1921)
+e7ed1551 chore(deps): update dependency com.google.devtools.ksp to v2.3.12
+789d41b3 feat(videopicker): show new tag on video thumbnails and new-video count badge on folders
+bc98086c revert compose versions
+a7dbc803 Fix deafult session commands are missing from the media session (#1919)
+639db8da Update nextlib version (#1920)
+94f1f0ec update nextlib version
+3d9fcf07 fix deafult session commands are missing from the media session
+2d9b31f3 fix(deps): update coil to v3.6.2 (#1914)
+b4c68a4c fix(deps): update kotlin monorepo to v2.4.20 (#1913)
+539a9128 Improve network connections (#1915)
+4149ac9f Fixes and improvements for the 1.18.0 release (#1916)
+49801f0d Chore(Translations): Update from Hosted Weblate (#1891)
+8dd84dec fix(player): update last played time only on media item transition
+80cc3b1e add ftp, sftp, webdav urls support
+95d2a658 remove local network proxy and handle connection directly using datasource
+3dbe283d add trash empty state
+d4cb5b2e don't get thumbnail of non local videos
+9e99dd2a fix network videos position is not restored
+3ad1ce23 Update coil to v3.6.2
+9944ede4 Update kotlin monorepo to v2.4.20
+5bc5c474 Chore(translate): From weblate (Russian)
+b9b6afc6 Chore(translate): From weblate (Chinese (Simplified Han script))
+586caf85 Chore(translate): From weblate (Chinese (Traditional Han script))
+bc87942b Chore(translate): From weblate (Polish)
+8755911b Chore(translate): From weblate (Greek)
+189e5d91 Chore(translate): From weblate (Chinese (Simplified Han script))
+7b6f128c Chore(translate): From weblate (Spanish)
+1e6affdf Chore(translate): From weblate (Ukrainian)
+4cbda85a Chore(translate): From weblate (Arabic)
+32592370 Chore(translate): From weblate (Greek)
+4f68130d Chore(translate): From weblate (Czech)
+fea79bc7 Chore(translate): From weblate (Indonesian)
+6a913744 Chore(translate): From weblate (Greek)
+53b73b1e Chore(translate): From weblate (Chinese (Simplified Han script))
+25ff2b20 Chore(translate): From weblate (Spanish)
+9cb421b5 Chore(translate): From weblate (Chinese (Traditional Han script))
+a0030ad5 Chore(translate): From weblate (Chinese (Simplified Han script))
+17d6430b Chore(translate): From weblate (Estonian)
+c98bdd2a Chore(translate): From weblate (Polish)
+99f42936 Chore(translate): From weblate (Czech)
+a7ff7da6 Chore(translate): From weblate (Estonian)
+c9439ea4 Chore(translate): From weblate (Arabic)
+f349cf6b Chore(translate): From weblate (Greek)
+3e91a69e Chore(translate): From weblate (Russian)
+adf586b8 Chore(translate): From weblate (Chinese (Simplified Han script))
+e3f90abe Chore(translate): From weblate (Chinese (Simplified Han script))
+ed189e86 Chore(translate): From weblate (Spanish)
+ecb31290 Chore(translate): From weblate (Ukrainian)
+2f8db0b1 Chore(translate): From weblate (Indonesian)
+9b54ca84 Add video trash and restore actions (#1910)
+2f91fc3a Show placeholder when decoder mode is unavailable (#1911)
+7646e343 Show placeholder when decoder mode is unavailable
+67493979 Add video trash and restore actions
+5055e687 Add playback history to More
+2627470e Move top-level navigation into the app scaffold
+36c4d709 Update AndroidX dependencies for navigation redesign
+857d1712 fix(deps): update aboutlibraries to v15.2.0
+9aad4a7c chore(deps): update androidgradleplugin to v9.4.0
+c1c34e88 fix(deps): update dependency androidx.appcompat:appcompat to v1.8.0
+dbc2a15f Simplify vault code and add opt-in biometric unlock (#1905)
+d44778f6 Make vault biometric unlock opt in
+c9f04739 Add biometric vault unlock
+8bea9330 Simplify vault reservations and selection actions
+de00d6a6 Fix vault test FileProvider setup
+5b5747c7 feat(player): add runtime decoder mode switcher (#1782)
+15bb3ab6 Record local decoder-switching emulator verification
+fa76f296 Simplify decoder recovery and publish session state
+ef2a7f60 Use nextlib decoder manager
+8a23be04 Merge remote-tracking branch 'origin/main' into codex/decoder-mode-switcher
+5824581a Add M3U playlist support (#1887)
+c8565f65 Merge main into M3U playlists
+01e493f2 Add M3U playlist support
+01e56191 fix(deps): update dependency androidx.compose:compose-bom to v2026.08.00 (#1877)
+d2aac1b0 chore(deps): update gradle to v9.7.1 (#1879)
+b1ead44c fix(deps): update androidxnavigation3 to v1.1.6 (#1874)
+29d81653 fix(deps): update dependency androidx.compose:compose-bom to v2026.08.00
+1cf89bc2 fix(deps): update androidxnavigation3 to v1.1.6
+ef08a5b7 chore(deps): update gradle to v9.7.1
+06095c97 Chore(Translations): Update from Hosted Weblate (#1868)
+97c827a8 Chore(translate): From weblate (Portuguese (Brazil))
+e05acc21 Chore(translate): From weblate (Spanish)
+4640c029 Chore(translate): From weblate (Spanish)
+bd58924e Chore(translate): From weblate (Albanian)
+5a2f7a85 Chore(translate): From weblate (Estonian)
+0bcd25f3 Chore(translate): From weblate (Estonian)
+14f05a2c Chore(translate): From weblate (Italian)
+0ce8d96f Chore(translate): From weblate (Russian)
+c47a7f63 Chore(translate): From weblate (Russian)
+b6e90d67 Chore(translate): From weblate (Chinese (Traditional Han script))
+528412d9 Chore(translate): From weblate (Turkish)
+ce4fd39c Chore(translate): From weblate (Chinese (Simplified Han script))
+6b687c3a Chore(translate): From weblate (Czech)
+dd52c797 Chore(translate): From weblate (Turkish)
+ae6d5588 Chore(translate): From weblate (Chinese (Simplified Han script))
+1c9ba721 Chore(translate): From weblate (Ukrainian)
+632a3862 Chore(translate): From weblate (Czech)
+bb976228 Chore(translate): From weblate (Polish)
+be2c1784 Chore(translate): From weblate (Arabic)
+88659c2d Chore(translate): From weblate (Arabic)
+0ab3dcfc Chore(translate): From weblate (Arabic)
+b6e88e23 Chore(translate): From weblate (Arabic)
+e3ae5a76 Chore(translate): From weblate (Greek)
+87f42a65 Chore(translate): From weblate (Chinese (Simplified Han script))
+2c4ae775 Chore(translate): From weblate (Chinese (Simplified Han script))
+fb0ea103 Chore(translate): From weblate (Chinese (Simplified Han script))
+e722b05a Chore(translate): From weblate (Chinese (Simplified Han script))
+a73bb16a Chore(translate): From weblate (Ukrainian)
+3b4a785f Add SSH key authentication for SFTP connections (#1807)
+6dde7539 Merge remote-tracking branch 'origin/main' into codex/sftp-ssh-key-auth
+94bf4c44 Update aboutlibraries to v15.0.4 (#1808)
+6e38c396 Update androidGradlePlugin to v9.3.1 (#1840)
+cbc428c6 Update dependency com.google.devtools.ksp to v2.3.11 (#1862)
+fe7896f5 Update Gradle to v9.7.0 (#1863)
+f9102d6d Chore(Translations): Update from Hosted Weblate (#1852)
+34cabd6c Add local playlists feature (#1858)
+49fc4a85 Simplify playlist and media picker flows
+79e40b00 Chore(translate): From weblate (Indonesian)
+a98e89d1 Chore(translate): From weblate (Estonian)
+b9934fac Chore(translate): From weblate (Japanese)
+fa699316 Chore(translate): From weblate (Albanian)
+89bac9dc Chore(translate): From weblate (Japanese)
+c2556a20 Chore(translate): From weblate (Czech)
+d05ce95a Chore(translate): From weblate (Thai)
+7b0dbf36 Chore(translate): From weblate (Turkish)
+44c99f60 Bump version code to 72 and version name to 0.17.5
+aba7f6e6 Fix Media3 session command defaults
+2cdc692c Update androidxMedia3 to v1.11.0 (#1865)
+ce4bf6ec Update androidxMedia3 to v1.11.0
+3f8ef48b Update Gradle to v9.7.0
+dbd4a69c Update dependency com.google.devtools.ksp to v2.3.11
+8617314e update code style for playlist detail screen
+fde80cdc update code style for playlist screen
+0e16f8f0 Fix playlist review regressions
+1208e283 Keep playlist content visible while syncing
+0f595dc6 Consolidate playlist database migration
+e31820b2 Track playlist playback history per item
+5407b499 Resume playlists from last played video
+c444da4d Add in-place playlist search
+f4cc73a6 Add local playlists with live media metadata
+e2a5d7e0 remove constraint layout library
+b8ab89d9 update agents.md
+b8679635 Optimize SMB client performance with larger buffer sizes #1842 (#1848)
+fe71da3d Update androidxNavigation3 to v1.1.5 (#1854)
+c593ee3c Add repository contributor guidelines (#1856)
+d8d6b913 Add repository contributor guidelines
+069b88cb Fix trailing slash for directory URLs in WebDavClient #1843 (#1844)
+271231b2 Update androidxNavigation3 to v1.1.5
+82f1f986 Optimize SMB client performance with larger buffer sizes
+d5d06460 Fix trailing slash for directory URLs in WebDavClient #1843
+91702e0f Merge remote-tracking branch 'origin/main' into codex/sftp-ssh-key-auth
+2ce6c4ab Bump version code to 71 and version name to 0.17.4
+d8b25dcc Chore(Translations): Update from Hosted Weblate (#1835)
+37a04abc Update androidGradlePlugin to v9.3.1
+0dee70bc Chore(translate): From weblate (Japanese)
+ff688ba7 Chore(translate): From weblate (Ukrainian)
+2726d649 Fix vault data loss when hiding videos (#1834)
+14044dcd Clean up failed vault reservations
+d10556b4 Fix vault reservation concurrency
+137a9ecb Refactor vault hide workflow for readability
+36efac9d Document vault repository readability refactor
+69d449f0 fix(deps): update aboutlibraries to v15.0.4
+5480b711 Fix oversized crash report clipboard copy (#1832)
+6a1d786c Fix MediaStore write request URI limit crash (#1829)
+7520730d Fix Secret Vault video sorting (#1831)
+e802ca99 Fix vault data loss when hiding videos
+3856fddd Stabilize crash clipboard instrumentation test
+8ad6a8b3 Fix oversized crash log clipboard copy
+583ff693 test: cover vault session sorting
+7872cc75 fix: apply vault video sorting
+f7b092a5 docs: plan vault sorting fix
+dac0aef7 docs: design fix for vault sorting
+668b65e9 fix(media): batch MediaStore write requests
+7aff4aa8 docs: design MediaStore write request batching
+c3084e91 Bump version code to 70
+43ab0bb4 fix code issue
+666a90f6 Bump version code to 69 and version name to 0.17.3
+b2875cc4 Fix clean-install permission loading loop (#1825)
+c9a22592 Fix clean-install permission loading loop
+b00807bc Chore(Translations): Update from Hosted Weblate (#1814)
+adf6f4b9 Chore(translate): From weblate (Chinese (Traditional Han script))
+27b15f77 Chore(translate): From weblate (Punjabi)
+b7b441e1 Chore(translate): From weblate (Japanese)
+dee54fdf Chore(translate): From weblate (Hindi)
+8dc577b5 Chore(translate): From weblate (Czech)
+f36c56b2 Chore(translate): From weblate (French)
+040d673a Chore(translate): From weblate (Russian)
+9f4d0565 Fix crash when Navigation 3 back stack becomes empty (#1822)
+f5e5b817 Merge remote-tracking branch 'origin/main' into codex/fix-empty-nav-display-crash
+ea2049fd Fix single selected video autoplay (#1824)
+d8a089c2 Fix completed video progress indicator (#1823)
+880af197 Fix single selected video autoplay
+15a30359 Fix empty Navigation 3 back stacks
+715570f9 fix: show progress for completed videos
+d2f6f7fa docs: design finished video progress fix
+552f4a10 Fix MediaStore permission query crash (#1818)
+bf317d88 Fix MediaStore permission query crash
+e2d30231 Document MediaStore permission crash fix
+78462a07 Bump version code and name to 68 and 0.17.2
+700f5986 Fix Android 7 storage permission crash (#1811)
+2aba7fb1 Fix Android 7 storage permission crash
+f8bd2d0b fix(network): show SFTP host key mismatch details
+c1d80c78 test: cover SSHJ ECDSA decoding on Android
+8631d420 fix: avoid blocking SSH key operations during import
+d29b8695 fix: support SSHJ crypto providers on Android
+30cc6204 fix: reconcile orphaned SSH key files
+8ee8ee69 fix: show SSH host key mismatch fingerprints
+23cf7319 fix: serialize stream proxy initialization
+531588a2 docs: generate disposable QA credentials
+d232ceeb fix: reject untrusted SFTP key filenames
+975e31d7 fix: serialize SFTP key save lifecycle
+44c3d943 feat: add SFTP password and SSH key setup UI
+205046ba docs: describe SFTP connection credentials
+1cee3411 fix: validate SFTP stream reads
+59e57c0c fix: make connection deletion transactional
+51c4e818 feat: add seekable SFTP network client
+2434ea91 feat: integrate SFTP browsing and key cleanup
+5ed58af2 fix: harden SSH key lifecycle
+29de22fd test: harden SFTP persistence coverage
+e9f787c0 feat: add SSH key storage and host verification
+23ea4839 feat: persist SFTP authentication settings
+c8eb714e feat: define SFTP connection form rules
+0e1a6dfe build: keep network factory exhaustive
+45dd52dc feat: add SFTP connection model
+7ce9f55b docs: plan SFTP SSH key implementation
+9363c8b4 docs: require disposable emulator SFTP QA
+492821b6 docs: design SFTP SSH key authentication
+b9c1c617 Chore(Translations): Update from Hosted Weblate (#1790)
+8c03afd3 Chore(translate): From weblate (Polish)
+5b1cc659 Chore(translate): From weblate (Arabic)
+4766c07e Chore(translate): From weblate (Greek)
+330b46f5 Chore(translate): From weblate (Chinese (Simplified Han script))
+72a04ced Chore(translate): From weblate (Spanish)
+1c1a40c7 Chore(translate): From weblate (Punjabi)
+970c08c2 Chore(translate): From weblate (Hindi)
+23a24a89 Chore(translate): From weblate (Punjabi)
+f3d04cd6 Chore(translate): From weblate (Hindi)
+f203fe84 Chore(translate): From weblate (Indonesian)
+b06f9076 Chore(translate): From weblate (Hindi)
+b57b8a44 Chore(translate): From weblate (Turkish)
+ce151a0d Chore(translate): From weblate (Arabic)
+3a7adb33 Chore(translate): From weblate (Spanish)
+8258c39a Chore(translate): From weblate (Spanish)
+206e45f0 Bump version code and name to 67 and 0.17.1
+4b95fab3 Fix MediaStore delete request crashes (#1803)
+21cf34fd Fix: Natural sort comparator contract violation (#1804)
+511d272b Fix: SMB connections in minified release builds (#1805)
+cc9bd65f fix: preserve mbassador invocation constructor
+7abc0a58 fix sorting comparator contract violation
+8496e230 fix(media): guard MediaStore delete requests
+9724570d move network to core ui module
+51840af9 Update kotlin monorepo to v2.4.10 (#1798)
+ad676a8e Update androidGradlePlugin to v9.3.0 (#1799)
+e4c3efb1 Update androidGradlePlugin to v9.3.0
+79c0826a Update kotlin monorepo to v2.4.10
+90c68c87 update tv banner dimenions
+8d0df2fb Release v0.17.0 (#1795)
+1ede5c28 fix readme
+5fcca9b7 add changelog for 66
+dc51bfc7 bump version code to 66
+f2b87e63 update readme
+e1072c98 update store listing screenshots
+f1f0d99a Bump versionCode from 64 to 65
+fa9a06a0 Fix settings route serialization
+8629ccea Bump versionCode from 63 to 64
+3b2cafd9 fix navigation suite version
+12e25546 Bump versionCode from 62 to 63
+8082a86d Fix some issues (#1788)
+f9795c3d fix focus issue in network screen
+ccb8de79 fix back to hide controls on tv
+6692b076 fix navigation transaction pop issues
+2b1626ed update navigation rail ui
+294c1f6a chore(deps): update dependency com.google.devtools.ksp to v2.3.10 (#1779)
+05eb1b05 Chore(Translations): Update from Hosted Weblate (#1777)
+b99244f8 fix(deps): update dependency commons-net:commons-net to v3.13.0 (#1786)
+4a76e1ed fix(deps): update dependency commons-net:commons-net to v3.13.0
+ad0b34da Chore(translate): From weblate (Chinese (Traditional Han script))
+785b4178 Chore(translate): From weblate (Indonesian)
+a98eba7e Chore(translate): From weblate (Punjabi)
+b9363976 Chore(translate): From weblate (Chinese (Simplified Han script))
+c67b8971 Chore(translate): From weblate (Ukrainian)
+d0b50ff0 Chore(translate): From weblate (Punjabi)
+2b73b069 Chore(translate): From weblate (Russian)
+fd011dd6 Chore(translate): From weblate (Chinese (Simplified Han script))
+0c948a39 Chore(translate): From weblate (Albanian)
+c5c2058e fix(deps): update dependency com.github.thegrizzlylabs:sardine-android to v0.9 (#1785)
+69e89ca8 fix(deps): update dependency androidx.compose.material3.adaptive:adaptive to v1.2.0 (#1784)
+0c39c954 fix(deps): update dependency com.github.thegrizzlylabs:sardine-android to v0.9
+cf9cf1bf fix(deps): update dependency androidx.compose.material3.adaptive:adaptive to v1.2.0
+ed036c89 Increment versionCode from 61 to 62
+552c287a Add SMB, FTP, and WebDAV network playback (#1783)
+3370ac65 fix some issues
+94b51806 fix tv focus delay
+798249f7 fix(player): harden decoder recovery
+10e52ae5 feat(player): add decoder failure recovery
+124ea004 feat(player): add HW+ audio fallback setting
+8bf6c366 feat(player): add runtime decoder switcher
+3a5458ff chore(deps): update dependency com.google.devtools.ksp to v2.3.10
+1ae17b83 Chore(Translations): Update from Hosted Weblate (#1756)
+0647fc9f Update hilt to v2.60.1 (#1776)
+1f6027c3 Update hilt to v2.60.1
+de56fde2 Chore(translate): From weblate (Spanish)
+fa19b5aa Chore(translate): From weblate (Czech)
+60000340 Chore(translate): From weblate (Estonian)
+a7216724 Chore(translate): From weblate (Russian)
+d5fd0bea Chore(translate): From weblate (Chinese (Simplified Han script))
+c0ca9b7c Chore(translate): From weblate (Estonian)
+39c13d53 Chore(translate): From weblate (Estonian)
+86e3c922 Chore(translate): From weblate (Polish)
+2a1c40a7 Chore(translate): From weblate (Persian)
+e092400d Chore(translate): From weblate (Greek)
+37b1263b Chore(translate): From weblate (Chinese (Simplified Han script))
+34d33cd7 Chore(translate): From weblate (Arabic)
+e4d512c1 Chore(translate): From weblate (Japanese)
+e4188b06 Chore(translate): From weblate (Polish)
+d3b3a4eb Chore(translate): From weblate (Arabic)
+9a1e8c1a Chore(translate): From weblate (Chinese (Simplified Han script))
+0f756cf2 Chore(translate): From weblate (Chinese (Simplified Han script))
+a08e493c Chore(translate): From weblate (Ukrainian)
+39f02b69 Chore(translate): From weblate (Russian)
+10da21bf Chore(translate): From weblate (Chinese (Simplified Han script))
+dacaa5a5 Chore(translate): From weblate (Czech)
+c7dfae68 Chore(translate): From weblate (Chinese (Simplified Han script))
+cdecad17 Chore(translate): From weblate (Polish)
+fd1b50b3 Chore(translate): From weblate (Russian)
+cb31af3d Chore(translate): From weblate (Greek)
+945fef34 Chore(translate): From weblate (Chinese (Simplified Han script))
+d1b6c79a Chore(translate): From weblate (Chinese (Simplified Han script))
+6d14b39c Update nextlib to v1.10.1-0.13.0 (#1775)
+1e660be1 Update nextlib to v1.10.1-0.13.0
+a204c2bd fix nav transitions
+3316193a Bump version code to 61
+6d3686d0 auto select the newly added local subtitle
+6db5501d Migrate to jetpack pip (#1773)
+f6809282 Fix: System volume not synced with volume gesture (#1772)
+aa17142b migrate to jetpack pip
+11a008d8 fix subtitle issue caused by PR #1710
+226b02fb fix system volume not synced with volume gesture
+d6b5b62c Bump version code to 60
+dd81c8a0 fix back button behaviour on tv
+3ba00615 fix tv focus issues with network feature
+0e2d20e7 fix issues with add connection page
+74231a1f fix ftp streams are slow
+6c7e52b9 fix some ui issues
+7db207cc update navigation animations
+3d77d356 add slide navigation animation for add connection screen
+6486f02d remove bottom bar padding calls
+88862edb use window size class
+c6c93616 Merge remote-tracking branch 'origin/main' into network-connect
+0cfd8196 Migrate to navigation 3 (#1771)
+9fcd998a migrate to navigation 3
+c70fd678 update tv banner
+e90a175d add initial network browse support
+1963237b Feat: Open subtitle picker at video's folder location (#1768)
+e6e822cd feat: open subtitle picker at video's folder location
+4535d1a6 Bump versionCode to 59
+8413e86c revert material3 version to fix crash
+595631dc fix focus issue on mobile
+1f423087 Increment versionCode from 57 to 58
+26f38b64 Android tv fixes (#1766)
+8143120d refactor code
+36b2f005 feat: add option to hide folder duration separately (#1765)
+57db3f88 fix some ui issues and focus restore issues
+33c0ff8c Add option to hide video duration from folder view
+4404d935 fix some spacing issues
+60817c9b add clear focus states
+961a6fab fix focus issues in tv version
+20abe8d6 update version to 0.17.0
+73b67186 Bump version code and version name to 57 and 0.16.4
+0cfa6e3a Feat: Initial android tv support (#1762)
+48b10a1c refactor code
+49bb0103 Merge branch 'main' into android-tv-support
+3254b5a2 Feat: Add copy and move actions (#1761)
+3df3af41 fix context scanpaths crash
+c1ce0bcf improvments to copy and move functionality
+fb86cc19 fix issues with copy and move actions
+1e364da1 add android tv support
+ca986f74 fix some issues
+a2be12fe add copy move actions
+364024e0 fix(deps): update dependency androidx.compose:compose-bom to v2026.06.01 (#1758)
+9d0ac482 fix(deps): update dependency androidx.compose:compose-bom to v2026.06.01
+e153f5f3 fix(deps): update dependency androidx.compose.material3:material3 to v1.5.0-alpha23 (#1759)
+e7a97e9e fix(deps): update dependency androidx.hilt:hilt-navigation-compose to v1.4.0 (#1760)
+20414440 fix(deps): update dependency androidx.hilt:hilt-navigation-compose to v1.4.0
+47fb5c28 fix(deps): update dependency androidx.compose.material3:material3 to v1.5.0-alpha23
+2c8e9290 feat(vault): add hide/unhide video vault feature with PIN lock (#1745)
+a354f0db update vault screen ui
+7d756715 made some fixes for hide video feature
+e1ddaabb chore(deps): update gradle to v9.6.1 (#1750)
+eafb86b2 fix(deps): update aboutlibraries to v15.0.3 (#1755)
+37c65a8c Chore(Translations): Update from Hosted Weblate (#1754)
+d491f3f9 fix(deps): update aboutlibraries to v15.0.3
+03c90f58 Chore(translate): From weblate (Albanian)
+2d3388e9 chore(deps): update gradle to v9.6.1
+d31edd35 feat(vault): add hide/unhide video vault feature with PIN lock
+d65deb4e fix(deps): update aboutlibraries to v15 (#1749)
+8b4d0c4f fix(deps): update hilt to v2.60 (#1748)
+4cf14c56 fix(deps): update kotlinx-coroutines monorepo to v1.11.0 (#1738)
+03e28683 chore(deps): update timheuer/base64-to-file action to v2 (#1741)
+bcfeca6a fix(deps): update kotlinx-coroutines monorepo to v1.11.0
+9517679c chore(deps): update actions/checkout action to v7 (#1740)
+57d00c39 fix(deps): update dependency sh.calvin.reorderable:reorderable to v3.1.0 (#1739)
+98643ec9 fix(deps): update aboutlibraries to v15
+66f345db fix(deps): update kotlin monorepo to v2.4.0 (#1737)
+feb09b43 fix(deps): update hilt to v2.60
+8eaa5356 fix(deps): update dependency io.coil-kt.coil3:coil-compose to v3.5.0 (#1736)
+73676f6e fix(deps): update androidxlifecycle to v2.11.0 (#1735)
+94dc85bc chore(deps): update timheuer/base64-to-file action to v2
+623f3eae chore(deps): update actions/checkout action to v7
+10043d48 fix(deps): update reorderable to v3.1.0
+2d33a77c fix(deps): update kotlin monorepo to v2.4.0
+179a8448 fix(deps): update coil to v3.5.0
+51d172d4 fix(deps): update androidxlifecycle to v2.11.0
+2cd6d9ac fix(deps): update androidxcomposebom to v2026.06.00 (#1733)
+f8c7ad01 fix(deps): update androidxcore to v1.19.0 (#1734)
+b6f10e14 fix(ui): Solved "Video rotation" button size issue. (#1688)
+0a24a63c fix(deps): update androidxcore to v1.19.0
+acfbee9c fix(deps): update androidxcomposebom to v2026.06.00
+1908eb86 fix(deps): update androidmaterial to v1.14.0 (#1732)
+d6f746a7 chore(deps): update gradle to v9.6.0 (#1731)
+2c1c66b3 set about libraries to offline mode
+b9279fb1 fix: play videos in the displayed order in Videos mode
+6560c6f9 fix(deps): update androidmaterial to v1.14.0
+9c4a4d2b chore(deps): update gradle to v9.6.0
+8fd9f70f Fix subtitle loading bugs: preserve orientation and playback speed (#1710)
+83f08172 fix(deps): update androidxnavigation to v2.9.8 (#1730)
+b35262b2 fix(deps): update androidxnavigation to v2.9.8
+a03396c2 fix(deps): update androidxmedia3 to v1.10.1 (#1729)
+c48d52f3 fix(deps): update androidxmaterial3 to v1.5.0-alpha22 (#1727)
+61f0fc1c chore(deps): update ksp monorepo to v2.3.9 (#1726)
+84df84c0 Chore(Translations): Update from Hosted Weblate (#1677)
+03131017 fix(deps): update androidxmedia3 to v1.10.1
+ddd81eac fix(deps): update androidxmaterial3 to v1.5.0-alpha22
+35efd059 Chore(translate): From weblate (Albanian)
+73ed109f Chore(translation): Add from weblate (Albanian)
+1e1683e5 Chore(translate): From weblate (Bulgarian)
+6436af99 Chore(translate): From weblate (Chinese (Traditional Han script))
+9572b8ec Chore(translate): From weblate (Bosnian)
+fcbac6fb Chore(translation): Add from weblate (Bosnian)
+a28c3ffa Chore(translate): From weblate (Burmese)
+034a6fcf Chore(translation): Add from weblate (Burmese)
+3e350f4a Chore(translate): From weblate (Turkish)
+d5e004a9 Chore(translate): From weblate (Czech)
+938e31a8 Chore(translate): From weblate (Spanish)
+273f959a Chore(translate): From weblate (Turkish)
+21e78d99 Android sdk 37 (#1728)
+57660f54 migrate to gradle daemon jvm
+b2458ecb bump target and compile sdk to 37
+440a61d8 chore(deps): update ksp monorepo to v2.3.9
+07adcace chore(deps): update gradle/actions action to v6 (#1646)
+db7ce3b1 chore(deps): update github artifact actions to v7 (#1615)
+e5d175e1 fix(deps): update aboutlibraries to v14.2.1 (#1675)
+06b7cbe3 fix(deps): update kotlinxserializationjson to v1.11.0 (#1676)
+d8ea5496 chore(deps): update softprops/action-gh-release action to v3 (#1681)
+91f90707 chore(deps): update androidgradleplugin to v9.2.1 (#1684)
+148b366c fix(deps): update nextlib to v1.10.0-0.12.1 (#1685)
+733749b6 Improve media scanning (#1725)
+3de0b949 Add sha256 fingerprint certificate for github releases on README.md (#1690)
+b4048c8e fix some issues with media fething
+6d9db554 fix(deps): update aboutlibraries to v14.2.1
+e71c7fcc Fix subtitle loading bugs: preserve orientation and playback speed
+cad7cb28 chore(deps): update androidgradleplugin to v9.2.1
+b279ac5c Add sha256 fingerprint certificate for github releases on README.md
+99fa5800 Solved "Video rotation" button size issue.
+e08fdda3 chore(deps): update gradle/actions action to v6
+65720709 chore(deps): update actions/upload-artifact action to v7
+4f196fd5 fix(deps): update nextlib to v1.10.0-0.12.1
+30ad34b1 chore(deps): update softprops/action-gh-release action to v3
+0f5b97bb fix(deps): update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.11.0
+0c471064 Bump version code and version name to 56 and 0.16.3
+a8d7ab65 Chore(Translations): Update from Hosted Weblate (#1666)
+47cb2c54 Chore(translate): From weblate (Latvian)
+2e8af44e Chore(translate): From weblate (Latvian)
+3216316d Chore(translation): Add from weblate (Latvian)
+72c395ea Chore(translate): From weblate (German)
+49673104 Chore(translate): From weblate (German)
+b61fffc2 Chore(translate): From weblate (Malay)
+2fda9667 Chore(translation): Add from weblate (Malay)
+b05153aa Chore(translate): From weblate (Chinese (Simplified Han script))
+f3f61e0d Chore(translate): From weblate (Czech)
+6ba7d8ea Update dependency androidx.compose.material3:material3 to v1.5.0-alpha17 (#1674)
+8bb61716 Update dependency androidx.compose.material3:material3 to v1.5.0-alpha17
+54d689e5 Fix: Adding external subtitle resets position (#1664)
+fee7a373 Update aboutlibraries to v14.0.0 (#1671)
+69fb42ef Update aboutlibraries to v14.0.0
+94fefd04 fix adding external subtitle resets position
+05a77349 Merge branch 'main' into improve-media-scanning
+df07c9cf Bump versionCode to 55 and versionName to 0.16.2
+62a7746b Chore(Translations): Update from Hosted Weblate (#1645)
+1fb171d2 Chore(translate): From weblate (Indonesian)
+ab81268d Chore(translate): From weblate (German)
+f67b637f Fix: Artwork thumbnail out of memory crash (#1660)
+95769cc5 Fix: Volume boost is not working (#1661)
+a0a6ab95 fix volume boost is not working
+b879eb0f set artwork imageRequest size to 512
+e6a23988 fix playlist view thumbnail
+aea0ea8a fix bitmap recycle crash issue
+6fe0893b fix thumbnails are stored not efficiently
+67d7a967 fix code for readability and single responsibility
+c4c94012 code refactor
+6d7930f7 minor improvements
+cc839646 run ktlintFormat
+99f6aadb fix media info dialog
+5174d42f fix get popular folders use case
+bf41cac5 fix parent path is missing
+1f29a5bf Merge branch 'main' into improve-media-scanning
+031ed61f Bump version code to 54 and version name to 0.16.1
+6f6dfb4b Fix: Player crash due to negative duration metadata (#1656)
+fb7b5071 Fix: Black scrim when locked player controls is shown (#1657)
+8ebcf545 set to 0 instead of C.TIME_UNSET
+90b4a207 fix black scrim when locked player controls is shown
+09fb57f1 handle negative player duration during metadata update
+a34047b3 refactor code
+73639ae9 fix recent played video is not highlighted or played
+6ac3a095 fix selection is not working
+e7b9c562 fix videos are not showing after permission is granted
+29ca8957 Update dependency androidx.compose:compose-bom to v2026.03.01 (#1649)
+84e463c8 Update dependency androidx.compose:compose-bom to v2026.03.01
+418ea388 Update dependency androidx.compose.material3:material3 to v1.5.0-alpha16 (#1650)
+6248aa89 Update androidxMedia3 to v1.10.0 (#1651)
+25cae541 Update androidxMedia3 to v1.10.0
+ad86f068 refactor code
+f1ee714b fix ui jank during navigation
+f4082376 remove unneeded database entities, dao etc
+8a58f4ee remove media and directories saving database
+a0dae93f fix folder count is always 1
+aeb3b372 improved media scanning logic
+cc05b7b5 Increment versionCode from 52 to 53
+07a1e9b8 Update dependency androidx.compose.material3:material3 to v1.5.0-alpha16
+89102205 Fix: PIP too many requests crash (#1648)
+8c5a18ae pass exception to default handler
+e4e3ae9b Avoid redundant Picture-in-Picture parameter updates
+fca8036c Bump version to 0.16.0 (52)
+3b7622ba Move kotlin compilerOptions outside of android block in build.gradle.kts files
+be759b73 Use MediaThumbnailRetriever for video thumbnails and update nextlib to v1.9.3-0.12.0
+eeb1a61e fix: prevent redundant seek to current item in PlaylistState
+f51e5692 fix about libraries crash in prod
+3d6a2366 Update hilt to v2.59.2 (#1606)
+8eff39e9 Update aboutlibraries to v14.0.0-b03 (#1641)
+5d8d3373 Update androidGradlePlugin to v9.1.0 (#1591)
+5493ed1c Update Gradle to v9.4.1 (#1643)
+a03219f0 Chore(Translations): Update from Hosted Weblate (#1603)
+5b1fd2d5 Update Gradle to v9.4.1
+8ff5c095 Chore(translate): From weblate (Portuguese)
+749bfbfe Update aboutlibraries to v14.0.0-b03
+37bfb891 Chore(translate): From weblate (Finnish)
+93824164 Chore(translate): From weblate (Chinese (Simplified Han script))
+6dd35452 Chore(translate): From weblate (Spanish)
+d7fc2c93 Chore(translate): From weblate (Arabic)
+d77af9ab Chore(translate): From weblate (Turkish)
+3b47886d Chore(translate): From weblate (Czech)
+982cd6fa Chore(translate): From weblate (Bengali)
+ded52a35 Chore(translation): Add from weblate (Telugu)
+e9aef429 Chore(translate): From weblate (Estonian)
+700b69aa Chore(translate): From weblate (Ukrainian)
+fcbe41b8 Chore(translate): From weblate (Chinese (Traditional Han script))
+7681e9d3 Chore(translate): From weblate (Russian)
+3db901be Chore(translate): From weblate (Chinese (Simplified Han script))
+efa2caef Chore(translate): From weblate (Chinese (Simplified Han script))
+8236869b Chore(translate): From weblate (Chinese (Simplified Han script))
+7151a6b5 Chore(translate): From weblate (Greek)
+d94c5fbc Chore(translate): From weblate (Polish)
+461432ac Update translation files
+0986cb77 Update kotlin monorepo to v2.3.20 (#1637)
+445775c2 Update androidxMedia3 to v1.9.3 (#1638)
+589f9f94 Update androidxMedia3 to v1.9.3
+be56b952 Update kotlin monorepo to v2.3.20
+fc2cf543 Update dependency androidx.datastore:datastore to v1.2.1 (#1629)
+56915fab Update dependency androidx.core:core-ktx to v1.18.0 (#1632)
+5872636f Update dependency androidx.compose:compose-bom to v2026.03.00 (#1631)
+a04f599f Update androidxActivity to v1.13.0 (#1630)
+531e9bc1 Update androidGradlePlugin to v9.1.0
+87d98389 Update hilt to v2.59.2
+75387760 Update dependency androidx.core:core-ktx to v1.18.0
+825c7e3b Update dependency androidx.compose:compose-bom to v2026.03.00
+2aefa8b4 Update androidxActivity to v1.13.0
+b1f3c465 Update dependency androidx.datastore:datastore to v1.2.1
+fda7c1c9 Update Gradle to v9.4.0 (#1620)
+ed3a01ad Update dependency androidx.compose:compose-bom to v2026.02.01 (#1617)
+1e9e3631 Update Gradle to v9.4.0
+e791a8fe Update dependency androidx.compose:compose-bom to v2026.02.01
+5af97620 Set Java compile JVM version to 17 (#1614)
+765bbaf0 Update dependency androidx.compose.material3:material3 to v1.5.0-alpha15 (#1613)
+5a83c164 Update dependency io.coil-kt.coil3:coil-compose to v3.4.0 (#1611)
+0cc7051c set java compile jvm to 17
+2ea62f4c Update dependency androidx.compose.material3:material3 to v1.5.0-alpha15
+abdf25ca Update dependency io.coil-kt.coil3:coil-compose to v3.4.0
+fcda14dd Fix: Player opens and closes immediately when reopening a video from external gallery (#1604)
+1bfc8ed8 fix player opens and closes immediately when reopening a video from external gallery
+38f1eaf1 Fix: v0.16.0 initial QA issues (#1602)
+aff53a10 Chore(Translations): Update from Hosted Weblate (#1570)
+d95dee01 Chore(translate): From weblate (Chinese (Simplified Han script))
+a3776139 Chore(translate): From weblate (Indonesian)
+6b96431e Chore(translate): From weblate (Chinese (Simplified Han script))
+3885686f Chore(translate): From weblate (Chinese (Simplified Han script))
+f719bbdc Chore(translate): From weblate (Chinese (Simplified Han script))
+db057611 Chore(translate): From weblate (Czech)
+9f6f3a50 Chore(translate): From weblate (Estonian)
+584b2f02 Chore(translate): From weblate (Greek)
+b40f6da5 Chore(translate): From weblate (Arabic)
+2558adc9 Chore(translate): From weblate (Greek)
+757ffc04 Chore(translate): From weblate (Greek)
+6f47853d Chore(translate): From weblate (French)
+4f829d8f Chore(translate): From weblate (Ukrainian)
+58e27a02 Chore(translate): From weblate (Greek)
+c29b8d6b Chore(translate): From weblate (Polish)
+07ae8d62 Chore(translate): From weblate (Chinese (Simplified Han script))
+f9d13d84 Chore(translate): From weblate (Chinese (Simplified Han script))
+21e802ec Chore(translate): From weblate (Chinese (Simplified Han script))
+8fcb242a Chore(translate): From weblate (Chinese (Simplified Han script))
+d618131e Chore(translate): From weblate (Chinese (Simplified Han script))
+6282b2be Chore(translate): From weblate (Chinese (Traditional Han script))
+931487d2 Chore(translate): From weblate (Russian)
+614afd75 Chore(translate): From weblate (Polish)
+5b42a8ed Chore(translate): From weblate (Chinese (Traditional Han script))
+32ae9a89 Chore(translate): From weblate (Estonian)
+01ffb3a4 Chore(translate): From weblate (Arabic)
+6fb47313 Chore(translate): From weblate (Greek)
+2f937030 Chore(translate): From weblate (Chinese (Simplified Han script))
+2bf0dd0b Chore(translate): From weblate (Chinese (Simplified Han script))
+3f9af802 Update funding information in FUNDING.yml
+fe067eec Update dependency androidx.compose:compose-bom to v2026.02.00 (#1589)
+ee9488a2 make the material you player controls first preference
+b5ae3b20 Fix: Audio boost in background play (#1600)
+2cece155 Update dependency androidx.compose:compose-bom to v2026.02.00
+26125447 Update dependency com.google.devtools.ksp to v2.3.6 (#1599)
+e01f7139 Update dependency androidx.compose.material3:material3 to v1.5.0-alpha14 (#1588)
+36c8d04f Update androidxActivity to v1.12.4 (#1587)
+b942119e show pip preference only if pip is supported on the device
+10077e56 improve multi select mode
+b327faa9 update popular videos logic
+36322b09 show video content scale info on player
+36e6c084 fix sensitivity sliders
+78033b7e add volume and brightness gesture sensitivity preferences
+ba73414b move all player gesture preferences to separate screen
+bc44e608 update controls preference setting
+34983825 fix player seekbar
+d4f97e60 show controls background
+bd8c436d update player buttons with material3 and legacy variants
+c1ef75a8 fix RTL issues in player seekbar
+a0786d8a fix insets padding
+4e74f7e0 don't save the volume state in remember saveable anymore
+c759f19c fix: reset volume boost when user lowers volume via hardware keys in background
+dd485cc2 fix: sync volume boost state when app returns from background
+3e02d7b3 Update dependency com.google.devtools.ksp to v2.3.6
+032180c3 move audio boost to player service class
+61ef3316 Update dependency androidx.compose.material3:material3 to v1.5.0-alpha14
+3fc602a5 Update androidxActivity to v1.12.4
+6af995b3 Feat: Thumbnail generation strategies (#1571)
+91e7912e fix build
+8755c928 Merge branch 'main' into thumbnail-strategy
+97868901 Refactor List items (#1572)
+83e786d6 fix about libraries crash
+5e84f1e6 refactor list items
+7b20bc24 add confirmation dialog for changing the thumbnail generation strategy
+8ac794bc add slider to change the frame specific position
+b0d5c8ea Merge branch 'main' into thumbnail-strategy
+c2dff715 Fix: Navigation bar insets in player (#1567)
+41567668 Merge branch 'main' into fix-navigation-bar-insets-in-player
+7013dd41 fix navigation bar padding when showing volume and brightness overlays
+590e7b38 Bump version code to 51 and version name to 0.15.4
+6337a6cc run ktlintFormat
+83cadc9a update media3 version to 1.9.2
+cf250686 fix subtitle button is not clickable when the system navigation is 3 button
+e645072d Fix: Picture picture in params crash on devices below Oreo (#1566)
+1a90f4cf Bump version code to 50 and version name to 0.15.3
+fe8b993d fix picture in picture in params crash on devices below oreo
+a5524672 fix padding and scroll in subtitle selector view
+2d8218da add thumbnail strategy for thumbnail generation logic
+aab80d04 Feat: Subtitle delay functionality (#1537)
+b4859bb4 Merge branch 'main' into subtitle-delay-feature
+2f998f65 Feat: Search functionality (#1534)
+fe55469e Update dependency androidx.test.espresso:espresso-core to v3.7.0 (#1478)
+448f3d6a Merge branch 'main' into search-feature
+df190951 Feat: Player playlist view feature (#1533)
+95e349e1 Merge branch 'main' into player-playlist-view-feature
+6803f5ab Update androidGradlePlugin to v9 (major) (#1513)
+8db3ec75 Merge branch 'main' into subtitle-delay-feature
+37a4a4c5 Merge branch 'main' into player-playlist-view-feature
+3d0f3b25 Merge branch 'main' into renovate/major-androidgradleplugin
+9d55f364 fix build
+06b860e0 Update kotlin monorepo to v2.3.10 (#1560)
+ef042e4d Update androidxMedia3 to v1.9.2 (#1562)
+e483509a Update androidxMedia3 to v1.9.2
+0dfc78b6 Update kotlin monorepo to v2.3.10
+80bd59eb Update dependency com.google.devtools.ksp to v2.3.5 (#1526)
+8db20ed4 Update dependency androidx.compose:compose-bom to v2026.01.01 (#1535)
+00049d41 Update nextlib to v1.9.1-0.11.0 (#1558)
+ccb09db3 get thumbnail from 33% of video duration
+2075cc32 Update nextlib to v1.9.1-0.11.0
+53016f3c Update dependency androidx.compose:compose-bom to v2026.01.01
+603196ef Update dependency androidx.compose.material3:material3 to v1.5.0-alpha13 (#1536)
+c84ce2c6 Update dependency androidx.navigation:navigation-compose to v2.9.7 (#1554)
+a67b8e96 Update version code and name to 49 and 0.15.2
+b11f701b Fix: Locale crash when getting track name (#1553)
+3bde016d Chore(Translations): Update from Hosted Weblate (#1545)
+9a9e24e4 Update dependency androidx.navigation:navigation-compose to v2.9.7
+a562e6cb Chore(translate): From weblate (Greek)
+d8826bbf Chore(translate): From weblate (Turkish)
+4cb9def2 Chore(translate): From weblate (Czech)
+5f1a6c4e Update androidxActivity to v1.12.3 (#1527)
+ce864c2f fix locale crash when getting track name
+9160ac44 Update androidGradlePlugin to v9
+01c135f2 Update dependency androidx.test.espresso:espresso-core to v3.7.0
+8ecceb3c Update dependency com.google.devtools.ksp to v2.3.5
+9cae4ee2 Update dependency androidx.compose.material3:material3 to v1.5.0-alpha13
+3cca90d6 Update androidxActivity to v1.12.3
+ce6f9be5 Bump version code to 48 and version name to 0.15.1
+5bcb6336 Add volume boost feature back (#1542)
+8d0ef1b6 fix volume boost not restored
+947fda98 run ktlintFormat
+d3cfefa7 handle audio session id change events in volume state class
+75b54b4f refactor
+3d5b6864 readd volume boost feature
+4991fd72 Fixes for v0.15.0 (#1541)
+82d4d78e get frame from 1/3 of duration like before since framt at 0 can generate solid color thumbnails
+7fb99ff9 fix seek gesture is still enabled even if disable in settings
+b7c7a4e6 update nextlib to latest version
+d3d377b0 merge main branch
+f94e319b Update Gradle to v9.3.1 (#1515)
+101cbac4 Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.10.0 (#1519)
+34721208 padding fixes
+22dbde05 fix headers not showing
+e3abd3da upated search results algorithm with ranking based
+07a08347 added search feature
+2e8c2bc1 merge main branch
+cc3629a1 run ktlintFormat
+4fa25bfd Bump versionCode from 46 to 47
+d4f2eeb1 load artworks in background
+813d1ca7 Update Gradle to v9.3.1
+9ce74546 Chore(Translations): Update from Hosted Weblate (#1520)
+a53350e9 Chore(translate): From weblate (Bulgarian)
+ff3808e4 Chore(translate): From weblate (Greek)
+79f51688 Update androidxMedia3 to v1.9.1 (#1524)
+16f85d5e Update androidxMedia3 to v1.9.1
+4c9f8cdb Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.10.0
+4008e575 Bump versionCode from 45 to 46
+a92ca65a Chore(Translations): Update from Hosted Weblate (#1512)
+f8b67f93 Chore(translate): From weblate (Ukrainian)
+c233296d Chore(translate): From weblate (Greek)
+3e4ac50e Chore(translate): From weblate (Chinese (Traditional Han script))
+82ab94d9 Chore(translate): From weblate (Greek)
+e8bdb8ea Fix: Mediametadata retriever crash (#1518)
+0a9c5b92 fix mediametadata retriever crash
+9199dfb1 add playlist view feature and reorder feature
+823f24c0 load thumbnails using coil and custom video thumbnail decoder
+f0515aad Bump versionCode from 44 to 45
+d842ef02 Fix: Preferences stateflow initialization (#1509)
+5f556203 remove unneeded libraries
+8ab7f735 Chore(Translations): Update from Hosted Weblate (#1503)
+ea96e88d run ktlintFormat
+23016b6f fix: Initialize StateFlows as properties to ensure correct value propagation
+fe13f0d9 Chore(translate): From weblate (Chinese (Simplified Han script))
+3e8bbff0 Chore(translate): From weblate (Arabic)
+bd5ee58d Chore(translate): From weblate (Arabic)
+f776beed Chore(translate): From weblate (Estonian)
+25545c5c Chore(translate): From weblate (Russian)
+a3d27842 Chore(translate): From weblate (Russian)
+7976ea1c Update dependency androidx.compose.material3:material3 to v1.5.0-alpha12 (#1506)
+6038d511 Update dependency androidx.compose.material3:material3 to v1.5.0-alpha12
+6b4d7ddc Update dependency androidx.compose.ui:ui to v1.10.1 (#1507)
+2bc78d95 Update dependency androidx.compose:compose-bom to v2026 (#1508)
+78123d08 Update dependency androidx.compose:compose-bom to v2026
+ee0668bd Update dependency androidx.compose.ui:ui to v1.10.1
+a8637d81 run ktlintFormat
+3cd3ae0b save and restore subtitle delay and speed
+8b10ca13 run ktlintFormat
+9a88be6b fix subtitle delay and speed number inputs
+29100b46 Chore(Translations): Update from Hosted Weblate (#1502)
+22c20b9b Chore(translate): From weblate (Chinese (Simplified Han script))
+cff3dce6 Chore(translate): From weblate (Chinese (Simplified Han script))
+188a0770 Chore(translate): From weblate (Czech)
+f15b829e Chore(translate): From weblate (Urdu)
+b1f142f2 Chore(translate): From weblate (Greek)
+54cd93e0 Chore(translate): From weblate (Spanish)
+fc2155da Chore(translate): From weblate (Polish)
+e6bda5fb Increment versionCode from 43 to 44
+2daeeb5a Fix: Multi select play functionality (#1501)
+453bc82c fix multi select play functionality
+aedd45d2 remove bounds for increment and decrement
+6fb448c4 add subtitle speed functionality
+5c0cd779 add subtitle delay functionality
+fa00ca96 Revert Ruby version in publish workflow
+15aa8471 Remove 'ostruct' gem from Gemfile
+08eea8b9 Add ostruct gem to Gemfile
+0453e0d8 Bump versionCode and versionName to 43 and 0.15.0
+d9f9ce25 QA fixes (#1498)
+20d0749c Chore(Translations): Update from Hosted Weblate (#1497)
+f5cd6e2c Chore(translate): From weblate (Estonian)
+5e25fb72 Chore(translate): From weblate (Russian)
+67549a94 Chore(translate): From weblate (Chinese (Traditional Han script))
+3aa40acc Chore(translate): From weblate (Chinese (Simplified Han script))
+e0a2078a Chore(translate): From weblate (Czech)
+65852dc2 Chore(translate): From weblate (Russian)
+b291802e Chore(translate): From weblate (Chinese (Simplified Han script))
+692cb147 Chore(translate): From weblate (Chinese (Simplified Han script))
+6e269442 Chore(translate): From weblate (Polish)
+f1983e48 Chore(translate): From weblate (Greek)
+557c6502 Update nextlib to v1.9.0-0.10.0 (#1496)
+3e7ff429 add user data clear preferences
+1b82c2f6 fix video based rotation is not set when returning back from background play
+9d9b200f Update nextlib to v1.9.0-0.10.0
+821d1051 update about libraries version to latest version
+75b9e737 prevent duplicate media sync operations
+f82c4c41 run ktlintFormat
+bcd065ad update no videos found view
+1d45cee7 fix background is not set on missing permission view
+09c86fb2 add release with debug signing build type
+b5d7bfd6 Chore(Translations): Update from Hosted Weblate (#1492)
+93661c8b Chore(translate): From weblate (Chinese (Simplified Han script))
+c13b69a6 Update translation files
+7e459db5 Chore(translate): From weblate (Spanish)
+4ed19cfd Feat: Add shuffle mode (#1493)
+b3cb8f7d Merge branch 'main' into shuffle-mode
+4609d195 Delete .github/workflows/junie.yml
+6f4edc58 Delete .devcontainer directory
+898d2f47 Update peter-evans/create-pull-request action to v8 (#1495)
+b942ccfe Update dependency ruby to v4 (#1486)
+e20d0edb Update gradle/actions action to v5 (#1488)
+6f68b700 Update peter-evans/create-pull-request action to v8
+b61f7d48 Update actions/upload-artifact action to v6 (#1485)
+b9032f68 Update actions/setup-java action to v5 (#1484)
+52191fc2 Update actions/checkout action to v6 (#1483)
+3fd1c100 Add crash report screen (#1491)
+c0a9dd26 merge main branch
+bdb25964 Material3 expressive and multi select fixes (#1490)
+f76513a3 run ktlintFormat
+c5190c3e add shuffle mode
+524a649c fix seek sensitity reset
+e61b0f71 update subtitle text size preference to use inline slider
+e7390ce5 Chore(Translations): Update from Hosted Weblate (#1468)
+4fe15f1a run ktlintFormat
+c7117bc6 code cleanup
+0e9d56cb run ktlintFormat
+8f20dc3a add crash screen
+84cc037c remove timber logging and added a custom logger
+49a4f801 minor code cleanup
+f5441c30 migrate player error dialog to jetpack compose
+86e10874 update all preference screens/viewmodels to new pattern
+09f1b945 make preferences repository singleton
+6534b428 add seek sensitivity preference setting
+139d7f85 fix gestures not smooth
+c45e9917 fix spacing issue in selection actions sheet
+3ad67d3d Update gradle/actions action to v5
+a3c8ff10 Chore(translate): From weblate (Estonian)
+26dd8763 Chore(translate): From weblate (French)
+f93763d9 Chore(translate): From weblate (Finnish)
+085954af Chore(translate): From weblate (Russian)
+8d96db07 Chore(translate): From weblate (Polish)
+be7e678e Chore(translate): From weblate (Greek)
+41098224 Chore(translate): From weblate (Chinese (Simplified Han script))
+87d2f10f Update translation files
+b45c266f Chore(translate): From weblate (Portuguese (Brazil))
+f221cf13 Chore(translate): From weblate (Chinese (Simplified Han script))
+b84866fd Chore(translate): From weblate (Turkish)
+e6846b0e Chore(translate): From weblate (Japanese)
+ae07c08b Chore(translate): From weblate (French)
+ab793781 Update Gradle to v9 (#1487)
+71210117 add select all and deselect all buttons
+c85eae92 add selection vibration
+e45a2b96 don't show ui in display cutout
+31784389 fix spacing issues and remove fab button preference setting
+de2b5a6c Update Gradle to v9
+534a9293 fix folder still showing in tree mode even where there are no videos in that folder
+77bf5947 Update dependency ruby to v4
+abc6e7f0 Update actions/upload-artifact action to v6
+45b6c7be Show the selected items count along with total items in media picker
+d5177967 Add setting to hide player buttons background and adjust control sizes
+bdcda5ff Separate volume and brightness gestures and add pan gesture support
+be96dd3f fix status bar colors in player activity
+3a8c3bd4 update amoled dark theme
+8647f077 fix in tree mode deleting a folder doesn't delete sub folder videos
+677eb353 update status bars colors according to theme
+ddf60546 fix spacing issues in library screen
+9a845edb fix missing selected state in grid mode
+7287b6ac exit selection mode when delete action is clicked
+77315467 Update dependency androidx.test.ext:junit-ktx to v1.3.0 (#1479)
+7d16b5d8 Update actions/setup-java action to v5
+229e7c25 Update actions/checkout action to v6
+c976f405 Update dependency com.google.android.material:material to v1.13.0 (#1480)
+bc0d51cd Update room to v2.8.4 (#1482)
+03f9bccc Update dependency androidx.datastore:datastore to v1.2.0 (#1477)
+4b43ea83 Update room to v2.8.4
+51b9c84e Update dependency com.google.android.material:material to v1.13.0
+92729fe0 Update dependency androidx.test.ext:junit-ktx to v1.3.0
+31f673e0 Update dependency androidx.datastore:datastore to v1.2.0
+82b95ff2 Update androidxActivity to v1.12.2 (#1426)
+3502df50 Update dependency androidx.core:core-splashscreen to v1.2.0 (#1476)
+ebea843b Update dependency androidx.core:core-splashscreen to v1.2.0
+f5af973f Update androidxActivity to v1.12.2
+7e4b6b56 Add multi select feature (#1473)
+a9614f65 Migrate Renovate config (#1318)
+c17ade02 Update androidGradlePlugin to v8.13.2 (#1346)
+155738b6 Update Gradle to v8.14.3 (#1355)
+fbfd615c Update androidxLifecycle to v2.10.0 (#1367)
+3f24b18d merge main branch
+7fa007d4 Improved thumbnail generation (#1474)
+7eb76cc3 Update dependency androidx.navigation:navigation-compose to v2.9.6 (#1368)
+24cf096b Update dependency androidx.core:core-ktx to v1.17.0 (#1475)
+5154041d merge main branch
+79a0e90b Update dependency androidx.core:core-ktx to v1.17.0
+c9abbefd Update androidxLifecycle to v2.10.0
+a534cfa6 Material3 expressive redesign (#1472)
+304e76e2 run ktlintFormat
+96b3c915 improve thumbnail generation and speed
+45281971 improved thumbnail generation
+ce07250f run ktlintFormat
+6cba2bc6 show delete confirmation dialog
+b10af4ae Update dependency androidx.navigation:navigation-compose to v2.9.6
+abe42942 Migrate PlayerActivity to jetpack compose (#1467)
+3995e48a run ktlintFormat
+c27cabc1 move open file and open link to fab menu action items
+c709a1a0 hide top bar actions when in selection mode
+51a03fd4 merge media picker and media picker screens into one screen
+6d21f002 add multi select in media picker folder screen
+3c7c65a3 update default color scheme
+a54a9d02 fix grid view item views
+12d4e908 slight material 3 redesign
+56be4d19 show splash screen until activity state is loading
+9eb54940 redesign media picker screen to material 3 expressive
+f620f892 redesign media picker folder screen to material 3 expressive
+b176228e update kotlin version
+141fc169 redesign libraries screen to material 3 expressive
+7203ede7 run ktlintFormat
+67cc7783 update navigation animations
+d2c621d0 redesign rest of the preferences screens to material3 expressive
+b14c3f60 redesign player preferences screen to material3 expressive
+ceb11690 redesign appearence preferences and media library preferences screen to material3 expressive
+e621319b redesign settings screen to material3 expressive
+b835fc62 run ktlintFormat
+77fe2703 add a black overlay behind the controls for better visibility
+1bdfd734 run ktlintFormat
+63ca62af show loading when buffering only
+5bba2fae fix video zoom value resets after phone locked and unlocked
+89e67103 add player seek bar
+b02959c7 Update Gradle to v8.14.3
+22b11703 Update androidGradlePlugin to v8.13.2
+142305cf remove old xml views
+2aac0123 Chore(Translations): Update from Hosted Weblate (#1436)
+c1132285 don't hide the controls while interacting with it
+a34e9f45 run ktlintFormat
+e183b937 fix tap gesture triggering when double tap gesture is triggered
+c6f6c88d fix overlay exit animation not working
+b094cddd if overlay is open back button will close the overlay now
+0af46b1e add loading indicator and disable gestures if mediaitem can't handle gestures
+c18a8bbf fix gesture collision
+741a0fd5 remove fast seek option
+d42193fd add long press speed gesture
+b012da84 add double tap gesture indicators
+8a4537c3 minor fixes player screen
+9edcd868 fix replaceMediaItem infinite loop crash error
+17601216 removed volume boost feature
+394f65fc update controller animations
+11736b5e fix controls visibility
+c9b75fec fix seek info
+cb78dee2 improve video seek speed
+0542321d add disabled state for player button
+d4c59141 some small fixes
+45df449d fix video size is in px but set as dp
+96f6c560 save and restore loop mode
+1833644d add rotation state
+05e5241b save and restore screen brightness
+627dbca5 show video zoom value while zooming
+a331564f fix shutter view
+73d76b87 rename state class
+87b00405 save video zoom state in database for each video
+c5a62ae2 show volume and brightness gesture progress bars
+1a443e6f Chore(translate): From weblate (Spanish)
+9e4d0390 Chore(translate): From weblate (Chinese (Traditional Han script))
+9437715f refactor code
+7c90df88 add vertical brightness gesture
+70d78e58 add vertical volume gesture
+e7b74f72 add zoom gesture with pan support
+e1d35d23 add video scale selector in compose
+30bffece add pip functionality
+ad13b07a improve saving of track selections
+ad6dff61 update overlay show viewer
+51f30023 add playback speed selector view
+db8d284a Chore(translate): From weblate (Ukrainian)
+edf4b65d Chore(translate): From weblate (German)
+005ab7ff add cues state class
+255f650a migrate track selector dialogs to compose
+16cca0ae fix seek info is not shown on screen when controls are invisible
+574f2a95 add gesture state
+d770d278 add subtitle view to player surface
+8deaaa2c fix player is not set to compose ui after activity goes to stop and to start
+9a57a4ae add lock controls functionality
+0cef3cb2 add media conrols state
+609e428a add horizontal seek gestue
+4aea37a6 add double tap gesture to play pause the video
+87de5c76 remove wrong click handlers
+03e56226 show pending postion millis
+0e6d5c7a add player seek bar
+73e7dae0 show postion and duration of the video
+93015848 add screen rotation button
+194ac95c add video zoom button functionality
+50bbf53b add next and previous buttons
+31abcc59 add play pause button
+fd473b2a add loop button
+33886bee add compose player screen
+e822d3fa make player activity a component activity
+4fa73f9d Chore(translate): From weblate (Czech)
+3cb10759 Chore(translate): From weblate (Estonian)
+8c8631bf Chore(translate): From weblate (German)
+48029370 Chore(translate): From weblate (Bulgarian)
+7ddebc45 Chore(translate): From weblate (Greek)
+158c9eff Chore(translate): From weblate (Russian)
+f19f0acb Chore(translate): From weblate (English)
+b167709b update subtitle launcher
+74b31d62 fix next video resume doesn't work
+a5046cb1 Chore(translate): From weblate (Spanish)
+3ef1d835 Chore(translate): From weblate (Hebrew)
+b22c601f Chore(translate): From weblate (Japanese)
+7cc21d12 Chore(translate): From weblate (Spanish)
+8238a684 Chore(translate): From weblate (Kannada)
+2bfc2621 Chore(translation): Add from weblate (Kannada)
+eab7f80c Chore(translate): From weblate (Japanese)
+fd8ff37d Chore(translate): From weblate (Urdu)
+207d0a4b Chore(translation): Add from weblate (Urdu)
+6057d948 Chore(translate): From weblate (Persian)
+62dc0b56 bump versioncode
+b211f0e2 save playback position when service is stopped
+f593123f fix crash due to force foreground service stop
+ea4a4a88 Bump versionCode and versionName to 41 and 0.14.1
+364e22d9 Chore(Translations): Update from Hosted Weblate (#1414)
+92d2a4c4 Chore(translate): From weblate (Turkish)
+e90b539e Chore(translate): From weblate (Chinese (Traditional Han script))
+424ff6e9 Chore(translate): From weblate (Korean)
+d318e72d Fix video playback reset after screen off for some time (#1425)
+b255e06b Fix play console crashes (#1424)
+c0aa303f delete gemfile.lock
+0c338d4b remove android tests from github action workflow
+5a15887e run ktlintFormat
+c0274ccc potential fix for zoom gesture crash
+36c495c5 potential fix for sort exception crash
+77fe7cc8 potential fix for sql constraint crash
+157a5f57 potential fix for ForegroundServiceDidNotStartInTimeException
+1b23b3a0 fix update picture in picture params crash
+454b193e save playback position when playback isPlaying changed
+d15837bc Increment versionCode from 39 to 40
+1e91adc4 Chore(Translations): Update from Hosted Weblate (#1407)
+cc862c68 Chore(translate): From weblate (French)
+3dc46bc8 Chore(translate): From weblate (French)
+8371ff1b Chore(translate): From weblate (French)
+2c83cd4a Chore(translate): From weblate (French)
+a81d48e3 Increment versionCode from 38 to 39
+ae365356 Fix: Player black screen issue (#1403)
+891a7013 fix repeat mode when autoplay is off
+3bfa37c8 fix player black screen issue
+709acc3c update version code
+b3c282b3 Chore(Translations): Update from Hosted Weblate (#1394)
+2b4d5b53 Chore(translate): From weblate (Ukrainian)
+ee9f0f10 Chore(translate): From weblate (Portuguese (Brazil))
+9e42080c Fix: Media state update race conditions (#1397)
+0ebfedf1 Fix: Not showing error dialog properly (#1391) (#1395)
+9bffe99f run ktlintFormat
+41ac8731 fix media state updating race conditions
+a1aab22b fix: Not showing error dialog properly (#1391)
+4d0c4743 Fix: Autoplay issue off video exits issues (#1390)
+036baa32 Chore(Translations): Update from Hosted Weblate (#1387)
+9c97b3ac update version code
+a85147fe fix issue with autoplay off causing mediaitem to exit immediately after enter
+4e97fbb8 Chore(translate): From weblate (Czech)
+394a1304 Chore(translate): From weblate (Indonesian)
+fd4a8383 Chore(translate): From weblate (Vietnamese)
+49389946 Chore(translate): From weblate (Portuguese)
+0e38debb Chore(translate): From weblate (Chinese (Traditional Han script))
+f9e47d0e Chore(translate): From weblate (Ukrainian)
+65d98998 bump version code
+768c7724 Chore(Translations): Update from Hosted Weblate (#1385)
+e6c10689 Chore(translate): From weblate (Czech)
+3dc3e000 Chore(translate): From weblate (Estonian)
+7a93cc84 Chore(translate): From weblate (Bulgarian)
+4d1d6f70 Chore(translate): From weblate (Swedish)
+3c33cfda Chore(translate): From weblate (Romanian)
+71f085d3 Chore(translate): From weblate (Vietnamese)
+60aef221 Chore(translate): From weblate (Polish)
+810a1746 Chore(translate): From weblate (Punjabi)
+e0d2e63f Chore(translate): From weblate (Japanese)
+6bbd0965 Chore(translate): From weblate (Korean)
+92372077 Chore(translate): From weblate (Hindi)
+03f1a0e9 Chore(translate): From weblate (Hebrew)
+b234fd86 Chore(translate): From weblate (Portuguese)
+b5f4d9ff Chore(translate): From weblate (Turkish)
+caf8566e Chore(translate): From weblate (Dutch)
+b58c696c Chore(translate): From weblate (Hungarian)
+238bd1d8 Chore(translate): From weblate (Arabic)
+0ef50b86 Chore(translate): From weblate (Greek)
+b4f1e152 Chore(translate): From weblate (Norwegian Bokmål)
+cd2fabc5 Chore(translate): From weblate (Russian)
+8bef9cca Chore(translate): From weblate (Chinese (Simplified Han script))
+275c84d2 Chore(translate): From weblate (Spanish)
+a9dfef67 Chore(translate): From weblate (Persian)
+d5bbe1f1 update upi id
+ced8bb84 Chore: Update exoplayer to 1.8.0 (#1382)
+b464b30e update exoplayer to 1.8.0
+b68c75cd fix seek gesture issue
+e44871bb fix split apk building with bundle
+2bebeafc Version bump: 0.14.0 (code: 32) (#1378)
+42176130 Bump Android version to 0.14.0 (code: 32)
+3ce84caa Feat: Remember last playback position for all uris (#1374)
+4920fb6e fix bump version github action
+b755632f Chore: Update ci cd for version bump and publish (#1375)
+7cdbc9a2 fix tests
+0c397c76 use brance name instead of branch reference
+d5d2c274 update ci cd for version bump and publish
+cc23577c Chore(Translations): Update from Hosted Weblate (#1362)
+21316f6e run ktlintFormat
+9698cc83 fix resume issue
+1b962903 Chore(translate): From weblate (German)
+9e9c57e8 Chore(translate): From weblate (Portuguese (Brazil))
+5b88e5fe Chore(translate): From weblate (Bulgarian)
+712f87e4 Chore(translate): From weblate (Bulgarian)
+e1712f35 Chore(translate): From weblate (Bulgarian)
+951ee65c Chore(Translations): Update from Hosted Weblate (#1334)
+7d2abf40 close service on STOP_PLAYER_SESSION command
+5d97eac2 save media state for all uris
+df685b0b Chore(translate): From weblate (Portuguese (Brazil))
+d0a73cc0 Chore(translate): From weblate (Russian)
+e27114b2 Chore(translate): From weblate (Russian)
+9a164cc6 Chore(translate): From weblate (Thai)
+0c0992e8 Chore(translate): From weblate (Czech)
+c9d27641 Chore(translation): Add from weblate (Thai)
+310ceee0 Chore(translate): From weblate (Czech)
+e923a177 Chore(translate): From weblate (Arabic)
+e0e3e8c7 Chore(translate): From weblate (Czech)
+a56489e2 Chore(translate): From weblate (Estonian)
+d662db11 Chore(translate): From weblate (Polish)
+e8dbc917 Chore(translate): From weblate (Estonian)
+d70f79c3 Chore(translate): From weblate (Tamil)
+12a80516 Chore(translate): From weblate (Chinese (Traditional Han script))
+3c8050e2 Chore(translate): From weblate (Greek)
+7a28351d Chore(translate): From weblate (Ukrainian)
+8c10abe4 Chore(translate): From weblate (Greek)
+e5365c2a Chore(translate): From weblate (Chinese (Simplified Han script))
+f5da5571 Chore(translate): From weblate (Czech)
+38e48ab9 Chore(translate): From weblate (Estonian)
+4f5aa1f1 Chore(translate): From weblate (Chinese (Traditional Han script))
+513cf62a Chore(translate): From weblate (Polish)
+dbfec6fe Chore(translate): From weblate (Greek)
+2472a7bb Chore(translate): From weblate (Chinese (Simplified Han script))
+38900e49 Chore(translate): From weblate (Ukrainian)
+042a4d8c Show videos duration on folder (#1358)
+3eaf8ab5 Fix: Video zoom not remembered (#1357)
+14683dd1 Fix: Autoplay peek into next mediaitem (#1356)
+d2c28e01 Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.9.0 (#1350)
+8f5a4130 Update dependency androidx.compose:compose-bom to v2025.06.01 (#1335)
+831eef5e show total videos duration on folder icon
+a123be40 show videos duration as info field in folder list view
+4eddc216 Update dependency androidx.navigation:navigation-compose to v2.9.1 (#1353)
+8c8b6a32 run ktlintFormat
+56632fcc fix: video zoom not remembered correctly
+047fbfb3 run ktlintFormat
+7479ec79 fix: autoplay off peeking into next media item
+dd0d0136 Update dependency androidx.navigation:navigation-compose to v2.9.1
+b8868dc6 Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.9.0
+9e35cc55 Fix: repeat mode resume issue (#1342)
+6f79086b fix video starts at end and exits immediately
+c21b272e show upi always
+bfed823f fix repeat mode resume issue
+bbd989b0 Update dependency com.google.devtools.ksp to v2.1.21-2.0.2 (#1307)
+2353381d Update dependency androidx.compose:compose-bom to v2025.06.01
+5d4d07e3 Update room to v2.7.2 (#1333)
+55ed5a37 Feat: Add grid view for media items (#1332)
+e6c6704a merge main branch
+ff6f6c85 add grid layout previews
+eabcf24e Update room to v2.7.2
+33ab9754 Feat: Add about page (#1331)
+f03a9b1c run ktlintFormat
+02f4ca96 add grid layout for media view
+52e1c434 Chore(Translations): Update from Hosted Weblate (#1312)
+30b35ccd run ktlintFormat
+0633021e add about screen ui
+1da7ee84 Chore(translate): From weblate (Arabic)
+ef9a0805 Chore(translate): From weblate (Russian)
+d06a7fcc Chore(translate): From weblate (Portuguese (Brazil))
+1f65efc5 Chore(translate): From weblate (Czech)
+014441a3 Chore(translate): From weblate (Interlingua)
+52046e49 Chore(translate): From weblate (Polish)
+98097e13 Chore(translate): From weblate (French)
+59c39eda Chore(translate): From weblate (Czech)
+f66788e0 Chore(translate): From weblate (Estonian)
+10040ed3 Chore(translate): From weblate (Chinese (Traditional Han script))
+28da9b74 Chore(translate): From weblate (Greek)
+70975e0b Chore(translate): From weblate (Portuguese (Brazil))
+5fa7b991 Chore(translate): From weblate (Chinese (Simplified Han script))
+669b7fe4 Chore(translate): From weblate (Ukrainian)
+67e11525 Fix: Reset video zoom value to 1 when switching video zoom modes (#1330)
+13519b5e chore(deps): update androidgradleplugin to v8.10.1 (#1213)
+85bf8f01 chore(deps): update dependency gradle to v8.14.2 (#1234)
+b382326b fix(deps): update hilt to v2.56.2 (#1214)
+569a958d chore(deps): update dependency com.google.devtools.ksp to v2.1.21-2.0.2
+c2425b95 reset video zoom value to 1 when switching video zoom modes
+5e6cb317 chore(deps): update dependency org.jlleitschuh.gradle.ktlint to v12.3.0 (#1320)
+aec9aaa7 fix(deps): update dependency androidx.appcompat:appcompat to v1.7.1 (#1319)
+3340f70b Initialize JetBrains Junie 🚀 (#1329)
+dec00809 feat(junie): added .devcontainer.json
+9a653606 feat(junie): added .junie workflow
+1faa2223 fix(deps): update dependency androidx.appcompat:appcompat to v1.7.1
+f36a9d56 fix(deps): update dependency androidx.core:core-ktx to v1.16.0 (#1322)
+89dc4d5e fix(deps): update dependency androidx.navigation:navigation-compose to v2.9.0 (#1323)
+064b22dd fix(deps): update dependency androidx.compose:compose-bom to v2025.06.00 (#1321)
+ca747877 fix(deps): update dependency androidx.navigation:navigation-compose to v2.9.0
+f558e7e1 fix(deps): update dependency androidx.core:core-ktx to v1.16.0
+e3f63693 fix(deps): update dependency androidx.compose:compose-bom to v2025.06.00
+95c6424e chore(deps): update dependency org.jlleitschuh.gradle.ktlint to v12.3.0
+0c5c7af0 fix(deps): update androidxlifecycle to v2.9.1 (#1316)
+b48524a1 Update kotlin monorepo to v2.1.21 (#1237)
+07b30457 Merge branch 'main' into renovate/kotlin-monorepo
+2cb7f1cd fix(deps): update androidxlifecycle to v2.9.1
+b6e38071 Update androidxMedia3 to v1.7.1 (#1317)
+7f7fff04 fix icon error in media session custom button
+e5b3c2e2 fix(deps): update dependency androidx.datastore:datastore to v1.1.7 (#1221)
+f32e9782 chore(config): migrate config renovate.json
+8d00b74f fix(deps): update androidxmedia3 to v1.7.1
+1266ab40 Merge branch 'main' into renovate/kotlin-monorepo
+9b965a4b lint: run ktlintFormat
+456cdef2 update kotlin, ksp, room versions
+83d4a546 chore: handle code warnings
+330ef327 update nextlib library
+35832942 Update dependency gradle to v8.14.2
+f19e0fbe Update hilt to v2.56.2
+798a06fc Update kotlin monorepo to v2.1.21
+cbc7b8f4 Update dependency androidx.datastore:datastore to v1.1.7
+98d2a7ca Chore(Translations): Update from Hosted Weblate (#1282)
+923cd29d Chore(translate): From weblate (Chinese (Traditional Han script))
+2ed5ad6e Chore(translate): From weblate (Chinese (Traditional Han script))
+a0b4df12 Chore(translate): From weblate (Czech)
+78bedaaa Chore(translate): From weblate (Bengali)
+c609d83d Chore(translate): From weblate (Czech)
+55c2f787 Chore(translate): From weblate (Czech)
+8c0badf1 Chore(translate): From weblate (Chinese (Traditional Han script))
+47f5f1d2 Chore(translate): From weblate (Czech)
+1f6971de Chore(translate): From weblate (Czech)
+05d5f37d Chore(translate): From weblate (Czech)
+0c92593a Fix: Close activity when pip window closes (#1306)
+c096c735 Feat: Video loop mode (#1304)
+31945be3 Fix: Screen does not turn off when playback is paused (#1309)
+eb9a35d6 Fix: playback doesnt resume when player set to background if resume set to no (#1310)
+8663199a fix: playback doesnt resume when player set to background if resume set to no
+a8356f31 fix: screen does not turn off when playback is paused
+f62a65d9 Update androidGradlePlugin to v8.10.1
+76e31d6a Update dependency com.google.accompanist:accompanist-permissions to v0.37.3 (#1303)
+881e1778 Update dependency androidx.constraintlayout:constraintlayout to v2.2.1 (#1302)
+6c506ba7 Fix: seek gesture doesnt work when returning to player during background playback (#1305)
+4c581791 fix: close activity when pip window closes
+cb26b003 fix: seek gesture doesnt work when returning to player view during background playback
+aee1d525 lint: run ktlintFormat
+704fb4d6 Update dependency com.google.accompanist:accompanist-permissions to v0.37.3
+afeb637c Update dependency androidx.constraintlayout:constraintlayout to v2.2.1
+8bb46083 Update androidxActivity to v1.10.1 (#1222)
+bbb348c9 Update dependency androidx.compose:compose-bom to v2025 (#1223)
+2418ed31 feat: updated loop icons
+57b68e50 feat: add video loop mode
+8ea8e200 Update dependency androidx.compose:compose-bom to v2025
+c8df054d Chore(Translations): Update from Hosted Weblate (#1224)
+a4e6cc01 Chore(translate): From weblate (Czech)
+fec8f9f3 Chore(translate): From weblate (Czech)
+f6f7b432 Chore(translate): From weblate (Czech)
+5e57380c Chore(translate): From weblate (Bengali)
+6ccaca39 Chore(translate): From weblate (Persian)
+1af6b3dd Chore(translate): From weblate (Bengali)
+03f6421c Chore(translate): From weblate (Czech)
+1ece9b2f Chore(translate): From weblate (Bengali)
+8fbd50b8 Chore(translation): Add from weblate (Czech)
+0992b34e Chore(translate): From weblate (Italian)
+056f48de Chore(translate): From weblate (Persian)
+4b9b17ea Chore(translate): From weblate (Portuguese (Brazil))
+56bed09b Update androidxActivity to v1.10.1
+72fdb627 Chore(translate): From weblate (Chinese (Traditional Han script))
+22cff13a Chore(translate): From weblate (German)
+e882b7d1 Chore(translate): From weblate (Chinese (Traditional Han script))
+89352d10 Chore(translate): From weblate (French)
+8675b947 Chore(translate): From weblate (Finnish)
+2a3b5ba2 Chore(translate): From weblate (Finnish)
+337898b5 Chore(translate): From weblate (Estonian)
+7c9a3513 Chore(translate): From weblate (Estonian)
+50ce21ae Chore(translate): From weblate (Estonian)
+994cadb9 Chore(translation): Add from weblate (Estonian)
+b885665b Chore(translate): From weblate (Tamil)
+c28d0f6f Chore(translate): From weblate (Bengali)
+6897650e Chore(translate): From weblate (Indonesian)
+f494c25d Chore(translate): From weblate (Finnish)
+77527622 Chore(translation): Add from weblate (Finnish)
+0ec3e768 Chore(translate): From weblate (Greek)
+faa8013c Chore(translate): From weblate (Chinese (Simplified Han script))
+9e5576d5 Chore(translate): From weblate (Ukrainian)
+ece6c490 Build: Release v0.13.0 (#1220)
+eea9b998 updated changelog
+a1507165 Release version 0.13.0
+d70d7b0d fix minor issue
+12657ac9 Fix: Issues with github build publish action (#1219)
+abec77cb Build: v0.13.0 release (#1216)
+9485e565 Release version 0.13.0
+3199c864 add changelog
+ed0fca78 merge main branch
+4e75bac1 Chore(Translations): Update from Hosted Weblate (#1198)
+99173340 Chore(translate): From weblate (Korean)
+8b13db07 Chore(translate): From weblate (Turkish)
+ffe792c8 Chore(translate): From weblate (Portuguese (Brazil))
+c64fff2b Chore(translate): From weblate (Chinese (Simplified Han script))
+43d73c21 Chore(translate): From weblate (Chinese (Simplified Han script))
+b46224b0 Chore(translate): From weblate (German)
+29b4cf2d Chore(translate): From weblate (Indonesian)
+41539cd8 Release version 0.13.0-rc05
+0b437107 Fix: No video when network video is played and crash when open local video is played (#1197)
+6ae7b81e Release version 0.13.0-rc04
+efdba313 fix: volume boost not working
+ae5d295a Release version 0.13.0-rc04
+84ec512d fix issue with null intent crash
+c93eb46e Merge branch 'main' into release/v0.13.0
+3288e9ea Fix: Null intent when reopened from recents (#1192)
+aa87c719 Fix: Exclude dependencies info from generated apks and bundle (#1189)
+77622af8 Merge branch 'main' into release/v0.13.0
+dfe675b8 remove fastlane build data files
+fbcf00e9 Release version 0.13.0-rc03
+4d85b09d Fix: Minor issues caused by background playback (#1186)
+ad3bfb7b Chore: Fix issue with github actions (#1185)
+4c7e09af Release version 0.13.0-rc02
+738983cb Release version 0.13.0-rc01
+d4fd97a5 Release version 0.13.0-rc01
+2b461387 Merge main branch changes (#1183)
+b5eea015 Fix: Playback speed and background play issues (#1182)
+0f510dde Update dependency gradle to v8.12 (#1179)
+47d234d3 Update kotlinx-coroutines monorepo to v1.10.1 (#1176)
+bef8b4a5 Update androidxMedia3 to v1.5.1 (#1175)
+bba6aa03 Update nextlib to v0.8.4 (#1178)
+d95e393c Update hilt to v2.54 (#1180)
+472dfcbc Chore(Translations): Update from Hosted Weblate (#1181)
+54786006 Chore(translate): From weblate (Russian)
+4b7c974a Chore(translate): From weblate (Portuguese (Brazil))
+63227394 Chore(translate): From weblate (Chinese (Simplified Han script))
+96fba438 Release version 0.13.0-rc01
+d79c6905 Chore: Fix publish action (#1174)
+23c40bfe Chore: Update publish action (#1173)
+94a324f5 Chore: Add action to update version and release app (#1171)
+78a67a45 Fix: Minor pip and background play issues (#1168)
+0f6aa632 chore(deps): update dependency fastlane to v2.226.0 (#1170)
+0723a6b5 chore(deps): update dependency fastlane to v2.226.0 (#1169)
+1e1d6f1f chore(deps): update hilt to v2.53.1 (#1163)
+5b0cfd88 chore(deps): update dependency fastlane to v2.226.0 (#1164)
+33413300 Merge pull request #1161 from weblate/weblate-next-player-android-strings-core
+a68c903a Chore(translate): From weblate (Arabic)
+cdb91632 Chore(translate): From weblate (Spanish)
+1d5bf296 Chore(translate): From weblate (Chinese (Simplified Han script))
+aeee20a6 Chore(translate): From weblate (Bulgarian)
+49b68b03 Chore(translate): From weblate (Polish)
+05f1a332 Chore(translate): From weblate (Chinese (Simplified Han script))
+5b20df3d Chore(translate): From weblate (Ukrainian)
+ff1b5e08 Chore(translate): From weblate (Greek)
+0fa0c5ed Chore(translate): From weblate (Bulgarian)
+ba214878 Chore(translate): From weblate (Greek)
+3ef526cd Chore(translate): From weblate (Chinese (Simplified Han script))
+8fa2df3a Chore(translate): From weblate (Ukrainian)
+9e3bd17b fix(deps): update dependency androidx.navigation:navigation-compose to v2.8.5 (#1165)
+8afa579a fix(deps): update dependency androidx.compose:compose-bom to v2024.12.01 (#1166)
+3a0fcdf9 fix(deps): update dependency com.google.accompanist:accompanist-permissions to v0.37.0 (#1167)
+02fac1df Chore: Add debug keystore for consistent debug builds (#1162)
+61ec3144 chore(deps): update dependency fastlane to v2.225.0 (#1148)
+720c3a91 Feat: Pip improvements (#1101)
+f1957c53 Fix: Parent folder not updated for video after moving to new folder (#1158)
+70e9a92b fix(deps): update nextlib to v0.8.3 (#1157)
+88a6de54 fix(deps): update androidxmedia3 to v1.5.0 (#1152)
+c89b6f56 fix(deps): update kotlinx-coroutines monorepo to v1.9.0 (#1156)
+143fdd5f Merge pull request #1133 from weblate/weblate-next-player-android-strings-core
+5e57ba27 Chore(translate): From weblate (French)
+6ab6fd7f Chore(translate): From weblate (French)
+2cf8dcb6 Chore(translate): From weblate (Japanese)
+6a3b949e chore(deps): update kotlin monorepo to v2.1.0 (#1064)
+6c1345ff Update dependency androidx.navigation:navigation-compose to v2.8.4 (#1095)
+e3b6d262 fix(deps): update dependency androidx.compose:compose-bom to v2024.11.00 (#1094)
+02cc757e fix(deps): update dependency androidx.core:core-ktx to v1.15.0 (#1154)
+f839674d fix(deps): update dependency com.google.accompanist:accompanist-permissions to v0.36.0 (#1155)
+48513fc2 Feat: Background playback (#1103)
+7154a052 fix(deps): update dependency androidx.constraintlayout:constraintlayout to v2.2.0 (#1153)
+d248415a chore(deps): update dependency gradle to v8.11.1 (#1149)
+f82030e3 Update dependency org.jlleitschuh.gradle.ktlint to v12.1.2 (#1147)
+bb102490 chore(deps): update hilt to v2.53 (#1150)
+5d22abb6 fix(deps): update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.7.3 (#1080)
+32c51cc1 Update androidxActivity to v1.9.3 (#1092)
+6f65e4d9 Update androidxLifecycle to v2.8.7 (#1093)
+7a5112c1 chore(deps): update peter-evans/create-pull-request action to v7 (#1088)
+84acd3af Update aboutlibraries to v11.2.3 (#1067)
+9c479995 Update androidGradlePlugin to v8.7.3 (#1083)
+bde429b0 Merge pull request #1121 from weblate/weblate-next-player-android-strings-core
+fe528b4f Chore(translate): From weblate (Italian)
+1107d7a1 Chore(translate): From weblate (French)
+1ac8f320 Chore(translate): From weblate (Bulgarian)
+a8c1c2cc Chore(translate): From weblate (Korean)
+6f813916 Chore(translate): From weblate (Spanish)
+b56cf14f Chore(translate): From weblate (Bulgarian)
+e472b857 Chore(translate): From weblate (Indonesian)
+d7dc5345 Chore(translate): From weblate (Arabic)
+0a066f2e Chore(translate): From weblate (Russian)
+d3b1d910 Chore(translate): From weblate (Interlingua)
+052c4941 Chore(translate): From weblate (German)
+97cf534b Chore(translate): From weblate (Russian)
+7e62f3fb Merge pull request #1085 from weblate/weblate-next-player-android-strings-core
+8377343e Chore(translate): From weblate (Portuguese (Brazil))
+5546f033 Chore(translate): From weblate (Bulgarian)
+bdd54baa Chore(translate): From weblate (Polish)
+dd2d113e Chore(translate): From weblate (Punjabi)
+09cde2df Chore(translate): From weblate (Hindi)
+2ea89dff Chore(translate): From weblate (Turkish)
+c1e2eee6 Chore(translate): From weblate (Chinese (Simplified Han script))
+ab104f01 Chore(translate): From weblate (Spanish)
+a6cad7fd Chore(translate): From weblate (Ukrainian)
+b568a9c8 Chore(translate): From weblate (Bulgarian)
+47cf53f0 Chore(translate): From weblate (Greek)
+de0aef6e Chore(translate): From weblate (German)
+f6c2a770 Chore(translate): From weblate (Korean)
+d6c6f5b6 Chore(translate): From weblate (Bulgarian)
+9c1c03a4 Chore(translation): Add from weblate (Bulgarian)
+e14ac0e9 Chore(translate): From weblate (French)
+d3e1afdc Chore(translate): From weblate (French)
+c71b31d7 Chore(translate): From weblate (Indonesian)
+a7e6be62 Chore(translate): From weblate (Italian)
+e6679701 Chore(translate): From weblate (Turkish)
+6b8936df Chore(translate): From weblate (Spanish)
+e902c9ee Chore(translate): From weblate (Tamil)
+4053ccc2 Chore(translate): From weblate (Indonesian)
+789c538b Chore(translation): Add from weblate (Tamil)
+749f3e53 Chore(translate): From weblate (Greek)
+78f64aa3 Chore(translate): From weblate (Ukrainian)
+3a92ced8 Feat: Add preferences to change control buttons position (#1076)
+b953ad8a chore: update target and compile sdk to 35 (#1102)
+eed9aa34 Build: prepare for v0.12.3 (20) release (#1084)
+390a675d Merge pull request #1070 from weblate/weblate-next-player-android-strings-core
+0486d31a Chore(translate): From weblate (Chinese (Traditional))
+af2c16a5 Chore(translate): From weblate (Korean)
+2e24c743 Chore(translate): From weblate (Arabic)
+6bd693be Chore(translate): From weblate (Interlingua)
+b1d9c307 Chore(translate): From weblate (Polish)
+a9ec02c1 Chore(translate): From weblate (Punjabi)
+0b3142c3 Chore(translate): From weblate (Italian)
+f62c15a6 Chore(translate): From weblate (Hindi)
+e2882d57 Chore(translate): From weblate (French)
+7397c95d Chore(translate): From weblate (German)
+3df6a141 Chore(translate): From weblate (Greek)
+12dff3d5 Chore(translate): From weblate (Portuguese (Brazil))
+3e194c15 Chore(translate): From weblate (Russian)
+27225d15 Chore(translate): From weblate (Chinese (Simplified))
+2de7bb57 Chore(translate): From weblate (Spanish)
+46b18139 Chore(translate): From weblate (Ukrainian)
+22cf2e54 Chore(translate): From weblate (Indonesian)
+30bdd93d Chore(translate): From weblate (Greek)
+28c889c2 Chore(translate): From weblate (Russian)
+355170d4 Update dependency androidx.compose:compose-bom to v2024.08.00 (#1062)
+30421960 Update androidxMedia3 to v1.4.1 (#1077)
+6342957a Build: prepare for v0.12.2 (19) release (#1073)
+cabe4673 Fix: Crash when calling get storage volumes on some devices (#1072)
+be77bb39 Build: prepare for v0.12.1 (18) release (#1058)
+dfc8b563 Merge pull request #1060 from weblate/weblate-next-player-android-strings-core
+83a3e1af Chore(translate): From weblate (Punjabi)
+1eb5c226 Chore(translate): From weblate (Arabic)
+c2ac9fc6 Fix: Sorting of media in Tree view mode (#1056)
+df0a8eaf Update TR Locales (#1043)
+0ab198bb Merge pull request #1037 from weblate/weblate-next-player-android-strings-core
+93b51ade Chore(translate): From weblate (Hindi)
+63d688a4 Chore(translate): From weblate (Polish)
+fb4799e6 Chore(translate): From weblate (Portuguese (Brazil))
+a4b5c4ff Chore(translate): From weblate (Chinese (Simplified))
+942109ff Chore(translate): From weblate (Spanish)
+15e6654a Chore(translate): From weblate (Ukrainian)
+104c30a1 Chore(translate): From weblate (Greek)
+db793487 Chore(translate): From weblate (Chinese (Traditional))
+b38da311 Chore(translate): From weblate (Polish)
+ea561da0 Chore(translate): From weblate (Arabic)
+1d578d43 Update dependency gradle to v8.10 (#1042)
+4b00844f Fix: Minor folder tree view mode issues (#1052)
+280dcaf5 Fix: Portrait video orientation changing to landscape and switching to portrait (#1050)
+e1878545 Fix: Tree view mode issues (#1045)
+e42adeb1 Feat: Played progress indicator improvements (#1047)
+46e91615 CI: Combined publish action (#1049)
+49a1f895 CI: Add play store publish github action (#1048)
+dbca34de Chore: Fix github actions (#1046)
+da21873e Fix: Sd Card folders are not shown (#1040)
+fc43752c Build: prepare for v0.12.0 (17) release (#1033)
+40fa193d Update actions/checkout action to v4 (#1031)
+7b66667e Chore: Update bump_version github action (#1032)
+34318f47 Chore: Add bump version action and updated release action (#1030)
+dd1f8142 Update nextlib to v0.8.2 (#1029)
+cc9fa85f Feat: Add played progress indicator to video view (#1028)
+44963d67 Chore: Database reset (#1027)
+11f51332 Chore(Translations): Update from Hosted Weblate (#996)
+d2b3cc25 Update androidGradlePlugin to v8.5.2 (#1025)
+8e7d6e3d Update nextlib to v0.8.1 (#1026)
+19b0d7c1 Update dependency com.google.devtools.ksp to v2.0.10-1.0.24 (#949)
+f5648bab Update dependency gradle to v8.9 (#1000)
+60b859e1 Update hilt to v2.52 (#1023)
+f1f23252 Update androidxActivity to v1.9.1 (#1010)
+55c77b0e Update androidxLifecycle to v2.8.4 (#1011)
+456dd954 Update kotlin monorepo to v2.0.10 (#1024)
+551df3d5 Fix: Sync media and player next button not working sometimes (#1022)
+14a24f36 get videos with info in folder tree view (#1016)
+6b249656 Update androidxMedia3 to v1.4.0 (#1013)
+e078cb40 Feat: Folder tree view mode (#1015)
+7ae0e4e6 Update dependency io.coil-kt:coil-compose to v2.7.0 (#1005)
+9b94a685 Feat: Add subtitle charset detection for network files (#1012)
+e0267bc3 Fix: Video Zoom not remembered between player sessions (#1007)
+a74442cd Fix: Charset detection by using full input stream (#1008)
+541e6a14 Update androidGradlePlugin to v8.5.1 (#1001)
+f6a51e38 Feat: Add Swipe refresh to media (#985)
+6b38591f Update dependency gradle to v8.8 (#994)
+e5491bf6 Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.7.1 (#995)
+4ac20e83 Update aboutlibraries (#935)
+faefcb7b Update dependency com.google.android.material:material to v1.12.0 (#940)
+1e859fc6 Update dependency androidx.test.ext:junit-ktx to v1.2.1 (#990)
+514651d2 Update dependency androidx.test.espresso:espresso-core to v3.6.1 (#989)
+b0df9a78 Update dependency androidx.appcompat:appcompat to v1.7.0 (#988)
+b8eb3ca7 Update dependency androidx.core:core-ktx to v1.13.1 (#937)
+7122674c Update dependency org.jlleitschuh.gradle.ktlint to v12.1.1 (#947)
+4560ed21 Update kotlinxCoroutines to v1.8.1 (#952)
+24a52da3 Update androidxLifecycle to v2.8.3 (#956)
+c58c9e6a Update dependency com.github.albfernandez:juniversalchardet to v2.5.0 (#992)
+0a0e09cc Feat: Add playback speed shortcuts and skip silence (#991)
+a7532699 Update dependency androidx.compose:compose-bom to v2024.06.00 (#939)
+2c1cc7f2 Update androidGradlePlugin to v8.5.0 (#961)
+5df32fde Merge pull request #986 from anilbeesetti/kotlin-2.0
+7ff65913 add trailing comma lint rule
+cac413dd update kotlin to 2.0.0
+d02df0e2 Merge pull request #948 from weblate/weblate-next-player-android-strings-core
+6aeaa53b Chore(translate): From weblate (Polish)
+78d0ffba Chore(translate): From weblate (Russian)
+ecc55ac8 Chore(translate): From weblate (Malayalam)
+c1022667 Chore(translate): From weblate (Hungarian)
+47a45175 Chore(translate): From weblate (Portuguese (Brazil))
+3917e4d7 Chore(translate): From weblate (Ukrainian)
+d6737a97 Update androidGradlePlugin to v8.4.0 (#869)
+1d70d728 Build: Prepare for v0.11.1 release (#945)
+739d4956 Merge pull request #929 from weblate/weblate-next-player-android-strings-core
+a4c6b077 Chore(translate): From weblate (Greek)
+a3f089a8 Chore(translate): From weblate (French)
+82b7ee0a Chore(translate): From weblate (Chinese (Simplified))
+dd0e6b24 Chore(translate): From weblate (Indonesian)
+dd80951e Chore(translate): From weblate (Korean)
+fa7aa3de Chore(translate): From weblate (Arabic)
+31a07ca6 Chore(translate): From weblate (Portuguese (Brazil))
+52ecb5b7 Chore(translate): From weblate (Portuguese (Brazil))
+6628d117 fix(deps): update dependency androidx.datastore:datastore to v1.1.1 (#938)
+c1f6ddd0 Chore: Remove convention plugins (#942)
+0ad7bbe3 Fix: Pip crash in player and subtitle styles not applied correctly (#944)
+c60cefd4 build: bump version to 0.11.0 and versionCode to 15 (#923)
+520ff43e Update androidxActivity to v1.9.0 (#914)
+a394a512 Update dependency androidx.compose:compose-bom to v2024.04.01 (#901)
+fbe3322c Update aboutlibraries to v11.1.3 (#907)
+8b894195 Update dependency com.google.devtools.ksp to v1.9.23-1.0.20 (#902)
+247e6f7e Update gradle/wrapper-validation-action action to v3 (#910)
+7aa52269 Fix:- Sorting files with numbers are not sorted correctly (#922)
+f327373f Update nextlib to v0.7.0 (#911)
+1d01ab32 Update androidxMedia3 to v1.3.1 (#908)
+66d40dc8 Merge pull request #920 from weblate/weblate-next-player-android-strings-core
+54c6f267 Chore(translate): From weblate (Hungarian)
+dd28f1a6 Chore(translate): From weblate (Portuguese (Brazil))
+147320a8 Chore(translate): From weblate (Catalan)
+3183fe69 Chore(translation): Add from weblate (Catalan)
+b0d6ec5f Merge pull request #898 from weblate/weblate-next-player-android-strings-core
+23b9a083 Chore(translate): From weblate (Russian)
+b92fba5f Chore(translate): From weblate (Russian)
+ed0ccd6b Chore(translate): From weblate (Russian)
+5d5f9179 Chore(translate): From weblate (Vietnamese)
+227998e3 Chore(translate): From weblate (Russian)
+92a62837 Chore(translate): From weblate (German)
+6c3a356f Chore(translate): From weblate (Turkish)
+317f4249 Chore(translate): From weblate (Russian)
+59db4e62 Chore(translate): From weblate (Punjabi)
+3626ef58 Chore(translate): From weblate (Italian)
+c4f1b6ab Chore(translate): From weblate (Interlingua)
+ed63ef21 Chore(translate): From weblate (Interlingua)
+385eb370 Chore(translate): From weblate (Italian)
+50c9d643 Chore(translate): From weblate (Ukrainian)
+c51bf785 Update dependency androidx.core:core-ktx to v1.13.0 (#915)
+9133e298 Update dependency androidx.datastore:datastore to v1.1.0 (#916)
+9afe30ca Merge pull request #844 from anilbeesetti/renovate/major-ktlint
+78fddb77 Merge pull request #886 from weblate/weblate-next-player-android-strings-core
+46094672 update editorconfig
+6f684554 Update dependency org.jlleitschuh.gradle.ktlint to v12
+9549b3ad Chore(translate): From weblate (Portuguese (Brazil))
+0f1aa08c Chore(translate): From weblate (Chinese (Traditional))
+0ae9a855 Chore(translate): From weblate (Hindi)
+69665018 Chore(translate): From weblate (Greek)
+d18ee26d Chore(translate): From weblate (Chinese (Simplified))
+031733b8 Chore(translate): From weblate (Spanish)
+0242b817 Chore(translate): From weblate (Greek)
+7466e4d6 Chore(translate): From weblate (German)
+079c8de4 Update hilt to v2.51.1 (#890)
+ebb80a9d Fix: Some Ui fixes (#892)
+a034a275 reset viewmodel before autoplaying next video (#891)
+a7ccbc16 Feat: Add floating button to play last played video (#884)
+1dcfbe14 Fix: Minor player fixes (#885)
+7735db8a Merge pull request #883 from anilbeesetti/player/lastplayed
+79349c94 fix directory dao tests
+400d2e74 add previews for folderitem
+b7f00d83 Merge pull request #864 from weblate/weblate-next-player-android-strings-core
+3398bebc lint: run ktlintFormat
+fc050068 add last played video to folder state
+7cd12140 add last played field to video state
+134e3354 Chore(translate): From weblate (Italian)
+d64deb77 Chore(translate): From weblate (Turkish)
+5477699a Chore(translate): From weblate (Russian)
+afba4045 Chore(translate): From weblate (Turkish)
+9f6710be Chore(translate): From weblate (Russian)
+db354525 Chore(translate): From weblate (Vietnamese)
+09b53c30 Chore(translate): From weblate (Russian)
+2d336e72 Chore(translate): From weblate (Greek)
+b6008a87 Chore(translate): From weblate (Spanish)
+ac348a63 Chore(translate): From weblate (Punjabi)
+0ea9bbd0 Chore(translate): From weblate (Hindi)
+65d03605 Chore(translate): From weblate (Ukrainian)
+1053b817 Update dependency androidx.compose:compose-bom to v2024.03.00 (#870)
+24c8b700 Update kotlin monorepo to v1.9.23 (#871)
+4b9b93cd Update hilt to v2.51 (#865)
+665ce5a5 Update dependency gradle to v8.7 (#882)
+e350cf50 Update aboutlibraries to v11 (#866)
+e70950eb Update r0adkll/sign-android-release digest to f30bdd3 (#867)
+792188bb Update softprops/action-gh-release action to v2 (#877)
+8e2adee0 Update androidxMedia3 to v1.3.0 (#872)
+b077c83f Update dependency io.coil-kt:coil-compose to v2.6.0 (#863)
+b208c11a Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.6.3 (#857)
+52fd7393 Update dependency androidx.navigation:navigation-compose to v2.7.7 (#848)
+ecfdafc2 Update kotlinxCoroutines to v1.8.0 (#856)
+260caeea Update dependency androidx.hilt:hilt-navigation-compose to v1.2.0 (#861)
+3fa55829 Merge pull request #862 from anilbeesetti/renovate/androidxcomposebom
+00ecae18 Merge pull request #847 from weblate/weblate-next-player-android-strings-core
+a605807a Update dependency androidx.compose:compose-bom to v2024.02.01
+e4fd7646 Chore(translate): From weblate (Chinese (Traditional))
+7352e536 Chore(translate): From weblate (Portuguese (Brazil))
+f30ed5ab Chore(translate): From weblate (Interlingua)
+251f7678 Chore(translate): From weblate (Korean)
+5ef52865 Chore(translate): From weblate (Greek)
+4854ad1b Chore(translate): From weblate (Chinese (Simplified))
+8844af22 Chore(translate): From weblate (Chinese (Traditional))
+2c7ca396 Chore(translate): From weblate (Punjabi)
+1d7b334a Chore(translate): From weblate (Hindi)
+dc3dfde9 Chore(translate): From weblate (Persian)
+3a6ec500 Chore(translate): From weblate (Chinese (Simplified))
+31fea953 Chore(translate): From weblate (Spanish)
+8e02c932 Chore(translate): From weblate (Interlingua)
+a3c1bef0 Chore(translate): From weblate (Portuguese (Brazil))
+0ecca839 Chore(translate): From weblate (Chinese (Simplified))
+2db73095 Chore(translate): From weblate (Ukrainian)
+3c2366b5 Chore(translate): From weblate (Danish)
+2bdb73ff Chore(translate): From weblate (Portuguese (Brazil))
+29f28ed1 Chore(translation): Add from weblate (Danish)
+22c3447f Chore(translate): From weblate (Chinese (Traditional))
+0d036dc5 Chore(translate): From weblate (Spanish)
+8c7c3086 Chore(translate): From weblate (Interlingua)
+6c612c7c Chore(translate): From weblate (Punjabi)
+a00f32fc Chore(translate): From weblate (Hindi)
+5efe84fe Chore(translate): From weblate (Arabic)
+f209a2d4 Chore(translate): From weblate (Chinese (Simplified))
+594acc5c Refactor: Minior ui imporvements (#860)
+0f1acaaf Feat: Add rename video feature (#859)
+0b656780 Update dependency androidx.compose:compose-bom to v2024 (#851)
+7a429afb Refactor: Update primary key in database to media uri (#854)
+02df74e2 Update androidGradlePlugin to v8.2.2 (#817)
+f5ddbfc2 Update dependency gradle to v8.6 (#853)
+7b3a6203 Refactor: Long press to select local subtitle to button on dialog (#850)
+cd28eb97 Merge pull request #832 from weblate/weblate-next-player-android-strings-core
+681899b5 Chore(translate): From weblate (Ukrainian)
+39dcd811 Chore(translate): From weblate (Persian)
+12d6e43e Chore(translate): From weblate (French)
+254abcb7 Fix: MediaInfoBuilder crashes (#845)
+b08c08cf Feat: Add picture in picture mode (#646)
+48985477 Update androidxMedia3 to v1.2.1 (#827)
+290a3379 Revert "Update dependency com.google.accompanist:accompanist-permissions to v…" (#842)
+67675eff Chore: Replace macos with ubuntu with kvm enabled to run ui tests (#841)
+f7cb0968 Update androidxLifecycle to v2.7.0 (#825)
+b6caed0a Update dependency com.google.accompanist:accompanist-permissions to v0.34.0 (#830)
+3b167bfc Update gradle/gradle-build-action action to v3 (#831)
+f7165f24 Merge pull request #838 from anilbeesetti/renovate/gradle-wrapper-validation-action-2.x
+4d704e8b Update gradle/wrapper-validation-action action to v2
+fff0bdb7 Merge pull request #813 from weblate/weblate-next-player-android-strings-core
+b3dc907f Chore(translate): From weblate (Interlingua)
+c32a4985 Chore(translate): From weblate (Interlingua)
+7121475b Chore(translate): From weblate (Malayalam)
+23e95fa9 Chore(translate): From weblate (Ukrainian)
+9cd55aaf Chore(translate): From weblate (Swedish)
+da0492b0 Chore(translate): From weblate (Interlingua)
+0d68f8d8 Chore(translate): From weblate (Malayalam)
+30ae4cb9 Chore(translate): From weblate (Swedish)
+f3f201ff Chore(translate): From weblate (Chinese (Traditional))
+f30dad55 Chore(translate): From weblate (Russian)
+9785a641 Chore(translation): Add from weblate (Swedish)
+7fcb9cc0 Chore(translate): From weblate (Malayalam)
+aa303568 Chore(translate): From weblate (Interlingua)
+cc1f62cc Chore(translate): From weblate (Hindi)
+d0f40433 Chore(translation): Add from weblate (Malayalam)
+b697c0fb Chore(translate): From weblate (Portuguese)
+fb45b78f Chore(translate): From weblate (Arabic)
+ea091372 Chore(translate): From weblate (Interlingua)
+8331bda6 Chore(translate): From weblate (Punjabi)
+aadaddc2 Chore(translate): From weblate (Hindi)
+42cc7cc5 Chore(translate): From weblate (German)
+fde4fb7e Chore(translate): From weblate (Chinese (Traditional))
+6a588764 Chore(translate): From weblate (Korean)
+2a46adf9 Chore(translate): From weblate (Greek)
+a7406068 Chore(translate): From weblate (Portuguese (Brazil))
+c7ecf19f Chore(translate): From weblate (Chinese (Simplified))
+fb239df6 Chore(translate): From weblate (Spanish)
+d18427f6 Build: Prepare for v0.10.2 release (#811)
+0948703b Refactor: Player unlock layout and roation icon (#810)
+5b5fd708 Refactor: Playlist initialization (#786)
+022a75f0 Merge pull request #807 from weblate/weblate-next-player-android-strings-core
+0d62081f Chore(translate): From weblate (Interlingua)
+8c7eabbd Chore(translate): From weblate (Romanian)
+7d497075 Chore(translate): From weblate (Romanian)
+68fb5ddb Chore(translate): From weblate (Interlingua)
+70d62b0f Chore(translate): From weblate (Romanian)
+4e77971d Chore(translation): Add from weblate (Romanian)
+f1ac2e5d Feat: Add volume boost preference (#805)
+3cd094d2 Merge pull request #798 from weblate/weblate-next-player-android-strings-core
+003db110 Update translation files
+918e0ffb Chore(translate): From weblate (Interlingua)
+804347ee Chore(translate): From weblate (Portuguese)
+4ed7f885 Update dependency com.google.dagger.hilt.android to v2.50 (#799)
+35d0c37f Update dependency com.google.android.material:material to v1.11.0 (#794)
+d60bfa89 Update actions/upload-artifact action to v4 (#795)
+30cf4e6a Update dependency androidx.navigation:navigation-compose to v2.7.6 (#791)
+31d8ca43 Update dependency com.google.devtools.ksp to v1.9.21-1.0.16 (#793)
+6e1add70 Update androidxActivity to v1.8.2 (#790)
+86f17458 Fix: Screen rotation not working on some devices (#761)
+fa0812a1 Fix: Mediacodec error when switching from ffmpeg renderer to mediacodec renderer (#785)
+a2375180 Merge pull request #776 from weblate/weblate-next-player-android-strings-core
+be75b1db Chore(translate): From weblate (Chinese (Simplified))
+7438b52c Chore(translate): From weblate (Japanese)
+04568650 Feat: Add auto charset detection for subtitles (#764)
+a5fac367 Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.6.2 (#770)
+88e9d535 Update kotlin monorepo to v1.9.21 (#758)
+2886a9dd Update actions/setup-java action to v4 (#768)
+1359b88e Update hilt to v2.49 (#775)
+8c1f4ee5 Update room to v2.6.1 (#769)
+6eb7a098 Update androidGradlePlugin to v8.2.0 (#772)
+9a626070 Update dependency gradle to v8.5 (#767)
+4969c17d Update dependency com.google.devtools.ksp to v1.9.21-1.0.15 (#778)
+17ca8b0f Update nextlib to v0.6.0 (#765)
+b7df7146 Fix: Cache (thumbnails) cleared after watching a video (#762)
+6c615703 Update androidGradlePlugin to v8.1.4 (#751)
+abe130ef Merge pull request #748 from weblate/weblate-next-player-android-strings-core
+531a2141 Chore(translate): From weblate (Interlingua)
+06062b95 Chore(translation): Add from weblate (Interlingua)
+e11916da Chore(translate): From weblate (Persian)
+f458c76c Update actions/checkout to v4 (#628)
+077fcfb1  Fix: Screen launches multiple times on multi touch (#752)
+f480b59b Update androidxMedia3 to v1.2.0 (#747)
+554cc262 Refactor: Add animatedComposable to replace composable to add animations (#741)
+05110021 Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.6.1 (#738)
+ac14ba7d Update androidxActivity to v1.8.1 (#740)
+2d3b7327 Build: Prepare for v0.10.1 release (#737)
+561f5de4 Fix: Fetch thumbnails on cache cleared (#736)
+97f4b0c5 Update FUNDING.yml (#735)
+dbe7d66b Fix: Thumbnail file size is large (#734)
+8ff50443 Update kotlinxCoroutines to v1.7.3 (#225)
+336b9b1a Refactor: Use coil AsyncImage composable to load thumbnails (#733)
+5d5069cd Fix: Use cache dir to store thumbnail instead of files dir (#732)
+af674968 Update kotlin monorepo to v1.9.20 (#706)
+a03a0643 Merge pull request #716 from weblate/weblate-next-player-android-strings-core
+9b4c4bda Chore(translate): From weblate (Bengali)
+e049d342 Chore(translation): Add from weblate (Bengali)
+337d7233 Chore(translate): From weblate (Vietnamese)
+829fe001 Chore(translate): From weblate (Chinese (Traditional))
+56e9f17d Update androidGradlePlugin to v8.1.3 (#721)
+487cc2bc Build: Prepare for v0.10.0 release (#714)
+b3fe75b9 Chore: Remove landscapist glide from project (#712)
+2858190e Update dependency androidx.hilt:hilt-navigation-compose to v1.1.0 (#710)
+651e3b69 Update dependency androidx.navigation:navigation-compose to v2.7.5 (#709)
+397dfd8c Update dependency androidx.compose:compose-bom to v2023.10.01 (#695)
+164712c9 Update dependency io.coil-kt:coil-compose to v2.5.0 (#707)
+04e84a15 Update room to v2.6.0 (#696)
+5f4584c1 Fix: Volume gesture not working on some phones (#680)
+c632e9a9 Refactor: Improve mediainfo sync (#691)
+0d4a77a5 Merge pull request #697 from weblate/weblate-next-player-android-strings-core
+b60c6b16 Chore(translate): From weblate (Japanese)
+7cb6ae83 Chore(translate): From weblate (Arabic)
+89400a85 Chore(translate): From weblate (Russian)
+2a3b6a9c Chore(translate): From weblate (Chinese (Traditional))
+322c18a6 Chore(translate): From weblate (Spanish)
+836987de Chore(translate): From weblate (Korean)
+2bf7c847 chore(deps): update dependency org.jlleitschuh.gradle.ktlint to v11.6.1 (#686)
+4775260a Feat: Remove thumbnails on media deleted (#690)
+843964b8 Merge pull request #677 from weblate/weblate-next-player-android-strings-core
+795d1dde Chore(translate): From weblate (Punjabi)
+3eacdb6d Chore(translate): From weblate (Japanese)
+e725b492 Chore(translate): From weblate (Spanish)
+8722cc55 Chore(translate): From weblate (Greek)
+2ac4cb0d Chore(translate): From weblate (Hindi)
+8dc7c2da Update translation files
+89ff595e Chore(translate): From weblate (Vietnamese)
+d27db22e Chore(translate): From weblate (Chinese (Traditional))
+7b314451 Chore(translate): From weblate (German)
+abb261a8 Chore(translate): From weblate (Chinese (Simplified))
+d8057c83 Chore(translate): From weblate (Greek)
+3c753cd2 Chore(translate): From weblate (Portuguese (Brazil))
+b4709986 Chore(translate): From weblate (Vietnamese)
+d804b3ec Refactor: Migrate to coil compose (#689)
+763b3d32 Feat: Generate thumbnails using nextlib:mediainfo (#676)
+37a171e2 Fix: Large thumbnails in videos and folder screens (#679)
+514162b8 fix: show parent path instead of full path (#678)
+c3f9c70b Feat: Add media info dialog (#674)
+ec940a4d Merge pull request #673 from anilbeesetti/fix-padding-preference-item
+403eae22 Merge pull request #647 from weblate/weblate-next-player-android-strings-core
+e5753e43 Chore(translation): Add from weblate (Vietnamese)
+3a18ef68 Chore(translate): From weblate (Chinese (Traditional))
+ab4c520d Chore(translate): From weblate (Japanese)
+18330833 Chore(translate): From weblate (German)
+9d7b9dcb Chore(translation): Add from weblate (Chinese (Traditional))
+3500770b Chore(translate): From weblate (Russian)
+66ac36db Update dependency com.github.skydoves:landscapist-glide to v2.2.10 (#651)
+45a924db Feat: Add mediainfo to database (#657)
+7a958499 lint: run ktlintFormat
+00c16528 fix: padding in preferenceSwith
+72abd0b1 fix: padding in preferenceItem
+fa4daa24 Update dependency com.github.anilbeesetti:nextlib to v0.5.0 (#672)
+9c41185c Update hilt to v2.48.1 (#660)
+3fb4dc1e Update dependency com.google.android.material:material to v1.10.0 (#668)
+c8afc4cc Update dependency androidx.navigation:navigation-compose to v2.7.4 (#661)
+97f9bfe0 Update dependency gradle to v8.4 (#664)
+7e765a5e Fix: Crash due to security exception in LocalMediaSynchronizer (#649)
+67ec2d81 Update androidxActivity to v1.8.0 (#662)
+02fcb6b1 Update dependency androidx.compose:compose-bom to v2023.10.00 (#663)
+2e4a37c5 Fix: Crash on loudness enhancer initialization on some devices (#650)
+477d183a Update androidgradleplugin to v8.1.2 (#644)
+adba5557 Update dependency androidx.compose:compose-bom to v2023.09.02 (#643)
+51c9d1c4 fix: thumbnail is clickable (#639)
+c1bc288d Merge pull request #641 from weblate/weblate-next-player-android-strings-core
+36e61213 Chore(translate): From weblate (Punjabi)
+ac50b7fe Chore(translate): From weblate (Ukrainian)
+667f0e3f Chore(translate): From weblate (German)
+00267793 Chore(translate): From weblate (Portuguese (Brazil))
+92f508f4 Chore(translate): From weblate (Polish)
+10db2299 Chore(translate): From weblate (Korean)
+ccc154bf Chore(translate): From weblate (Portuguese (Brazil))
+d59ed834 Chore(translate): From weblate (Chinese (Simplified))
+9dba1d89 Chore(translate): From weblate (Punjabi)
+4eeb99d1 Chore(translate): From weblate (Hindi)
+fce2060b Chore(translate): From weblate (Greek)
+f391ce7f Chore(translate): From weblate (Spanish)
+8ef1f7c0 Chore(translate): From weblate (Korean)
+028d0028 Chore(translate): From weblate (Greek)
+c36a5965 Update translation files
+e8d19ad4 Chore(translate): From weblate (Greek)
+b483fc18 Chore(translate): From weblate (Chinese (Simplified))
+76657ef2 Chore(translate): From weblate (Spanish)
+72b954d6 Revert "Chore(Translations): Update from Hosted Weblate (#621)" (#640)
+4f469317 Chore(Translations): Update from Hosted Weblate (#621)
+5b01ddf8 Build: Prepare for v0.9.0 release (#631)
+6a312af5 Refactor:  Double tap gesture now defaults to fast forward, rewind and play-pause (#636)
+caea6341 Fix: MediaSession not initialized error (#632)
+052c4417 Fix: Some minior player issues (#630)
+81375283 Update dependency com.github.skydoves:landscapist-glide to v2.2.9 (#625)
+5f00c47f Fix: Status bar doesn't appear on unlocking the controls (#624)
+3ef160bd Feat: Add require audio focus preference (#622)
+18d36936 Feat: Fast forward on long press (#486)
+9110ea18 Update dependency androidx.navigation:navigation-compose to v2.7.3 (#619)
+77ebb313 Update dependency androidx.compose:compose-bom to v2023.09.01 (#618)
+67eafe0c Revert "Feat: Add bottom navigation in media screen (#615)" (#620)
+9593118c Refactor: Thumbnail size using screen width (#616)
+a4d5430f Feat: Add bottom navigation in media screen (#615)
+551a3cff Update dependency org.jlleitschuh.gradle.ktlint to v11.6.0 (#612)
+7bca17e7 Merge pull request #595 from weblate/weblate-next-player-android-strings-core
+156eadd3 Chore(translate): From weblate (Polish)
+cacba6a6 Chore(translate): From weblate (Punjabi)
+637cad03 Chore(translate): From weblate (Korean)
+6d163799 Chore(translate): From weblate (Hindi)
+cc13a49d Chore(translate): From weblate (German)
+15870ecf Chore(translate): From weblate (Greek)
+4ba1904c Chore(translate): From weblate (Portuguese (Brazil))
+2c029d1d Chore(translate): From weblate (Chinese (Simplified))
+bf25dbe2 Chore(translate): From weblate (Spanish)
+ebeb7aee Chore(translate): From weblate (Ukrainian)
+549da7c2 Chore(translate): From weblate (Punjabi)
+06c7b559 Chore(translate): From weblate (Hindi)
+dd71bb35 Chore(translate): From weblate (Greek)
+bb38747b Chore(translate): From weblate (Norwegian Bokmål)
+5b16355d Chore(translate): From weblate (Portuguese (Brazil))
+e3726e79 Chore(translate): From weblate (Chinese (Simplified))
+eb27ad62 Chore(translate): From weblate (Spanish)
+6a5d6444 Chore(translate): From weblate (Polish)
+6ede360d Chore(translate): From weblate (Greek)
+06b8524e Chore(translate): From weblate (Portuguese (Brazil))
+4a90e767 Chore(translate): From weblate (Spanish)
+f64ba7ce Chore(translation): Add from weblate (Polish)
+06b18db1 Chore(translate): From weblate (Russian)
+15558388 Fix: Folder doesn't follow fields preferences (#614)
+8276dc82 Refactor: Media synchronizer using copy function (#613)
+5f4b1506 Refactor: Move thumbnail size string to string resources (#609)
+2bbbf2bd Refactor: Use Column instead of LazyColumn in settings screens (#607)
+8e31f412 Feat: Handle key down events in player (#601)
+c6bfe343 Fix: Thumbnail placeholder size and only shown when thumbnail is disabled (#606)
+2ad7e4eb Feat: Add Thumbnail size preference (#605)
+16d7dd61 Feat: Add video icon on thumbnail placeholder (#604)
+13614f52 Feat: Add preference to select which fields to show on video screen (#603)
+820f4da1 Refactor: Unlock controls layout (#602)
+4b1b6435 Refactor: Info layout and show info on time bar scrub (#598)
+cad33fb6 Feat: Add use system caption preference (#591)
+ed26802e Build: Prepare for v0.8.1 release (#594)
+a3c035d0 Merge pull request #586 from weblate/weblate-next-player-android-strings-core
+f938a2c1 Chore(translate): From weblate (Japanese)
+ee8df5b7 Chore(translate): From weblate (Korean)
+cab870fd Chore(translate): From weblate (German)
+c3071871 Chore(translate): From weblate (Portuguese (Brazil))
+c3e63e28 Chore(translate): From weblate (Chinese (Simplified))
+6397665d Chore(translate): From weblate (Spanish)
+ad23e9b3 Chore(translate): From weblate (Ukrainian)
+f6bba1d1 Revert "Feat: Scan storage on activity lifecycle start event (#556)" (#590)
+fbce1f18 Fix: Media session id must be unique crash (#589)
+953fa2a0 Fix: Crash on settting Target gain on LoudnessEnhancer (#588)
+462ea248 Refactor: Change description in fastlane (#583)
+3ca32c9e Chore: Add application banner to readme (#581)
+649ae4e5 Update androidxLifecycle to v2.6.2 (#575)
+f432d658 Refactor: Revert icon colors (#584)
+cb05f985 Update dependency androidx.core:core-ktx to v1.12.0 (#578)
+51321a4a refactor: migrate hilt to ksp and remove kapt (#582)
+0849157c Feat: Add splash screen (#580)
+ec3a150e Update dependency androidx.compose:compose-bom to v2023.09.00 (#577)
+25412ada Refactor: Change application icon (#579)
+f03bece1 Update dependency androidx.navigation:navigation-compose to v2.7.2 (#576)
+8ed14921 Fix: Dark theme is always high contrast in dynamic color scheme (#574)
+63327530 Build: Prepare for v0.8.0 release (#570)
+f68cfb4a Merge pull request #569 from weblate/weblate-next-player-android-strings-core
+4b070fb7 Chore(translate): From weblate (Japanese)
+431a49ca Chore(translate): From weblate (Arabic)
+ddb303f1 Chore(translate): From weblate (Arabic)
+5b430fec Chore(translate): From weblate (Greek)
+b1963fa6 Chore(translate): From weblate (Norwegian Bokmål)
+e5518109 Chore(translate): From weblate (Portuguese (Brazil))
+4fa375e2 Merge pull request #542 from weblate/weblate-next-player-android-strings-core
+124c22e2 Chore(translate): From weblate (Punjabi)
+095be02a Chore(translate): From weblate (Hindi)
+a08d195c Chore(translate): From weblate (Greek)
+f7a7473a Chore(translate): From weblate (Greek)
+9b02d98f Chore(translate): From weblate (Greek)
+2f023fd3 Chore(translate): From weblate (Punjabi)
+8db8d749 Chore(translate): From weblate (Hindi)
+e654cbda Chore(translate): From weblate (Spanish)
+d9511693 Chore(translate): From weblate (Greek)
+05c201e6 Chore(translate): From weblate (Portuguese (Brazil))
+40654a89 Chore(translate): From weblate (Chinese (Simplified))
+8b3bf1ea Chore(translate): From weblate (Chinese (Simplified))
+f441f973 Chore: Add badges to README.md (#567)
+a05b2b0f Update actions/checkout action to v4 (#565)
+b4099503 Fix: Duplicate subs in player (#563)
+fb965f53 Feat: Show system volume panel while adjusting volume with headset on (#562)
+146a4529 Refactor: Use entries added in kotlin 1.9.0 instead of values() for enums (#561)
+06af064c Feat: Add pause on headset disconnect preference (#560)
+8ebee5a3 Refactor: Move audio settings to separate screen (#559)
+6e3df3d2 Update dependency com.github.anilbeesetti:nextlib to v0.4.0 (#558)
+31e4ed30 Fix: Release uri permissions if not needed (#557)
+1dcd30da Feat: Remember external subtitles between app sessions (#555)
+b4824205 Feat: Scan storage on activity lifecycle start event (#556)
+d343f79f Update dependency com.github.skydoves:landscapist-glide to v2.2.8 (#549)
+a6d3f44e Update kotlin monorepo to v1.9.10 (#415)
+3f6b5f73 Update hilt to v2.48 (#552)
+673a4c7e Refactor: Migrate room from kapt to ksp (#550)
+0eacdc7b Fix: Crash due to unsupported Charset (#548)
+5d594079 Fix: Hls stream issue by removing mimetype from `MediaItem` (#547)
+ee5de0f7 Feat: Show volume indicator on volume key events (#546)
+95912e16 Refactor: Move brightness managing logic to `BrightnessManager` class (#545)
+cf73ab93 Refactor: Move volume managing logic to `VolumeManager` class (#544)
+245f97d0 Refactor: Use null in place of None in dialog events (#543)
+7925d095 Feat: Add High contrast dark theme (Amoled theme) (#541)
+778a1ab3 Merge pull request #538 from weblate/weblate-next-player-android-strings-core
+b84dbef9 Chore(translate): From weblate (Punjabi)
+9b81df5c Chore(translate): From weblate (Persian)
+724dcb66 Chore(translate): From weblate (Hindi)
+b74cfab0 Chore(translate): From weblate (Greek)
+d3af16cd Chore(translate): From weblate (Norwegian Bokmål)
+72ee3508 Chore(translate): From weblate (Portuguese (Brazil))
+90b9dac1 Chore(translate): From weblate (Chinese (Simplified))
+b803046d Chore(translate): From weblate (Spanish)
+52e0bd47 Chore(translate): From weblate (Ukrainian)
+1bba76b1 Fix: White screen when player activity launches
+b7df434f Create FUNDING.yml (#536)
+057c0f80 Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.6.0 (#531)
+25a1fc36 Update dependency androidx.navigation:navigation-compose to v2.7.1 (#533)
+41ab8aa1 Build: Prepare for v0.7.0 release (#530)
+04cc5d44 Refactor: Hide buffering after video initilizes (#529)
+c249b2de Feat: Add info for player events (#526)
+0a3e3e94 Refactor: Add / character to pathPattern (#528)
+de662f2c Update androidGradlePlugin to v8.1.1 (#527)
+aac1d16f Update dependency com.google.accompanist:accompanist-permissions to v0.32.0 (#524)
+646a3ac0 Refactor: Suspend `scanStorage` function to fix ANR (#523)
+412bd4f5 Refactor: Use primitive mutable states (#522)
+dace8af0 Feat: Add zoom gesture preference (#521)
+c63353ec Merge pull request #502 from weblate/weblate-next-player-android-strings-core
+5f29572a Chore(translate): From weblate (Portuguese (Brazil))
+675ff2b5 Chore(translate): From weblate (Portuguese (Brazil))
+ef14f6cf Chore(translate): From weblate (Punjabi)
+a09233fc Chore(translate): From weblate (Hindi)
+cdfae296 Chore(translate): From weblate (Greek)
+fd527645 Chore(translate): From weblate (Spanish)
+6f9ba916 Chore(translate): From weblate (Punjabi)
+2d6dcbd7 Chore(translate): From weblate (Persian)
+8e4547d5 Chore(translate): From weblate (Hindi)
+f81e1fdd Chore(translate): From weblate (Greek)
+b96af4db Chore(translate): From weblate (Spanish)
+8dce6adc Chore(translate): From weblate (Persian)
+2e899bbe Fix: Zoom reset causes layout to doesn't match parent size (#520)
+3960c191 Feat: Add navigation animations (#518)
+5faa63a9 Fix: Slider crash due to `IllegalStateException` (#515)
+3b735c73 Fix: Screen goes blank when rapidly switch back and forth between two screens (#511)
+1b03a50d Refactor: Use maven copy of nextlib by default (#516)
+fa42802b Update aboutlibraries to v10.8.3 (#419)
+a2228b80 Update dependency com.github.skydoves:landscapist-glide to v2.2.7 (#512)
+b75b07f6 Update dependency com.github.anilbeesetti:nextlib to v0.3.0 (#513)
+3c81fecf Update dependency gradle to v8.3 (#514)
+9c5b72eb Fix: Controller shows automatically when using seek gesture (#510)
+fe9a228b Fix: Player gestures conflicting eath other (#507)
+9ba916a8 Update androidxMedia3 to v1.1.1 (#509)
+57c180d0 Feat: Add autoplay next video preference (#508)
+15aa46e1 Feat: Add zoom gesture (#506)
+2340f46c Feat: Add video zoom options and dialog (#505)
+28e849f3 Refactor: Player controls to use constraint layout and add systembars padding (#504)
+91d80795 Feat: Add loudness enhancer to boost volume (#500)
+d272a83c Update dependency org.jlleitschuh.gradle.ktlint to v11.5.1 (#492)
+d9243e54 Update dependency com.github.skydoves:landscapist-glide to v2.2.6 (#496)
+32e58cf1 Update dependency androidx.compose:compose-bom to v2023.08.00 (#497)
+31804295 Update dependency androidx.navigation:navigation-compose to v2.7.0 (#498)
+783c6fb2 Build: Prepare for v0.6.0 release (#495)
+1efbac45 Merge pull request #488 from weblate/weblate-next-player-android-strings-core
+02b98f0a Chore(translate): From weblate (Ukrainian)
+b1378817 Chore(translate): From weblate (Ukrainian)
+a114991c Chore(translate): From weblate (Punjabi)
+c974d41e Chore(translate): From weblate (Hindi)
+f743338a Chore(translate): From weblate (Greek)
+00da689f Chore(translate): From weblate (Portuguese (Brazil))
+437ed7d9 Chore(translate): From weblate (Chinese (Simplified))
+c4d61eed Chore(translate): From weblate (Spanish)
+7f822197 Chore: Add github build release action (#494)
+39083d8a Fix: Window insets on media library screen (#493)
+c77d723a Feat: Add playback speed slider dialog (#489)
+e134ab95 Feat: Timebar scrub preview (#466)
+e56e5802 Chore: Add playstore badge README.md (#485)
+bdd78dcc Build: Set targetSdk to 34 (#484)
+1166cc5f Update dependency com.github.skydoves:landscapist-glide to v2.2.5 (#482)
+6a4e9474 Refactor: Rename Directory model to Folder model (#483)
+7686a022 Refactor: Show permanently deleted message on delete confirmation dialog (#481)
+0e20ae8f Feat: Add directory delete option (#478)
+81405144 Refactor: Merge MediaSource and MediaSynchronizer (#477)
+4de89e28 Refactor: Run delete file function in coroutine (#475)
+afc19936 Fix: Deleting file does nothing on some api levels lower than Q (#473)
+84763690 Fix: Force scan media files not working on api levels below Q (#474)
+1db0a06b Fix: Position not remembered between lifecycle events (#469)
+7c296d1c Refactor: Move icon files to app module (#470)
+6fdcec1a Merge pull request #441 from weblate/weblate-next-player-android-strings-core
+98c09a81 Chore(translate): From weblate (Chinese (Simplified))
+2986b7aa Chore(translate): From weblate (Italian)
+de08a6d7 Chore(translate): From weblate (Spanish)
+83e25ffe Chore(translate): From weblate (Arabic)
+a1a5d949 Chore(translate): From weblate (Punjabi)
+be8a85e4 Chore(translate): From weblate (Hindi)
+ef910e3a Chore(translate): From weblate (Greek)
+161c6183 Chore(translate): From weblate (Chinese (Simplified))
+992f608f Chore(translate): From weblate (Spanish)
+ee9832f4 Chore(translate): From weblate (Ukrainian)
+89a36acc Update androidGradlePlugin to v8.1.0 (#465)
+f98030d1 Update dependency com.github.skydoves:landscapist-glide to v2.2.3 (#445)
+b5c811c2 Build(Refactor): Move aboutlibraries to build.gradle.kts (#461)
+38e1e6b7 Build: Prepare for v0.5.0 release (#460)
+2623288e Feat: Add monochrome icon (#446)
+fb3f48b1 Refactor: Enable software decoders by default (#458)
+412631f4 Build: Add distributionSha256Sum to gradlew (#457)
+f8a94082 Chore: Add privacy policy (#455)
+24181617 Feat: Add folder size label (#452)
+e221fc5d Refactor: Move `NextLib` to separate repository (#448)
+0e85cb8e Feat: Add software vp8 and vp9 decoders (#444)
+71a9f807 Fix: Default playback speed is not applied while playing video through url (#442)
+2192b015 Build: Prepare for v0.4.0 release (#432)
+58ab1815 Merge pull request #420 from weblate/weblate-next-player-android-strings-core
+5462d822 Chore(translate): From weblate (Korean)
+06a8ad74 Chore(translate): From weblate (Portuguese (Brazil))
+b77de860 Chore(translate): From weblate (Chinese (Simplified))
+7d1668ef Chore(translate): From weblate (Greek)
+77ba3401 Chore(translate): From weblate (Greek)
+0360c1c1 Chore(translate): From weblate (English)
+0cfd0d8b Chore(translate): From weblate (Punjabi)
+0aa538b5 Chore(translate): From weblate (Hindi)
+82f5dc98 Chore(translate): From weblate (Ukrainian)
+41a9bf10 Chore(translate): From weblate (English)
+16e4bc46 Chore(translate): From weblate (Punjabi)
+48a02607 Chore(translate): From weblate (Hindi)
+3b14c5b0 Chore(translation): Add from weblate (Punjabi)
+07c17782 Chore(translate): From weblate (Italian)
+581d8576 Chore(translate): From weblate (Greek)
+56d20d12 Chore(translate): From weblate (Norwegian Bokmål)
+d146447c Chore(translate): From weblate (Portuguese (Brazil))
+e4a66cc2 Chore(translate): From weblate (Chinese (Simplified))
+aaae3148 Chore(translate): From weblate (Spanish)
+f3091239 Chore(translate): From weblate (Ukrainian)
+feb8a563 Chore(translate): From weblate (Greek)
+bf068220 Chore(translate): From weblate (Portuguese (Brazil))
+08bd756d Chore(translate): From weblate (Chinese (Simplified))
+de0cd692 Chore(translate): From weblate (Greek)
+971b6c4e Chore(translate): From weblate (Japanese)
+188ab9ad Update dependency gradle to v8.2.1 (#425)
+5d67f2aa Feat: Media delete and share actions (#428)
+5d1e71c2 Update hilt to v2.47 (#430)
+28a313b3 Refactor: Remove icu4j library and add preferece to select subtitle text encoding (#429)
+7185ccdb Fix: Ktlint deprecated rules with editorconfig (#427)
+0a8891ad Refacor: Use material3 ListItem composable as base for custom list items (#417)
+75f11923 Build: Update ndk version to 25.2.9519653 (#426)
+18aaf61b Feat: Add seek increment preference (#424)
+f03b8a10 Refactor: Remove excess box composables in settings screen (#423)
+2870faaf Feat: Add controller timeout preference (#422)
+3944b21f Feat: Add embedded styles preference (#421)
+676e61c5 Update androidxMedia3 to v1.1.0 (#414)
+f9b9bc04 Feat: Use app without granting storage permission (#418)
+88c74bef Merge pull request #403 from weblate/weblate-next-player-android-strings-core
+7f67cacc Chore(translate): From weblate (Persian)
+4176e834 Chore(translate): From weblate (German)
+050473b4 Chore(translate): From weblate (Portuguese (Brazil))
+9d25b634 Chore(translation): Add from weblate (Persian)
+aea722c0 Chore(translate): From weblate (Greek)
+2f3b437d Chore(translate): From weblate (Chinese (Simplified))
+747b9a23 Chore(translate): From weblate (Spanish)
+6d557f08 Chore(translate): From weblate (Ukrainian)
+4c51a467 Chore(translate): From weblate (Japanese)
+36cb3ccf Chore(translate): From weblate (Japanese)
+4c8e23da Chore(translation): Add from weblate (Japanese)
+cf916e17 Chore(translate): From weblate (Portuguese (Brazil))
+ea8e1ee2 Chore(translate): From weblate (Portuguese (Brazil))
+d68e6417 Chore(translate): From weblate (Korean)
+b629f8ca Chore(translate): From weblate (Portuguese)
+5793cdb7 Chore(translate): From weblate (Greek)
+0029e73b Chore(translate): From weblate (Norwegian Bokmål)
+f886e124 Build: set minsdk to api21 `LOLLIPOP` (#407)
+8de5f0ff Refactor: Swap destination data buffer instead of source data buffer (#413)
+94db3b7e Fix: Subtitle encoding (#395)
+7ebbdb4e Update kotlin monorepo to v1.8.22 (#347)
+9390c794 Feat: Add decoder preferences (#411)
+e1fdc382 Update dependency org.jlleitschuh.gradle.ktlint to v11.5.0 (#410)
+ad5ea69a Update dependency gradle to v8.2 (#405)
+73f4c1a2 Feat: Add ffmpeg video renderers (experimental) (#357)
+99d74fc1 Refactor: Gesture helper class for better readability (#406)
+177dbefb Fix: Position not remembered on activity stop and restart for videos not in media library (#400)
+5c5ef348 Build: Prepare for release v0.3.1 (#398)
+446a084c Fix: Deleted videos still visible in app (#397)
+199872e2 Fix: Default preferences are used in player on cold start (#393)
+47b57412 Merge pull request #385 from weblate/weblate-next-player-android-strings-core
+a107ae9d Chore(translate): From weblate (Turkish)
+153b1f0b Chore(translate): From weblate (German)
+b384c39a Chore(translate): From weblate (Greek)
+c1edda39 Chore(translate): From weblate (Korean)
+5b642412 Chore(translate): From weblate (Portuguese (Brazil))
+7ee55a5a Chore(translate): From weblate (Russian)
+74ed4883 Chore(translate): From weblate (Ukrainian)
+863d2d20 Chore(translate): From weblate (Greek)
+c4157a16 Chore(translate): From weblate (Chinese (Simplified))
+604ff722 Chore(translate): From weblate (Greek)
+7177b8a4 Chore(translate): From weblate (Chinese (Simplified))
+d50c5f47 Revert: `refactor: simplified fast seek logic` in #365 (#394)
+9255da99 Build: Prepare for next release (#387)
+5cfd3df8 Chore: Downgrade ndk to 23.1.7779620 (#386)
+e8d062a8 Feat: Add Fab to open file through storage access framework (#383)
+c228c18e Feat: Add subtitle apperance preferences (#381)
+0d1c8f85 Merge pull request #370 from weblate/weblate-next-player-android-strings-core
+b2c69b31 Update aboutlibraries to v10.8.0 (#380)
+20fa8202 Update dependency org.jlleitschuh.gradle.ktlint to v11.4.2 (#374)
+e8ff91df Chore(translate): From weblate (Italian)
+1f2aac9d Chore(translate): From weblate (Hindi)
+5c3e70cf Chore(translate): From weblate (Italian)
+d908d7aa Chore(translation): Add from weblate (Italian)
+1c8aab98 Chore(translate): From weblate (Greek)
+c4310eb9 Chore(translate): From weblate (Portuguese (Brazil))
+3673d303 Chore(translate): From weblate (Russian)
+3f435841 Chore(translate): From weblate (Chinese (Simplified))
+5951773b Chore(translate): From weblate (Spanish)
+58834810 Chore(translate): From weblate (Ukrainian)
+21e17cfe Update room to v2.5.2 (#377)
+eb0bbab7 Refactor: Add playerapi class to manage api access to player (#378)
+4a743606 Fix: External subs issues (#373)
+8278f99d Update dependency androidx.compose:compose-bom to v2023.06.01 (#376)
+996f9c94 Refactor: Add screen rotation state icons (#369)
+b599347b Update dependency com.github.skydoves:landscapist-glide to v2.2.2 (#371)
+d0a7d3a4 Fix: Media Synchronizer restarts on main activity configuration change (#368)
+9272a858 Refactor: Player activity functions (#365)
+a4100241 Merge pull request #354 from weblate/weblate-next-player-android-strings-core
+c44ece16 Chore(translate): From weblate (Turkish)
+4f7078ae Chore(translate): From weblate (Greek)
+9c1d915c Chore(translate): From weblate (Portuguese (Brazil))
+bbab116e Chore(translate): From weblate (Chinese (Simplified))
+8b2a779d Chore(translate): From weblate (Spanish)
+212e9890 Chore(translate): From weblate (Ukrainian)
+fb56d520 Chore(translate): From weblate (Korean)
+3ca1e9fe Chore(translation): Add from weblate (Korean)
+7b37ecd2 Chore(translation): Add from weblate (Hindi)
+4516702c Feat: Add dialog to enter url to stream (#362)
+612e3e19 Refactor: Extend `DefaultRenderersFactory` instead of creating one from scratch (#356)
+e7f3fa84 Feat: Add preference to set default playback speed (#355)
+d355faa3 Chore(Translations): Update from Hosted Weblate (#344)
+2aa54d6e Update dependency androidx.navigation:navigation-compose to v2.6.0 (#349)
+d07bd9fc Update dependency androidx.compose:compose-bom to v2023.06.00 (#348)
+cf1f88ce Refactor(major): Add database caching for media for faster load times (#346)
+5e4121b9 Update dependency org.jlleitschuh.gradle.ktlint to v11.4.0 (#343)
+1bf38f33 Feat: Add sort media by date functionality (#342)
+3c28d368 Chore(translate): From weblate (Turkish)
+24f6292d Chore(translate): From weblate (German)
+8ff6b974 Chore(translate): From weblate (Portuguese (Brazil))
+69db0974 Chore(translate): From weblate (Chinese (Simplified))
+063a6d26 Chore(translate): From weblate (Spanish)
+fe74302d Chore(translate): From weblate (Ukrainian)
+f807caa2 Refactor: Move functions out of compose scope to improve performance (#341)
+436fbe7e Refactor: Cleanup unused functions in player activity (#340)
+c8f54063 Merge pull request #332 from weblate/weblate-next-player-android-strings-core
+255134a2 Chore(translate): From weblate (Greek)
+999527f8 Chore(translate): From weblate (Hebrew)
+aae10540 Chore(translate): From weblate (Portuguese (Brazil))
+937ca4c8 Chore(translate): From weblate (Chinese (Simplified))
+aac593d6 Chore(translate): From weblate (Greek)
+618b0790 Chore(translate): From weblate (Spanish)
+0eaca81e Chore(translate): From weblate (Hebrew)
+9da3b045 Chore(translation): Add from weblate (Hebrew)
+88525110 Refactor: Cleanup preferences repository (#338)
+43d2351e Feat: Add preference to set player screen orientation (#337)
+f4f573c2 Fix: Player state not saved on exit (#335)
+51f60a3d Feat: Add screen rotation button (#334)
+1c6caf7d Feat: Add support for external subtitles (#331)
+5f259313 Merge pull request #326 from weblate/weblate-next-player-android-strings-core
+d94eab22 Chore(translate): From weblate (Turkish)
+28560665 Chore(translate): From weblate (Turkish)
+ca89f8ed Chore(translate): From weblate (Chinese (Simplified))
+02fd6f17 Chore(translation): Add from weblate (Portuguese)
+a47f2af3 Chore(translation): Add from weblate (Turkish)
+d4d3c8d9 Chore(translate): From weblate (Dutch)
+6f399a11 Chore(translate): From weblate (French)
+dadf6d28 Chore(translate): From weblate (German)
+a2223594 Chore(translate): From weblate (German)
+1981dcfc Chore(translate): From weblate (Greek)
+eece0ebb Chore(translate): From weblate (Portuguese (Brazil))
+da30d081 Chore(translate): From weblate (Russian)
+b45abe71 Chore(translate): From weblate (Chinese (Simplified))
+18537cb5 Chore(translate): From weblate (Chinese (Simplified))
+a3044633 Chore(translate): From weblate (Spanish)
+1ef27459 Chore(translation): Add from weblate (Dutch)
+3ca525a5 Chore(translation): Add from weblate (Hungarian)
+61dbd2b2 Fix: Video opened through file manager repeats itself due to mismatched content uri (#330)
+1860eb6f build: prepare for release v0.2.0 (#312)
+c0ec75b8 Fix: Player playing first mediaitem after reopening player (#311)
+56de7b5e Feat: Application icon (#310)
+b4f65f26 Update aboutlibraries to v10.7.0 (#223)
+c935b171 Update dependency com.github.skydoves:landscapist-glide to v2.2.1 (#309)
+dfab9aa8 Merge pull request #308 from weblate/weblate-next-player-android-strings-core
+15a444be Chore(translate): From weblate (Arabic)
+27d3f1b3 Chore(translate): From weblate (Greek)
+5431994e Chore(translate): From weblate (Ukrainian)
+773603c2 Chore(translation): Add from weblate (Arabic)
+5e89d1af Merge pull request #307 from weblate/weblate-next-player-android-strings-core
+aeae0bd7 Chore(translate): From weblate (Greek)
+1f955cbe Chore(translate): From weblate (Ukrainian)
+11155ec4 Fix: Jank on scrolling videos (#306)
+101d66fa Feat: Add preference to exclude some folders to show in media library (#305)
+3b6f330d Merge pull request #302 from weblate/weblate-next-player-android-strings-core
+cadb4a41 Chore(translate): From weblate (French)
+2780ff6b Chore(translate): From weblate (Portuguese (Brazil))
+7221af11 Chore(translate): From weblate (Ukrainian)
+cc6b642e Chore(translation): Add from weblate (French)
+36b4ef46 Feat: Add force scan storage option in settings page (#304)
+62b1def9 Fix: User selected theme not applying to player activity (#303)
+e22870b0 Refactor: Clean up settings page (#301)
+095a2187 Refactor: Move dispatchers to common di (#300)
+e33581c1 Feat: Add preference to set preferred language for audio and subtitle (#299)
+cbdc52dc Refactor: Move models to core:model module (#298)
+d62c2e05 Refactor: Move preferences update logic to repository (#295)
+24bac2e0 Feat: Show thumbnails that are provided in the same folder as video (#294)
+ca956f89 Chore(translate): From weblate (German)
+92acd0f0 Chore(translation): Add from weblate (German)
+20f5ff41 Feat: Show video resolution info on video item (#286)
+ce9e7d0d Refactor: Playlist manager to depend on Uri instead of PlayerItem (#283)
+0dd91471 Merge pull request #281 from weblate/weblate-next-player-android-strings-core
+f025bded Chore(translate): From weblate (Greek)
+3ecd37c6 Chore(translation): Add from weblate (Greek)
+453b692f Fix: Remember player selected tracks and speed (#280)
+55877ba8 Refactor: Navigation to nav graphs (#279)
+60e48417 Feat: Save playback speed between sessions (#278)
+f2686270 Chore(Translations): Update from Hosted Weblate (#275)
+4efaec30 Fix: Playback position errors (#276)
+09a13e63 Update androidxActivity to v1.7.2 (#273)
+3937771c Update androidGradlePlugin to v8.0.2 (#272)
+b8704ee7 Feat: Add playback speed selection (#269)
+71ee32be Chore: Add traslating guide and credits to readme (#268)
+94a0e38e Feat: Add support for online stream [http ,hls ,dash ,rtsp and so on] (#267)
+a7ea16b8 Refactor: Player controls lock layout (#266)
+7167294b Fix: Player not playing new intent data (#265)
+05a87218 Fix: Long player loading time with playlist manager integration (#256)
+f3763e5e Chore: Add IzyyOnDroid download button to readme (#264)
+e3f407d7 Fix: Jank when naviating to `FolderVideoPickerScreen` (#260)
+9866ac91 Fix: coroutines running on main thread causes delay in navigating between screens (#257)
+fe5c7fc1 Translations: Update from Hosted Weblate (#248)
+203b6a2b Chore: Add application screenshots (#242)
+ff36ad41 Chore: Add bug report template (#241)
+5d5970aa Chore: Update fastlane setup (#240)
+9b5358df Build: Preparing for initial release (#239)
+f62ef401 Update kotlin monorepo to v1.8.21 (#216)
+10d06462 Fix: Spacing in player control view (#238)
+876d698a Update dependency com.github.skydoves:landscapist-glide to v2.2.0 (#237)
+2d05c064 Feat: Add player controls lock functionality (#236)
+9c356300 Feat: Add video zoom control button (#232)
+5713b543 Update androidxMedia3 to v1.0.2 (#234)
+7419474c Refactor: Remove gradle dsl error suppress (#233)
+5645cca7 Feat: Add preference to select wheather to use dynamic colors or not (#201)
+af28b12f Update dependency com.github.skydoves:landscapist-glide to v2.1.13 (#221)
+f00e1cec Refactor: Move filtering logic to domain use cases (#231)
+c187623b Update dependency androidx.core:core-ktx to v1.10.1 (#228)
+199e9822 Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.5.1 (#230)
+26b85e00 Fix: `PlayerView` detecting tap gestures on controls (#229)
+6cbfeeee Update dependency com.google.android.material:material to v1.9.0 (#224)
+3a5fcd2f Update androidxActivity to v1.7.1 (#202)
+97430205 Update dependency org.checkerframework:checker-qual to v3.34.0 (#220)
+a78440f5 Update androidGradlePlugin to v8.0.1 (#219)
+a9da419d Update dependency androidx.compose:compose-bom to v2023.05.01 (#227)
+32dde4e4 Update hilt to v2.46.1 (#218)
+369e515c Update dependency androidx.compose:compose-bom to v2023.05.00 (#222)
+7b7d12fe Feat(player): Pause playback when headset disconnected from the device (#215)
+ca6cdff3 Update dependency org.jlleitschuh.gradle.ktlint to v11.3.2 (#217)
+17096731 Feat(player): Handle audio focus events (#214)
+0dc0bcfc Feat: Add player intent api support (#212)
+e24911da Ci: Upload separate artifact for each build (#213)
+be4f8754 Update dependency gradle to v8.1.1 (#207)
+1248db71 Feat: Support http and https by enabled `INTERNET` permission (#211)
+b4d0e850 Fix: Remove deprecated fields and functions in ffcodecs library (#208)
+5419fd74 Chore: Initial fastlane structure (#210)
+52e0382f Update readme to reflect current project stage (#209)
+c73ac3cc Fix: Using seek gesture before the file is loaded leads file to play from start (#206)
+dc55672f Fix: Video is playing after seek (#205)
+58b5f415 Update dependency androidx.compose:compose-bom to v2023.04.01 (#204)
+abd3d1c1 Update androidxMedia3 to v1.0.1 (#203)
+5aa68501 Fix: About library website is empty causing intent data error (#200)
+ddc4839a Feat: Play videos only from the selected folder when `groupByFolders` enabled (#199)
+181066db Refactor: Migrate file uri usage to content uri usage (#198)
+10c4c3f5 Update dependency com.github.skydoves:landscapist-glide to v2.1.11 (#190)
+b86c8575 Feat: Add theme selection option preference (#196)
+479b972d Feat: Show folder path on folder item (#197)
+a8e68e11 Fix: Remove extra navigation bars padding (#195)
+dc076147 Refactor: Sort order button (#194)
+7803f863 Feat: Add option to disable or enable seek gesture (#193)
+8e5a8766 Feat: Exit player when playback is completed (ENDED) (#192)
+a6094ec0 Fix: Error saving state for media that is not yet scanned by `MediaStore` (#191)
+cb9a39bc Update kotlin monorepo to v1.8.20 (#134)
+abd355a6 Update androidGradlePlugin to v8 (major) (#188)
+6a69fae0 Build: Update java version to 17 (#189)
+02279599 Refactor: Use size for sort instead of resoultion (#186)
+59bc7b18 Feat: Add sub sections to preferences screen for better readability (#187)
+bfcc51e2 Feat: Add option to select whether to remember selected tracks (#185)
+242a1cd5 Refactor: `NextDialog` to use `AlertDialog` as base (#184)
+7247ef2f Feat: Add option to switch between folder view and video view (#183)
+214e391a Fix: Application crash on opening video from telegram (#182)
+1a861adf Update dependency gradle to v8.1 (#181)
+bf2d3077 Build: Add debug application name (#180)
+703dd828 Fix: Internal storage is shown as 0 in `FolderVideoPickerScreen` (#179)
+90775b9f Refactor: Move preference composables to ui module (#178)
+d80dd0e9 Refactor: `getFoldersFlow` function logic (#177)
+841eb8b9 Refactor: Rename function and variables in `VideoPicker` module (#176)
+8d07cb60 Feat: Group videos by folder (#175)
+e64576b5 Fix: Preferences takes time to load in settings page (#173)
+8c7c70da Feat: Add option to control weather to use swipe controls or not (#172)
+76f43f3b Fix: Use string resource for appname in videopickerscreen (#174)
+c0b91c5f Update dependency com.github.skydoves:landscapist-glide to v2.1.10 (#171)
+4298f0da Fix: Dialog padding and not scrollable (#170)
+4c52fd6d Refactor: Add icons to settings preferences items (#169)
+8cba4ba4 Feat: Add double tap combined gesture (#168)
+1c2818fd Refactor: Use extension functions simplify seek logic (#167)
+4c5d04bf Refactor: Move mapping logic to mapper extension functions (#166)
+0dff70e7 Feat: Show video size tag on video item (#165)
+0ef52162 refactor: move duration tag onto the thumbnail (#164)
+44c5e52a Refactor: Move all icon resources to core ui module (#163)
+583b944a Refactor: Move all string resources to core ui module (#162)
+8305cd76 Update aboutlibraries to v10.6.2 (#161)
+1662bf64 Feat: Add Fast seeking option (#160)
+23ebbfd6 Feat: Add `aboutlibraries` to show the libraries used by the project (#159)
+35c6fc0b Refactor: Settings screen to use top appbar from core ui module (#158)
+3c6aba76 Feat: Add double tap gesture setting (#157)
+1c0526c0 Feat: Add remember brightness setting (#156)
+4ebf5a72 Feat: Add resume playback setting (#155)
+b25aa4e5 Fix: Duplicate `app_name` string in two modules (#154)
+4f3a0f3b Feat: Add settings screen (#153)
+45c922f6 Refactor: Use scaffold instead of column in `VideoPickerScreen` (#152)
+66ebdc63 Fix: Player subtitles not reloading when subtitles in filesystem changes (#151)
+fcbab191 Fix: Videopicker is in center of the screen when videos count is less (#150)
+f3afb022 Update dependency com.github.skydoves:landscapist-glide to v2.1.9 (#119)
+b631ec3e Feat: Show video path on video item (#149)
+fd895c38 Feat: Show external subtitle extension as tag in videoItem (#148)
+53397e87 Fix: Player play pause controls are not in center (#147)
+1a67b06f Update androidxActivity to v1.7.0 (#124)
+16b6e643 Update dependency androidx.core:core-ktx to v1.10.0 (#146)
+14819944 Update dependency com.google.accompanist:accompanist-permissions to v0.30.1 (#126)
+38770a2b Update dependency androidx.compose:compose-bom to v2023.04.00 (#145)
+c678555f Update room to v2.5.1 (#123)
+f7244380 Refactor: Migrate collectAsState to collectAsStateWithLifecycle (#143)
+b450831a Update actions/cache action to v3 (#144)
+14375f05 Fix: Naviagation bar overlap with app content (#141)
+e70b9aac ci: cache ffmpeg folder to reuse in ci build steps (#142)
+b0668159 Update dependency org.checkerframework:checker-qual to v3.33.0 (#140)
+641c2f94 Refactor: Player activity file using extension functions (#138)
+edb34645 Refactor: ffcodecs to use version catalog (#139)
+71295167 Feat: show error message when exoplayer can't play video (#137)
+27cea6d0 Feat: Add ffmpeg decoders to exoplayer (#117)
+fd49810e Feat: Save selected audio and subtitle tracks of video  (#133)
+a340d028 Feat: Add option to disable audio and text tracks (#132)
+952964d6 Refactor: Use custom dialog to select track instead of exoplayer dialog (#131)
+724352f4 Fix: Build types in gradle build file (#130)
+af87d976 Update androidxLifecycle to v2.6.1 (#121)
+54386783 Feat: Add subtitles that match the media filename and in the same folder (#129)
+2ee0dd65 Fix: Padding issues in sort menu (#128)
+1acfb99b Add debug variant that is separate from release variant (#127)
+9bed3665 Update dependency androidx.compose:compose-bom to v2023.03.00 (#125)
+bacbf692 Update androidxMedia3 to v1.0.0 (#120)
+d98904f7 Update dependency com.github.skydoves:landscapist-glide to v2.1.7 (#115)
+388a980e Refactor: Move mediasource to core:media module (#118)
+1a4281e4 Fix: Some video names doesn't match corresponding file names (#116)
+76047b1e Update dependency androidx.lifecycle:lifecycle-runtime-compose to v2.6.0 (#111)
+83793947 Update androidxLifecycle to v2.6.0 (#112)
+0a2257ca Feat: Add mediasession support (#113)
+efffbb34 Feat: Add custom default colorscheme (#110)
+5b3ac147 Fix: Padding in player controls (#109)
+7912e792 Refactor: Migrate runnable to kotlin coroutines (#108)
+b3291605 Fix: App gestures conflict with system gestures (#107)
+f178c101 Fix: Add option to disable audio or video track (#106)
+8bf7f640 Update dependency com.github.skydoves:landscapist-glide to v2.1.6 (#103)
+9bb6e24e Fix: Player videos not in same order as in video picker (#105)
+62f66c81 Feat: Add option to sort videos ascending or descending (#104)
+788225fd Fix: App crash by downgrade landscapist to 2.1.4 (#102)
+d522dc3b Feat: Add menu to sort videos (#100)
+ab072476 Refactor: Move top app bar to core ui module (#99)
+3239b951 Update dependency org.jlleitschuh.gradle.ktlint to v11.3.1 (#97)
+661d0644 Feat(domain): Add domain module and get sorted videos usecase (#98)
+5dd0e2d7 Refactor: Migrate VideoItem to Video (#96)
+62e5cba5 Update dependency gradle to v8.0.2 (#94)
+133dce8c Update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.5.0 (#95)
+ed7ea594 Feat: Add datastore preferences module (#93)
+9b369b6f Update androidxMedia3 to v1.0.0-rc02 (#91)
+01064856 Refactor: Move common utility functions to core:common module (#92)
+b14d8515 Fix: Exit or play next media on player error (#90)
+481dac5c Fix: Player activity unstable api warning using suppresslint (#89)
+1b7a3733 Feat: Show video duration info in video picker screen (#88)
+1231e1c3 Fix: By default sort videos by title (#87)
+90784c8f Update dependency com.github.skydoves:landscapist-glide to v2.1.5 (#85)
+05b79127 Fix: Show info text when videos list is empty in VideoPickerScreen (#86)
+f54d02b3 Update dependency com.github.skydoves:landscapist-glide to v2.1.4 (#81)
+d0744dfc Add database schema (#84)
+89dbf5ed Update androidGradlePlugin to v7.4.2 (#82)
+aa5ee42d Fix: Video not playing in fullscreen on phones with cutout (#83)
+07fa3c1a fix: add room scheme location (#80)
+5c879411 Refactor: Move utility functions to utils object (#79)
+278f71c1 Fix: Controller showing on seek (#78)
+95ef0e39 Fix: On double tap controller is showing (#77)
+5f3cb47e Feat: Add swipe gesture to seek video (#76)
+5905d468 Update dependency androidx.lifecycle:lifecycle-runtime-compose to v2.6.0-rc01 (#64)
+73b34aa9 Feat: Add indicators to indicate when volume or brightness changes using gestures (#75)
+2680702a Docs: Add readme (#74)
+64b973af Fix: Player dark theme doesn't follow material3 (#73)
+6f02c0f9 Feat: Add subtitle tracks selection dialog (#72)
+db6b6f62 Feat: Add audio tracks selection dialog (#71)
+b6aa856b Feat: Show video title in player view (#68)
+7fd11905 ci: add emulator-options to avd (#70)
+c3bced91 Revert "ci: add avd cache (#67)" (#69)
+f526c19a ci: add avd cache (#67)
+566dc90d feat: add back button to close the player (#66)
+0c3d6c26 Feat: Add custom player controls (#65)
+031d7d7b Chore: Add timber logging (#63)
+d15c1fbc Feat: Add gestures to control volume and brightness (#62)
+365c4c5f Feat: Double tap to play pause player (#61)
+4b22e724 Test: Refactor files and added docs to tests (#60)
+9026a2e6 Refactor: Add media source class to handle media queries (#59)
+552e5412 Test: Add test logging in ci (#58)
+79e5ae98 Test: Add tests for videopicker screen (#57)
+271040b9 ci: Add run instrumentation tests job (#56)
+6e0015bb Build: Add compose previews to composables (#55)
+37255fd1 Refactor: Migrate theme to core:ui module (#54)
+62240b47 Feat: Show progress indicator while videos are loading (#53)
+f315de01 Builid: Migrate to convention plugins (#52)
+1c80cbb1 Test: Add tests for videodao (#51)
+f2501b54 Update dependency org.jlleitschuh.gradle.ktlint to v11.2.0 (#50)
+a2363da8 Update dependency androidx.appcompat:appcompat to v1.6.1 (#49)
+632370ad Update dependency gradle to v8.0.1 (#48)
+548e404b Update dependency androidx.test.ext:junit-ktx to v1.1.5 (#47)
+ed7e1abf Update dependency androidx.lifecycle:lifecycle-runtime-compose to v2.6.0-beta01 (#45)
+d7bcef23 Update androidxMedia3 to v1.0.0-rc01 (#44)
+164ad655 Add renovate.json (#43)
+e33bbc46 Fix: Crash when opening video file from downloads (#42)
+7bb08ffe Refactor: Removed file manager class in favour of extension functions (#41)
+5b2b6b55 Fix: Last video plays from start on app lifecycle change (#40)
+1de2c329 Feat/Fix: Save and restore playback position between player sessions (#39)
+37ff965d Feat: Remeber playback position between playing sessions (#38)
+510695f6 Feat: Play videos as playlist (#37)
+5b30cbca Refactor: Data module refactor and add methods for handling videos (#36)
+7fc6dc6e Refactor: Add data module for managing data (#35)
+279e4309 Build: Add room database (#34)
+3a1dc5c7 Feat: Add mediastore flow to get changes immediately (#33)
+6bc7f77e Feat: Adjust screen orientation to match video orientation (#32)
+6dce53ca Build: Add abi split apks (#31)
+b06e51aa Refactor: Improve mediastore functions and move permission to app module (#30)
+4c45b70f Refactor: code cleanup (#29)
+90a41380 Refactor: videopicker feature module code refactor into composables(#28)
+51f70514 ci: add ci for push events on main branch (#27)
+4d916b53 Refactor: Move videopicker to feature module (#26)
+df8949a4 ci: add cache using gradle-build-action (#25)
+60a2c766 Refactor: Move player to feature module (#24)
+8191784a Build: Update gradle to v8
+4899c4a9 Chore: Add github ci to test, build and lint (#22)
+29b6042f Chore: Add Ktlint to project for kotlin linting (#21)
+0a5dec60 Fix: Keep screen on while player is playing (#20)
+e48b639b Feat: Request READ_EXTERNAL_STORAGE permission (#19)
+92ca2792 Feat: Refresh media on lifecycle onResume event (#18)
+3cfbca40 Chore: Implement Mediapicker viewmodel (#17)
+6835acee Refactor: Add mediamanager class (#16)
+e80845b3 Fix: specify hilt application class in android manifest (#15)
+74a40a17 Chore: Hilt setup (#14)
+40825c84 Refactor: Migrate to kotllin Gradle and using version catalog (#13)
+61778d73 Feat: Allow other apps to start player activity to play videos (#12)
+93f1feb1 Fix: Invalid data uri because of special characters (#11)
+2ac44499 Feat: Add edge to edge ui (#10)
+67072ca0 Feat: Add thumbnail to mediaitem using glide (#9)
+aa060d04 Fix: Modify padding values in lazycolumn (#8)
+d7702e58 Feat: Add TopAppbar (#7)
+ec75dbaf Fix: Add padding values in mediapicker (#6)
+d1d09b6d Feat: Improve Mediapicker UI (#5)
+09c9a230 Feat: Save playback state throughout lifecycle (#4)
+cacddcc6 Fix: Change systembars visibility on controller visibility change (#3)
+aaaa50f2 Feat: Add playback with exoplayer (#2)
+00fa0162 Feat: Scan media (#1)
+dfb17499 Initial project
+44485c49 Initial commit

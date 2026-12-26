@@ -1,0 +1,293 @@
+=====ISSUE 6776: bug(YouTube Music): Music videos download in 720p when 1080p is selected
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.51.51
+
+### Patches version
+
+ 2.7.0-dev.9
+
+### Bug description
+
+When selecting 1080p as the download quality for music videos in YouTube Music, the downloaded video is always saved at 720p instead of the selected 1080p resolution.
+
+This issue persists in Morphe Patches 2.7.0-dev.9.
+
+Other resolutions work correctly.
+
+Steps to reproduce
+
+1. Open YouTube Music.
+2. Open a music video.
+3. Select 1080p in download quality settings.
+4. Download the music video.
+5. Check the actual resolution of the downloaded video.
+
+Expected behavior
+
+The music video should download at 1080p when 1080p is selected.
+
+Actual behavior
+
+The downloaded video is only 720p despite selecting 1080p.
+
+Resolution comparison
+
+- 720p: Works correctly.
+- 1080p: Downloads at 720p.
+- 1440p: Works correctly.
+- 4K: Works correctly.
+
+Environment
+
+- App: YouTube Music
+- App version: 9.51.51
+- Morphe Patches: 2.7.0-dev.9
+- Android: 15
+- Device: POCO M6 Pro 5G (sky)
+
+The issue persists
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="1080" height="2460" alt="Screenshot_2026-12-20-16-41-28-093_com google android apps youtube music" src="https://github.com/user-attachments/assets/80b30ee8-65f9-46fa-a45e-113b46450e29" />
+<img width="1080" height="2460" alt="Screenshot_2026-12-20-16-42-51-602_com google android apps youtube music" src="https://github.com/user-attachments/assets/a6cd858d-84bc-4820-99c4-4707c5ac3d88" />
+
+</details>
+
+ after updating to Morphe Patches 2.7.0-dev.9.
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[zappybiby]: Your phone's firmware, Android 15 on the Poco m6 pro 5g, has limits on the max resolution of a video based on what codec it uses
+
+For av1, its max limit is 720p. For VP9 and H264, it's 1080p
+
+So what I think is happening is
+
+1. You request 1080p.
+
+2. YouTube Music prefers AV1 for that video.
+
+3. Your phone's preferred AV1 decoder (dav1d) only supports 720p.
+
+4. Music settles for 720p instead of trying VP9 at 1080p.
+
+5. Morphe accepts that selection because its quality override only applies above 1080p.
+
+You said 4k works, but I don't believe it should for that device. It doesn't appear to be supported by any available codec. 
+
+Here's what I see for your device on Android 15:
+```
+Codec
+Maximum advertised playback
+AV1 (dav1d)
+720p
+AV1 (libgav1)
+720p effective
+VP9
+1080p 60 fps
+H.264
+1080p 60 fps
+H.265
+1080p 60 fps
+```
+
+Either way,
+
+One solution for this is Morphe could try to use another codec (vp9/h264) if Music selects a lower resolution than requested.
+
+---
+[govindsinghmeena28-cyber]: I tested this on my POCO M6 Pro 5G (Android 15), and I can confirm the codec-dependent resolution behavior.
+
+I captured two playback debug screenshots:
+
+Online streaming:
+
+- Codec: VP9
+- Resolution: 1920×1080 @ 30 FPS
+- Format ID: 248
+
+Downloaded playback:
+
+- Codec: AV1
+- Resolution: 1280×720 @ 30 FPS
+- Format ID: 398
+
+This confirms that VP9 can successfully play at 1080p on my device, while the downloaded AV1 version is limited to 720p.
+
+Could Morphe implement an automatic codec fallback? If the requested resolution is not available with AV1, it could try VP9 or H.264 instead of accepting a lower-resolution stream.
+
+Ideally, the requested resolution should take priority over codec preference.
+
+I've attached both screenshots as evidence.
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="1080" height="2460" alt="Screenshot_2026-12-21-19-30-01-797_com google android apps youtube music" src="https://github.com/user-attachments/assets/bc4f828b-7279-4ce8-b706-07265b12a173" />
+<img width="1080" height="2460" alt="Screenshot_2026-12-21-19-28-28-805_com google android apps youtube music" src="https://github.com/user-attachments/assets/82916e89-9c63-4ee9-b4eb-3a103f0b5bdc" />
+
+</details>
+---
+[govindsinghmeena28-cyber]: I tested YouTube AV1 1080p playback on my POCO M6 Pro 5G (Xiaomi 23076PC4BI, Android 15).
+
+1. YouTube Stats for Nerds
+
+- Video format: "399 av01"
+- Resolution: "1920×1080"
+- Frame rate: "25 FPS"
+- Dropped frames: "0 / 122"
+
+The video played successfully in AV1 at 1080p with zero dropped frames during this test.
+
+2. Device codec configuration (Termux)
+
+From "/vendor/etc/media_codecs_google_c2_video.xml":
+
+<MediaCodec name="c2.android.av1.decoder" type="video/av01">
+  <Limit name="size" min="96x96" max="1920x1080" />
+  <Limit name="frame-rate" range="1-60" />
+</MediaCodec>
+
+The device also lists "c2.android.av1-dav1d.decoder" as a software decoder.
+
+Conclusion:
+
+These results demonstrate that AV1 1080p playback is possible on my device. Therefore, a strict 720p AV1 playback limitation does not appear to apply to this device.
+
+Could you investigate why the downloaded AV1 stream selects 720p when online AV1 1080p playback works?
+
+I have attached the YouTube Stats for Nerds screenshot as evidence.
+
+<details>
+<summary>Screenshot</summary>
+
+<img width="1080" height="2460" alt="Screenshot_2026-12-22-09-14-40-573_com google android youtube" src="https://github.com/user-attachments/assets/a1262ac4-de9b-4f30-8f9b-0b1e96e116ce" />
+
+</details>
+---
+[zappybiby]: **Youtube** has its own bundled Av1 decoder (libdav1d) that allows your device to play 1080p AV1.
+
+You can tell that is what is being used in your screenshot. See the Mystery text:
+The lowercase d `Gdtr:s` indicates `LIBDAV1D`
+
+**Youtube Music** does not include that library.
+
+Your device has the two decoders I mentioned. And those are limited to 720p for av1.
+
+In regards to that configuration of libgav1.
+
+> name="c2.android.av1.decoder" > type="video/av01">
+>   <Limit name="size" min="96x96" > max="1920x1080" />
+
+ While it specifies a maximum size of 1920×1080, there is an additional restriction of [3,600 blocks per frame](https://android.googlesource.com/platform/frameworks/av/+/refs/tags/android-15.0.0_r1/media/libstagefright/data/media_codecs_sw.xml#238)
+
+To explain:
+
+1. The POCO firmware enables the `slow-cpu` setting
+
+2. And Android has the default AV1 config for slow-cpu 
+
+```
+<Limit name="block-size" value="16x16" />
+
+<Variant name="slow-cpu">
+    <Limit name="size" min="2x2" max="1280x1280" />
+    <Limit name="block-count" range="1-3600" /> <!-- max 1280x720 -->
+    <Limit name="blocks-per-second" range="1-108000" />
+    <Limit name="bitrate" range="1-5000000" />
+</Variant>
+```
+
+3. Xiaomi overrides several of those values, including increasing size to [1920x1080](https://github.com/PixelOS-Devices-old/vendor_xiaomi_sky/blob/fifteen/proprietary%2Fvendor%2Fetc%2Fmedia_codecs_ravelin.xml)
+
+4. **The block-count 3,600 limit remains.**
+
+Each block is 16×16 pixels.
+720p requires 3,600 blocks.
+1080p requires 8,160 blocks.
+
+So even though you see
+
+```
+<Limit name="size" min="96x96" max="1920x1080" />
+```
+
+the effective limit is still 720p.
+
+
+
+---
+[govindsinghmeena28-cyber]: I tested a possible fix and it works for me.
+
+Device: POCO M6 Pro 5G, Android 15
+Before: 1080p selected, downloaded in 720p
+After: downloaded song plays as 248 vp9 1920x1080 with 251 opus, 0 dropped frames
+
+Cause: getDownloadVideoStream() keeps the app's pick for any quality up to 1080p.
+Fix: a "Force 1080p download" toggle (off by default) that picks a stream the device can decode (VP9 first).
+
+Changes: https://github.com/MorpheApp/morphe-patches/compare/dev...govindsinghmeena28-cyber:morphe-patches:dev
+
+Not yet tested: export to device, resuming a partial download. The code was written with AI help.
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="1080" height="2460" alt="Screenshot_2026-12-24-16-33-58-176_com google android apps youtube music" src="https://github.com/user-attachments/assets/a573605c-f347-42f4-933a-fda7a9277c36" />
+
+<img width="1080" height="2460" alt="Screenshot_2026-12-24-16-34-11-734_com google android apps youtube music" src="https://github.com/user-attachments/assets/94d5ac5e-0bf2-4818-b13e-3c98ff3e8876" />
+
+</details>
+---
+[govindsinghmeena28-cyber]: Additional Testing Results – POCO M6 Pro 5G
+
+I completed additional testing of the Force 1080p download implementation.
+
+Test results:
+
+- 1080p VP9 video download: Working
+- Export downloaded video to device: Working
+- Resume interrupted download: Working
+
+Verified downloaded stream information (via MX Player):
+
+Property| Result
+Video codec| Google VP9
+Resolution| 1920 × 1080
+Frame rate| 25 FPS
+Audio codec| Opus
+Audio sample rate| 48,000 Hz
+Audio channels| Stereo
+
+Device: POCO M6 Pro 5G
+
+The downloaded file plays successfully, and both export and download-resume functionality are working in my tests.
+
+I have attached a screenshot showing the actual video and audio stream information.
+
+Conclusion: The 1080p VP9 download, export, and resume workflows are all working in my testing.
+
+<details>
+<summary>Screenshots</summary>
+
+<img width="2460" height="1080" alt="Screenshot_2026-12-24-16-47-02-712_com mxtech videoplayer ad" src="https://github.com/user-attachments/assets/94de42f9-bca5-49c0-b1a0-582389b951cc" />
+<img width="1080" height="2460" alt="Screenshot_2026-12-24-16-47-35-304_com mxtech videoplayer ad" src="https://github.com/user-attachments/assets/34645f0d-e733-461a-b3c3-0203db60e2a9" />
+
+</details>

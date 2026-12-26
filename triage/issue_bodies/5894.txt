@@ -1,0 +1,38 @@
+=====ISSUE 5894: bug(YouTube Music): Discord RPC activity freezes with a static song when you lose and regain connection
+BODY:
+### App
+
+YouTube Music
+
+### App version
+
+9.47.52
+
+### Patches version
+
+2.5.0
+
+### Bug description
+
+1. With Discord RPC active, play a song (e.g: song A)
+2. Disconnect the internet
+3. Change the song (e.g: Song B)
+4. Reconnect to the internet
+5. Song B appears in the activity
+6. Pause song B and the activity will resume showing song A
+7. Even if you switch to song C, when you pause or close it, it will again show song A in the activity.
+
+### Error logs
+
+```shell
+
+```
+
+### Acknowledgements
+
+- [x] I have checked all open and closed bug reports and this is not a duplicate.
+- [x] All requested information has been provided properly.
+COMMENTS:
+[LisoUseInAIKyrios]: RPC is an undocumented way to change the status.
+
+If you have issues with it then use the Discord login function.
