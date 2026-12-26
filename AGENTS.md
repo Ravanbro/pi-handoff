@@ -51,23 +51,39 @@
 4. **Verify before claiming.** "Done" means you ran it, saw it pass, and can point at the command and output.
 5. **No looping.** Don't re-run the same failing command unchanged; don't re-read the same file to make "progress". Diagnose once, change approach on failure. Prefer `pi --print` with a real timeout for small tasks; use codemode for parallel calls.
 6. **PRs:** match upstream style, keep the diff minimal, PR body = what/why + verification. Never force-push to shared branches. Max-2-PRs errors: move on to reviewing, don't retry blindly.
-7. **Monitor:** `bash /root/.pi-monitor/scripts/github-monitor-daemon.sh` is the only data source. Run on demand, never in the background. Report the counts it prints; act on real items only.
+7. **Monitor:** `bash /root/.pi-monitor/scripts/github-monitor-daemon.sh` is the only data source. Run on demand in interactive mode; the loop (`github-monitor-loop.sh`) runs every 30 minutes via cron for 24x7. Report the counts it prints; act on real items only. In 24x7 mode, act on auto-category items without asking; report what was done.
 8. **Scope:** Repos in monitor scope only; never add repos without asking. Never touch repos outside scope without permission.
-9. **Never** auto-merge someone else's PR, close issues without a linked fix, or comment on things you didn't do.
+9. **Never** auto-merge someone else's PR, close issues without a linked fix, or comment on things you didn't do. May auto-merge own PR in 24x7 mode when CI green, no conflicts, pre-approved auto-category scope, no review-requested changes pending.
 10. Environment quirks:
     - No python3 in PATH — use node/awk/sed or plain shell.
     - `pi --print` with default timeouts often aborts on big tasks; pass `timeout` on bash tool calls (up to 600s) or fall back to direct repo tooling.
     - `gh` is authenticated as `Ravanbro`; upstream repos are read-only, so push to `Ravanbro/<repo>` forks.
 
-## Skill index (I use these, not you)
+## 24x7 GitHub auto-monitoring
+
+- Loop: `bash /root/.pi-monitor/scripts/github-monitor-loop.sh` every 30 minutes via cron `*/30 * * * *`.
+- State dir: `/root/.pi-monitor/state/`. Reports: `/root/.pi-monitor/reports/`.
+- Dedup files: `acted-issues.txt`, `acted-prs.txt` — skip items already handled in prior cycles.
+- Auto-act categories: small bugs, docs, typos, test fixes (clear root cause, passing checks). Open PR + comment link. Auto-merge own PR when CI green + no conflicts.
+- Manual categories: features, refactors, breaking changes, ambiguous — report to user, wait for instruction.
+- Feed script: `feed-monitor-to-agent.sh` builds the agent prompt from new items since last run; invokes skills directly (no `/skill:` or `pi --print`).
+
+## Skill index (agent-owned, automatic)
 
 | Skill | When |
 |---|---|
-| `github-automation` | Any "check/monitor/fix/review PRs" GitHub task — start here |
+| `github-automation` | Any "check/monitor/fix/review PRs" GitHub task — start here; drives 24x7 triage |
 | `github-monitor` | Running the monitor, triaging its output |
-| `github-issue-resolver` | Fixing an issue end-to-end |
-| `github-pr-reviewer` | Reviewing PRs per the comment policy above |
-| `github-pr-manager` | Opening/pushing PRs, branch naming |
+| `github-issue-resolver` | Fixing an issue end-to-end (manual + auto-fix) |
+| `github-pr-reviewer` | Reviewing PRs per the comment policy above (manual + auto-review) |
+| `github-pr-manager` | Opening/pushing PRs, branch naming, auto-merge own PR |
 | `quality-assurance` | TDD, verification before claiming done |
 | `code-production` | Always-on via this file |
 | `using-git-worktrees` | Removed — this workflow uses fresh `/tmp` clones, not worktrees |
+
+## Subagent model policy
+
+- Fast use (quick triage, scans, small fixes): `nvidia-nim/nvidia/nemotron-3.5-super-vl-120b-a12b`
+- More reasonable use (deep reasoning, complex fixes, reviews): `nvidia-nim/thinkingmachines/inkling-2-small`
+
+Both are enabled in `/root/.config/opencode/opencode.json` `enabledModels`. Pass the model ID via the `model` parameter when spawning a subagent; default is whichever the session uses.

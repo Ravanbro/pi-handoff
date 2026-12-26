@@ -1,6 +1,6 @@
 ---
 name: github-pr-manager
-description: Git and PR mechanics — fork, branch, commit, push to Ravanbro forks, open/list/close PRs against upstream. Use when pushing code or managing PRs. Agent uses this automatically; the user does not invoke it.
+description: Git and PR mechanics — fork, branch, commit, push to Ravanbro forks, open/list/close PRs against upstream. Supports manual management and automatic 24x7 auto-merge of own PRs when conditions are met. Agent uses it automatically; the user does not invoke it.
 ---
 
 # GitHub PR Manager
@@ -27,10 +27,18 @@ Why: root cause in 1–3 lines.
 Verified: what you ran / what you checked / what you didn't.
 ```
 
+## Auto-merge own PR (24x7)
+
+May auto-merge own PR when all of: CI green, no conflicts, pre-approved auto-category scope, no review-requested changes pending. Use `gh pr merge <N> --repo <owner>/<repo> --merge --auto`. Never merge someone else's PR.
+
 ## Safety rails
 
 - Never force-push to any branch you didn't create.
 - Never delete remote branches unless asked.
-- Never merge/close PRs unless explicitly asked.
+- Never merge/close PRs unless explicitly asked (except auto-merge own PR under the 24x7 conditions above).
 - If PR creation fails for permission reasons, report — don't work around it.
 - Keep PRs minimal: no drive-by reformatting, no unrelated cleanups.
+
+## State tracking
+
+Append merged PR numbers to `/root/.pi-monitor/state/acted-prs.txt` (one per line) after merging. Clean up stale local branches in `/tmp` after merge.

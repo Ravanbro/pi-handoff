@@ -1,6 +1,6 @@
 ---
 name: github-pr-reviewer
-description: Review pull requests — fetch diff, analyze for real problems (correctness, security, perf, races), comment only on actual problems or when review is requested. Use for "review PR #N" or "review this PR". Agent uses this automatically; the user does not invoke it.
+description: Review pull requests — fetch diff, analyze for real problems (correctness, security, perf, races), comment only on actual problems or when review is requested. Supports manual review and automatic 24x7 review of review-requested PRs and all open PRs. Agent uses it automatically; the user does not invoke it.
 ---
 
 # GitHub PR Reviewer
@@ -12,7 +12,7 @@ Only in these cases:
 2. The PR requests review from us, or
 3. You spot a real bug, security issue, or clear regression.
 
-Otherwise don't review — silence beats noise.
+In 24x7 mode: review all PRs requesting review from `Ravanbro` plus all open PRs in scope. Otherwise don't review — silence beats noise.
 
 ## How to review
 
@@ -20,6 +20,10 @@ Otherwise don't review — silence beats noise.
 2. `gh pr diff <N> --repo <repo>` — read the actual diff. For large diffs, read the changed files in a fresh clone in `/tmp` when needed.
 3. Check: correctness bugs, races/threading, security (auth, injection, secrets), resource leaks, API misuse, edge cases, whether it duplicates existing merged work.
 4. Compare against upstream style. If the PR reverts a previous fix, flag it.
+
+## Auto-approve criteria (24x7)
+
+Auto-approve a PR when: clean diff (no real problems), no review-requested changes pending, matches upstream style, not reverting a prior fix. Leave short approval ("LGTM").
 
 ## Commenting rules (strict)
 
@@ -36,3 +40,7 @@ Post review via `gh pr review <N> --comment --body-file <(printf '%s' "$body")` 
 ## Self-review
 
 If reviewing your own PR, apply the same bar. Don't approve yourself — leave the PR open for a maintainer.
+
+## State tracking
+
+Append reviewed PR numbers to `/root/.pi-monitor/state/acted-prs.txt` (one per line) after reviewing.
